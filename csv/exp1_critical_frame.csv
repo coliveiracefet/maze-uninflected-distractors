@@ -1,0 +1,3237 @@
+participante,frase,estrutura,quadro,rt,status,ensaio,posicao,acerto,critico
+E1-001,frase03,dative,3,2769,1,3,3,1,1
+E1-001,frase04,dative,3,1803,2,4,3,0,1
+E1-001,frase05,dative,3,1789,2,5,3,0,1
+E1-001,frase10,noun phrase,3,1955,1,1146,3,1,1
+E1-001,frase12,noun phrase,3,1694,1,1148,3,1,1
+E1-001,frase14,noun phrase,3,1142,1,1150,3,1,1
+E1-001,frase18,third person,3,1376,2,3434,3,0,1
+E1-001,frase19,third person,3,1126,1,3435,3,1,1
+E1-001,frase20,third person,3,1659,2,3436,3,0,1
+E1-001,frase22,third person,3,2065,1,3438,3,1,1
+E1-001,frase24,third person,3,827,2,3440,3,0,1
+E1-001,frase25,question,3,986,2,2289,3,0,1
+E1-001,frase26,question,3,802,2,2290,3,0,1
+E1-001,frase31,question,3,1413,1,2295,3,1,1
+E1-001,frase32,question,3,1132,2,2296,3,0,1
+E1-001,frase6,dative,3,2304,2,6,3,0,1
+E1-001,frase7,dative,3,2760,1,7,3,1,1
+E1-002,frase01,dative,3,1984,1,9,3,1,1
+E1-002,frase03,dative,3,1657,1,11,3,1,1
+E1-002,frase04,dative,3,1931,1,12,3,1,1
+E1-002,frase05,dative,3,2249,1,13,3,1,1
+E1-002,frase11,noun phrase,3,2150,2,1155,3,0,1
+E1-002,frase12,noun phrase,3,2256,1,1156,3,1,1
+E1-002,frase13,noun phrase,3,1761,2,1157,3,0,1
+E1-002,frase14,noun phrase,3,2547,1,1158,3,1,1
+E1-002,frase15,noun phrase,3,2704,1,1159,3,1,1
+E1-002,frase18,third person,3,1753,1,3442,3,1,1
+E1-002,frase20,third person,3,2044,2,3444,3,0,1
+E1-002,frase21,third person,3,1777,1,3445,3,1,1
+E1-002,frase22,third person,3,2152,2,3446,3,0,1
+E1-002,frase23,third person,3,1993,2,3447,3,0,1
+E1-002,frase27,question,3,1959,1,2299,3,1,1
+E1-002,frase28,question,3,1788,1,2300,3,1,1
+E1-002,frase30,question,3,2735,1,2302,3,1,1
+E1-002,frase6,dative,3,1842,1,14,3,1,1
+E1-002,frase7,dative,3,2210,2,15,3,0,1
+E1-002,frase8,dative,3,2692,2,16,3,0,1
+E1-003,frase01,dative,3,1323,1,17,3,1,1
+E1-003,frase03,dative,3,2596,1,19,3,1,1
+E1-003,frase11,noun phrase,3,5031,2,1163,3,0,1
+E1-003,frase16,noun phrase,3,2436,1,1168,3,1,1
+E1-003,frase17,third person,3,3432,2,3449,3,0,1
+E1-003,frase18,third person,3,2752,1,3450,3,1,1
+E1-003,frase19,third person,3,2832,2,3451,3,0,1
+E1-003,frase20,third person,3,2995,1,3452,3,1,1
+E1-003,frase21,third person,3,3024,1,3453,3,1,1
+E1-003,frase22,third person,3,480,2,3454,3,0,1
+E1-003,frase23,third person,3,28,2,3455,3,0,1
+E1-003,frase25,question,3,2763,2,2305,3,0,1
+E1-003,frase26,question,3,3396,1,2306,3,1,1
+E1-003,frase27,question,3,2676,2,2307,3,0,1
+E1-003,frase28,question,3,3748,1,2308,3,1,1
+E1-003,frase30,question,3,1632,2,2310,3,0,1
+E1-003,frase6,dative,3,3348,2,22,3,0,1
+E1-003,frase8,dative,3,3879,2,24,3,0,1
+E1-004,frase01,dative,3,1553,1,25,3,1,1
+E1-004,frase02,dative,3,1498,1,26,3,1,1
+E1-004,frase03,dative,3,2652,1,27,3,1,1
+E1-004,frase04,dative,3,1217,1,28,3,1,1
+E1-004,frase05,dative,3,1333,1,29,3,1,1
+E1-004,frase09,noun phrase,3,1061,1,1169,3,1,1
+E1-004,frase10,noun phrase,3,1404,1,1170,3,1,1
+E1-004,frase11,noun phrase,3,1556,1,1171,3,1,1
+E1-004,frase12,noun phrase,3,2849,2,1172,3,0,1
+E1-004,frase13,noun phrase,3,1574,1,1173,3,1,1
+E1-004,frase14,noun phrase,3,1137,1,1174,3,1,1
+E1-004,frase15,noun phrase,3,1300,1,1175,3,1,1
+E1-004,frase16,noun phrase,3,2863,1,1176,3,1,1
+E1-004,frase17,third person,3,1522,1,3457,3,1,1
+E1-004,frase18,third person,3,2157,2,3458,3,0,1
+E1-004,frase19,third person,3,1730,2,3459,3,0,1
+E1-004,frase20,third person,3,2975,1,3460,3,1,1
+E1-004,frase21,third person,3,3520,1,3461,3,1,1
+E1-004,frase22,third person,3,3254,1,3462,3,1,1
+E1-004,frase23,third person,3,1409,1,3463,3,1,1
+E1-004,frase24,third person,3,1858,2,3464,3,0,1
+E1-004,frase25,question,3,1234,1,2313,3,1,1
+E1-004,frase26,question,3,940,1,2314,3,1,1
+E1-004,frase27,question,3,1168,1,2315,3,1,1
+E1-004,frase28,question,3,886,1,2316,3,1,1
+E1-004,frase29,question,3,1105,1,2317,3,1,1
+E1-004,frase31,question,3,1202,1,2319,3,1,1
+E1-004,frase32,question,3,1042,1,2320,3,1,1
+E1-004,frase6,dative,3,1445,1,30,3,1,1
+E1-004,frase8,dative,3,2674,1,32,3,1,1
+E1-005,frase05,dative,3,3721,2,37,3,0,1
+E1-005,frase11,noun phrase,3,2403,1,1179,3,1,1
+E1-005,frase12,noun phrase,3,3500,1,1180,3,1,1
+E1-005,frase15,noun phrase,3,3985,1,1183,3,1,1
+E1-005,frase16,noun phrase,3,3200,2,1184,3,0,1
+E1-005,frase17,third person,3,5502,1,3465,3,1,1
+E1-005,frase20,third person,3,4937,2,3468,3,0,1
+E1-005,frase21,third person,3,4635,2,3469,3,0,1
+E1-005,frase23,third person,3,3293,1,3471,3,1,1
+E1-005,frase26,question,3,1886,1,2322,3,1,1
+E1-005,frase27,question,3,3137,2,2323,3,0,1
+E1-005,frase29,question,3,4868,1,2325,3,1,1
+E1-005,frase30,question,3,4779,1,2326,3,1,1
+E1-005,frase31,question,3,90,2,2327,3,0,1
+E1-006,frase01,dative,3,2624,2,41,3,0,1
+E1-006,frase09,noun phrase,3,1278,2,1185,3,0,1
+E1-006,frase11,noun phrase,3,2638,1,1187,3,1,1
+E1-006,frase12,noun phrase,3,2192,1,1188,3,1,1
+E1-006,frase14,noun phrase,3,1469,1,1190,3,1,1
+E1-006,frase15,noun phrase,3,1484,1,1191,3,1,1
+E1-006,frase16,noun phrase,3,1239,1,1192,3,1,1
+E1-006,frase18,third person,3,1894,2,3474,3,0,1
+E1-006,frase20,third person,3,5792,2,3476,3,0,1
+E1-006,frase22,third person,3,3020,1,3478,2,1,1
+E1-006,frase23,third person,3,3813,2,3479,3,0,1
+E1-006,frase25,question,3,5330,2,2329,3,0,1
+E1-006,frase26,question,3,2720,2,2330,2,0,1
+E1-006,frase29,question,3,1152,2,2333,3,0,1
+E1-006,frase30,question,3,2773,1,2334,3,1,1
+E1-007,frase05,dative,3,1970,2,53,3,0,1
+E1-007,frase10,noun phrase,3,2013,2,1194,3,0,1
+E1-007,frase13,noun phrase,3,930,1,1197,3,1,1
+E1-007,frase15,noun phrase,3,2164,1,1199,3,1,1
+E1-007,frase16,noun phrase,3,1204,2,1200,3,0,1
+E1-007,frase17,third person,3,1226,1,3481,3,1,1
+E1-007,frase19,third person,3,1146,1,3483,3,1,1
+E1-007,frase20,third person,3,2110,2,3484,3,0,1
+E1-007,frase21,third person,3,1606,2,3485,3,0,1
+E1-007,frase22,third person,3,1917,1,3486,3,1,1
+E1-007,frase23,third person,3,1574,2,3487,3,0,1
+E1-007,frase25,question,3,1405,1,2337,3,1,1
+E1-007,frase27,question,3,1129,1,2339,3,1,1
+E1-007,frase32,question,3,1584,2,2344,3,0,1
+E1-007,frase6,dative,3,940,1,54,3,1,1
+E1-007,frase7,dative,3,2182,1,55,3,1,1
+E1-007,frase8,dative,3,1698,2,56,3,0,1
+E1-008,frase02,dative,3,1935,1,58,3,1,1
+E1-008,frase04,dative,3,2542,2,60,3,0,1
+E1-008,frase05,dative,3,2326,2,61,3,0,1
+E1-008,frase09,noun phrase,3,1458,1,1201,3,1,1
+E1-008,frase10,noun phrase,3,2597,1,1202,3,1,1
+E1-008,frase11,noun phrase,3,1289,1,1203,3,1,1
+E1-008,frase12,noun phrase,3,2320,1,1204,3,1,1
+E1-008,frase13,noun phrase,3,1361,1,1205,3,1,1
+E1-008,frase15,noun phrase,3,1681,1,1207,3,1,1
+E1-008,frase16,noun phrase,3,2016,1,1208,3,1,1
+E1-008,frase17,third person,3,1840,1,3489,3,1,1
+E1-008,frase18,third person,3,2280,1,3490,3,1,1
+E1-008,frase19,third person,3,2012,2,3491,3,0,1
+E1-008,frase20,third person,3,1683,1,3492,3,1,1
+E1-008,frase21,third person,3,1801,2,3493,3,0,1
+E1-008,frase23,third person,3,2488,1,3495,3,1,1
+E1-008,frase24,third person,3,2979,2,3496,3,0,1
+E1-008,frase26,question,3,2097,1,2346,3,1,1
+E1-008,frase27,question,3,3215,2,2347,3,0,1
+E1-008,frase28,question,3,1308,2,2348,3,0,1
+E1-008,frase29,question,3,2061,1,2349,3,1,1
+E1-008,frase30,question,3,1700,1,2350,3,1,1
+E1-008,frase32,question,3,1825,1,2352,3,1,1
+E1-008,frase6,dative,3,2132,2,62,3,0,1
+E1-008,frase7,dative,3,1807,1,63,3,1,1
+E1-008,frase8,dative,3,2623,1,64,3,1,1
+E1-009,frase01,dative,3,1644,1,73,3,1,1
+E1-009,frase03,dative,3,1125,1,75,3,1,1
+E1-009,frase04,dative,3,1280,1,76,3,1,1
+E1-009,frase05,dative,3,1525,1,77,3,1,1
+E1-009,frase09,noun phrase,3,897,1,1217,3,1,1
+E1-009,frase10,noun phrase,3,1183,1,1218,3,1,1
+E1-009,frase11,noun phrase,3,1278,1,1219,3,1,1
+E1-009,frase13,noun phrase,3,1725,2,1221,3,0,1
+E1-009,frase14,noun phrase,3,902,1,1222,3,1,1
+E1-009,frase15,noun phrase,3,1044,1,1223,3,1,1
+E1-009,frase16,noun phrase,3,1330,1,1224,3,1,1
+E1-009,frase17,third person,3,1139,2,3505,3,0,1
+E1-009,frase19,third person,3,1059,2,3507,3,0,1
+E1-009,frase20,third person,3,1398,1,3508,3,1,1
+E1-009,frase21,third person,3,1833,2,3509,3,0,1
+E1-009,frase23,third person,3,1589,1,3511,3,1,1
+E1-009,frase24,third person,3,1552,1,3512,3,1,1
+E1-009,frase25,question,3,1414,1,2361,3,1,1
+E1-009,frase26,question,3,1154,1,2362,3,1,1
+E1-009,frase27,question,3,1600,1,2363,3,1,1
+E1-009,frase30,question,3,2117,1,2366,3,1,1
+E1-009,frase6,dative,3,1313,1,78,3,1,1
+E1-009,frase7,dative,3,1806,2,79,3,0,1
+E1-009,frase8,dative,3,1613,1,80,3,1,1
+E1-010,frase01,dative,3,2643,1,65,3,1,1
+E1-010,frase03,dative,3,2878,1,67,3,1,1
+E1-010,frase04,dative,3,1543,1,68,3,1,1
+E1-010,frase05,dative,3,2151,1,69,3,1,1
+E1-010,frase09,noun phrase,3,1983,1,1209,3,1,1
+E1-010,frase10,noun phrase,3,1271,1,1210,3,1,1
+E1-010,frase11,noun phrase,3,2243,1,1211,3,1,1
+E1-010,frase12,noun phrase,3,2864,1,1212,3,1,1
+E1-010,frase13,noun phrase,3,3280,1,1213,3,1,1
+E1-010,frase14,noun phrase,3,1540,1,1214,3,1,1
+E1-010,frase15,noun phrase,3,1448,1,1215,3,1,1
+E1-010,frase16,noun phrase,3,3684,1,1216,3,1,1
+E1-010,frase17,third person,3,2664,1,3497,3,1,1
+E1-010,frase18,third person,3,2802,2,3498,3,0,1
+E1-010,frase19,third person,3,4272,1,3499,3,1,1
+E1-010,frase20,third person,3,1531,1,3500,3,1,1
+E1-010,frase21,third person,3,1366,1,3501,3,1,1
+E1-010,frase22,third person,3,5396,1,3502,3,1,1
+E1-010,frase23,third person,3,6753,2,3503,3,0,1
+E1-010,frase24,third person,3,4307,1,3504,3,1,1
+E1-010,frase25,question,3,1375,1,2353,3,1,1
+E1-010,frase26,question,3,1404,1,2354,3,1,1
+E1-010,frase27,question,3,1311,1,2355,3,1,1
+E1-010,frase29,question,3,1895,1,2357,3,1,1
+E1-010,frase31,question,3,2656,1,2359,3,1,1
+E1-010,frase32,question,3,1351,1,2360,3,1,1
+E1-010,frase6,dative,3,2258,1,70,3,1,1
+E1-010,frase7,dative,3,3248,1,71,3,1,1
+E1-010,frase8,dative,3,2096,1,72,3,1,1
+E1-011,frase01,dative,3,2093,1,81,3,1,1
+E1-011,frase02,dative,3,1183,1,82,3,1,1
+E1-011,frase04,dative,3,2102,2,84,3,0,1
+E1-011,frase10,noun phrase,3,941,1,1226,3,1,1
+E1-011,frase11,noun phrase,3,1344,1,1227,3,1,1
+E1-011,frase12,noun phrase,3,1732,1,1228,3,1,1
+E1-011,frase13,noun phrase,3,1685,1,1229,3,1,1
+E1-011,frase16,noun phrase,3,1359,1,1232,3,1,1
+E1-011,frase17,third person,3,1190,1,3513,3,1,1
+E1-011,frase18,third person,3,1104,2,3514,3,0,1
+E1-011,frase19,third person,3,963,2,3515,3,0,1
+E1-011,frase20,third person,3,1187,1,3516,3,1,1
+E1-011,frase21,third person,3,2261,1,3517,3,1,1
+E1-011,frase22,third person,3,1017,1,3518,3,1,1
+E1-011,frase25,question,3,1440,1,2369,3,1,1
+E1-011,frase28,question,3,974,1,2372,3,1,1
+E1-011,frase30,question,3,1929,1,2374,3,1,1
+E1-011,frase6,dative,3,2014,1,86,3,1,1
+E1-011,frase8,dative,3,1011,2,88,3,0,1
+E1-012,frase02,dative,3,2087,1,90,3,1,1
+E1-012,frase05,dative,3,2375,1,93,3,1,1
+E1-012,frase09,noun phrase,3,1912,1,1233,3,1,1
+E1-012,frase10,noun phrase,3,1600,1,1234,3,1,1
+E1-012,frase11,noun phrase,3,1667,1,1235,3,1,1
+E1-012,frase12,noun phrase,3,2900,2,1236,3,0,1
+E1-012,frase13,noun phrase,3,51,2,1237,3,0,1
+E1-012,frase14,noun phrase,3,1912,1,1238,3,1,1
+E1-012,frase15,noun phrase,3,1559,1,1239,3,1,1
+E1-012,frase16,noun phrase,3,1963,1,1240,3,1,1
+E1-012,frase17,third person,3,6432,2,3521,3,0,1
+E1-012,frase18,third person,3,2048,2,3522,3,0,1
+E1-012,frase19,third person,3,2255,2,3523,3,0,1
+E1-012,frase20,third person,3,2303,2,3524,3,0,1
+E1-012,frase22,third person,3,2534,2,3526,3,0,1
+E1-012,frase23,third person,3,4309,2,3527,3,0,1
+E1-012,frase24,third person,3,2236,2,3528,3,0,1
+E1-012,frase25,question,3,1847,2,2377,3,0,1
+E1-012,frase26,question,3,1804,2,2378,3,0,1
+E1-012,frase27,question,3,3164,1,2379,3,1,1
+E1-012,frase28,question,3,2392,1,2380,3,1,1
+E1-012,frase30,question,3,1471,1,2382,3,1,1
+E1-012,frase31,question,3,1424,1,2383,3,1,1
+E1-012,frase6,dative,3,1887,1,94,3,1,1
+E1-012,frase8,dative,3,2356,1,96,3,1,1
+E1-013,frase01,dative,3,972,1,97,3,1,1
+E1-013,frase02,dative,3,1081,1,98,3,1,1
+E1-013,frase03,dative,3,1248,1,99,3,1,1
+E1-013,frase04,dative,3,882,1,100,3,1,1
+E1-013,frase05,dative,3,1457,1,101,3,1,1
+E1-013,frase09,noun phrase,3,907,1,1241,3,1,1
+E1-013,frase10,noun phrase,3,756,1,1242,3,1,1
+E1-013,frase11,noun phrase,3,806,1,1243,3,1,1
+E1-013,frase12,noun phrase,3,987,1,1244,3,1,1
+E1-013,frase13,noun phrase,3,831,1,1245,3,1,1
+E1-013,frase14,noun phrase,3,719,1,1246,3,1,1
+E1-013,frase15,noun phrase,3,1406,1,1247,3,1,1
+E1-013,frase16,noun phrase,3,1072,1,1248,3,1,1
+E1-013,frase17,third person,3,842,1,3529,3,1,1
+E1-013,frase18,third person,3,1170,1,3530,3,1,1
+E1-013,frase19,third person,3,807,1,3531,3,1,1
+E1-013,frase20,third person,3,1057,1,3532,3,1,1
+E1-013,frase21,third person,3,1578,2,3533,3,0,1
+E1-013,frase22,third person,3,2574,1,3534,3,1,1
+E1-013,frase23,third person,3,928,1,3535,3,1,1
+E1-013,frase24,third person,3,1274,2,3536,3,0,1
+E1-013,frase25,question,3,622,1,2385,3,1,1
+E1-013,frase26,question,3,899,1,2386,3,1,1
+E1-013,frase29,question,3,961,1,2389,3,1,1
+E1-013,frase31,question,3,526,1,2391,3,1,1
+E1-013,frase32,question,3,858,1,2392,3,1,1
+E1-013,frase6,dative,3,2046,1,102,3,1,1
+E1-013,frase7,dative,3,3247,1,103,3,1,1
+E1-013,frase8,dative,3,901,1,104,3,1,1
+E1-014,frase03,dative,3,1490,1,107,3,1,1
+E1-014,frase04,dative,3,1686,1,108,3,1,1
+E1-014,frase09,noun phrase,3,1250,1,1249,3,1,1
+E1-014,frase10,noun phrase,3,2213,1,1250,3,1,1
+E1-014,frase11,noun phrase,3,1489,1,1251,3,1,1
+E1-014,frase12,noun phrase,3,2772,1,1252,3,1,1
+E1-014,frase13,noun phrase,3,998,1,1253,3,1,1
+E1-014,frase14,noun phrase,3,1214,1,1254,3,1,1
+E1-014,frase15,noun phrase,3,1157,1,1255,3,1,1
+E1-014,frase16,noun phrase,3,2519,1,1256,3,1,1
+E1-014,frase17,third person,3,1590,1,3537,3,1,1
+E1-014,frase18,third person,3,3891,2,3538,3,0,1
+E1-014,frase20,third person,3,1204,1,3540,3,1,1
+E1-014,frase22,third person,3,4239,2,3542,3,0,1
+E1-014,frase23,third person,3,4031,1,3543,3,1,1
+E1-014,frase24,third person,3,3868,1,3544,3,1,1
+E1-014,frase25,question,3,936,1,2393,3,1,1
+E1-014,frase26,question,3,1494,1,2394,3,1,1
+E1-014,frase27,question,3,901,1,2395,3,1,1
+E1-014,frase30,question,3,1201,1,2398,3,1,1
+E1-014,frase31,question,3,1873,1,2399,3,1,1
+E1-014,frase32,question,3,1450,1,2400,3,1,1
+E1-014,frase6,dative,3,3459,1,110,2,1,1
+E1-014,frase7,dative,3,2046,1,111,3,1,1
+E1-014,frase8,dative,3,1648,1,112,3,1,1
+E1-015,frase01,dative,3,1876,1,121,3,1,1
+E1-015,frase02,dative,3,1752,2,122,3,0,1
+E1-015,frase03,dative,3,2110,1,123,3,1,1
+E1-015,frase04,dative,3,3580,1,124,3,1,1
+E1-015,frase05,dative,3,2287,1,125,3,1,1
+E1-015,frase10,noun phrase,3,1387,1,1266,3,1,1
+E1-015,frase11,noun phrase,3,1444,1,1267,3,1,1
+E1-015,frase13,noun phrase,3,953,1,1269,3,1,1
+E1-015,frase14,noun phrase,3,1575,1,1270,3,1,1
+E1-015,frase15,noun phrase,3,1259,1,1271,3,1,1
+E1-015,frase16,noun phrase,3,1676,1,1272,3,1,1
+E1-015,frase17,third person,3,1078,1,3553,3,1,1
+E1-015,frase19,third person,3,1493,2,3555,3,0,1
+E1-015,frase20,third person,3,2420,1,3556,3,1,1
+E1-015,frase21,third person,3,2076,2,3557,3,0,1
+E1-015,frase22,third person,3,1853,1,3558,3,1,1
+E1-015,frase23,third person,3,2331,1,3559,3,1,1
+E1-015,frase24,third person,3,2106,2,3560,3,0,1
+E1-015,frase25,question,3,1467,1,2409,3,1,1
+E1-015,frase27,question,3,1543,1,2411,3,1,1
+E1-015,frase31,question,3,922,1,2415,3,1,1
+E1-015,frase32,question,3,1760,1,2416,3,1,1
+E1-015,frase8,dative,3,1363,1,128,3,1,1
+E1-016,frase01,dative,3,1681,1,129,3,1,1
+E1-016,frase02,dative,3,1444,1,130,3,1,1
+E1-016,frase03,dative,3,1756,1,131,3,1,1
+E1-016,frase04,dative,3,2041,1,132,3,1,1
+E1-016,frase05,dative,3,2575,1,133,3,1,1
+E1-016,frase09,noun phrase,3,1817,1,1273,3,1,1
+E1-016,frase10,noun phrase,3,2215,1,1274,3,1,1
+E1-016,frase11,noun phrase,3,1411,1,1275,3,1,1
+E1-016,frase12,noun phrase,3,1191,1,1276,3,1,1
+E1-016,frase13,noun phrase,3,976,1,1277,3,1,1
+E1-016,frase14,noun phrase,3,1458,1,1278,3,1,1
+E1-016,frase15,noun phrase,3,1170,1,1279,3,1,1
+E1-016,frase16,noun phrase,3,2180,1,1280,3,1,1
+E1-016,frase17,third person,3,2845,1,3561,3,1,1
+E1-016,frase18,third person,3,1562,2,3562,3,0,1
+E1-016,frase19,third person,3,4494,1,3563,3,1,1
+E1-016,frase20,third person,3,3117,1,3564,3,1,1
+E1-016,frase21,third person,3,3316,1,3565,3,1,1
+E1-016,frase23,third person,3,1897,2,3567,3,0,1
+E1-016,frase24,third person,3,1383,2,3568,3,0,1
+E1-016,frase25,question,3,1503,1,2417,3,1,1
+E1-016,frase26,question,3,1056,1,2418,3,1,1
+E1-016,frase27,question,3,1088,1,2419,3,1,1
+E1-016,frase28,question,3,1003,1,2420,3,1,1
+E1-016,frase29,question,3,842,1,2421,3,1,1
+E1-016,frase30,question,3,1134,1,2422,3,1,1
+E1-016,frase31,question,3,1399,1,2423,3,1,1
+E1-016,frase32,question,3,1016,1,2424,3,1,1
+E1-016,frase6,dative,3,1514,1,134,3,1,1
+E1-016,frase7,dative,3,2495,1,135,3,1,1
+E1-016,frase8,dative,3,1196,1,136,3,1,1
+E1-017,frase01,dative,3,951,1,137,3,1,1
+E1-017,frase02,dative,3,905,1,138,3,1,1
+E1-017,frase03,dative,3,919,1,139,3,1,1
+E1-017,frase05,dative,3,876,1,141,3,1,1
+E1-017,frase09,noun phrase,3,1250,1,1281,3,1,1
+E1-017,frase11,noun phrase,3,748,1,1283,3,1,1
+E1-017,frase12,noun phrase,3,2090,1,1284,3,1,1
+E1-017,frase13,noun phrase,3,1070,1,1285,3,1,1
+E1-017,frase14,noun phrase,3,964,1,1286,3,1,1
+E1-017,frase15,noun phrase,3,1285,1,1287,3,1,1
+E1-017,frase16,noun phrase,3,1324,1,1288,3,1,1
+E1-017,frase17,third person,3,1161,1,3569,3,1,1
+E1-017,frase18,third person,3,957,2,3570,3,0,1
+E1-017,frase19,third person,3,973,1,3571,3,1,1
+E1-017,frase20,third person,3,906,1,3572,3,1,1
+E1-017,frase21,third person,3,820,2,3573,3,0,1
+E1-017,frase22,third person,3,1155,1,3574,3,1,1
+E1-017,frase23,third person,3,1353,1,3575,3,1,1
+E1-017,frase24,third person,3,1622,1,3576,3,1,1
+E1-017,frase27,question,3,1239,1,2427,3,1,1
+E1-017,frase28,question,3,911,1,2428,3,1,1
+E1-017,frase29,question,3,925,1,2429,3,1,1
+E1-017,frase30,question,3,1481,1,2430,3,1,1
+E1-017,frase6,dative,3,1013,1,142,3,1,1
+E1-017,frase8,dative,3,1353,1,144,3,1,1
+E1-018,frase02,dative,3,2145,1,146,2,1,1
+E1-018,frase03,dative,3,930,1,147,3,1,1
+E1-018,frase04,dative,3,1233,1,148,3,1,1
+E1-018,frase05,dative,3,2256,1,149,3,1,1
+E1-018,frase09,noun phrase,3,2399,1,1289,3,1,1
+E1-018,frase10,noun phrase,3,1993,1,1290,3,1,1
+E1-018,frase11,noun phrase,3,2251,1,1291,3,1,1
+E1-018,frase12,noun phrase,3,1042,1,1292,3,1,1
+E1-018,frase13,noun phrase,3,1869,1,1293,3,1,1
+E1-018,frase14,noun phrase,3,1617,1,1294,3,1,1
+E1-018,frase15,noun phrase,3,1184,1,1295,3,1,1
+E1-018,frase16,noun phrase,3,1862,2,1296,3,0,1
+E1-018,frase19,third person,3,3194,1,3579,3,1,1
+E1-018,frase21,third person,3,1474,2,3581,3,0,1
+E1-018,frase22,third person,3,2231,1,3582,3,1,1
+E1-018,frase23,third person,3,3044,2,3583,3,0,1
+E1-018,frase24,third person,3,1837,1,3584,3,1,1
+E1-018,frase26,question,3,1384,1,2434,3,1,1
+E1-018,frase27,question,3,953,1,2435,3,1,1
+E1-018,frase28,question,3,2066,1,2436,3,1,1
+E1-018,frase30,question,3,1285,1,2438,3,1,1
+E1-018,frase6,dative,3,1446,1,150,3,1,1
+E1-018,frase8,dative,3,1192,1,152,3,1,1
+E1-019,frase01,dative,3,2749,2,153,3,0,1
+E1-019,frase02,dative,3,1562,1,154,3,1,1
+E1-019,frase03,dative,3,1818,1,155,3,1,1
+E1-019,frase05,dative,3,1776,1,157,3,1,1
+E1-019,frase09,noun phrase,3,2082,1,1297,3,1,1
+E1-019,frase13,noun phrase,3,1841,2,1301,3,0,1
+E1-019,frase14,noun phrase,3,1140,1,1302,3,1,1
+E1-019,frase15,noun phrase,3,2360,1,1303,3,1,1
+E1-019,frase16,noun phrase,3,3248,1,1304,3,1,1
+E1-019,frase18,third person,3,2253,2,3586,3,0,1
+E1-019,frase19,third person,3,1872,1,3587,3,1,1
+E1-019,frase20,third person,3,1878,1,3588,3,1,1
+E1-019,frase21,third person,3,1814,1,3589,3,1,1
+E1-019,frase23,third person,3,4033,1,3591,3,1,1
+E1-019,frase24,third person,3,3186,1,3592,3,1,1
+E1-019,frase27,question,3,3333,1,2443,3,1,1
+E1-019,frase29,question,3,521,1,2445,3,1,1
+E1-019,frase6,dative,3,1060,1,158,3,1,1
+E1-019,frase7,dative,3,4226,1,159,3,1,1
+E1-020,frase01,dative,3,2644,1,169,3,1,1
+E1-020,frase02,dative,3,1323,1,170,3,1,1
+E1-020,frase03,dative,3,1088,1,171,3,1,1
+E1-020,frase04,dative,3,999,1,172,3,1,1
+E1-020,frase05,dative,3,1967,1,173,3,1,1
+E1-020,frase09,noun phrase,3,1411,1,1313,3,1,1
+E1-020,frase10,noun phrase,3,1561,1,1314,3,1,1
+E1-020,frase11,noun phrase,3,2861,1,1315,3,1,1
+E1-020,frase12,noun phrase,3,2094,1,1316,3,1,1
+E1-020,frase13,noun phrase,3,2383,1,1317,3,1,1
+E1-020,frase14,noun phrase,3,1103,1,1318,3,1,1
+E1-020,frase15,noun phrase,3,1212,1,1319,3,1,1
+E1-020,frase16,noun phrase,3,2392,1,1320,3,1,1
+E1-020,frase17,third person,3,2696,1,3601,3,1,1
+E1-020,frase18,third person,3,2567,1,3602,3,1,1
+E1-020,frase19,third person,3,1247,1,3603,3,1,1
+E1-020,frase20,third person,3,1312,1,3604,3,1,1
+E1-020,frase21,third person,3,1539,1,3605,3,1,1
+E1-020,frase22,third person,3,2145,1,3606,3,1,1
+E1-020,frase23,third person,3,3221,1,3607,3,1,1
+E1-020,frase24,third person,3,2120,1,3608,3,1,1
+E1-020,frase25,question,3,941,1,2457,3,1,1
+E1-020,frase26,question,3,1219,1,2458,3,1,1
+E1-020,frase27,question,3,1115,1,2459,3,1,1
+E1-020,frase28,question,3,1197,1,2460,3,1,1
+E1-020,frase29,question,3,2651,1,2461,3,1,1
+E1-020,frase30,question,3,1159,1,2462,3,1,1
+E1-020,frase31,question,3,1169,1,2463,3,1,1
+E1-020,frase32,question,3,944,1,2464,3,1,1
+E1-020,frase6,dative,3,1395,1,174,3,1,1
+E1-020,frase7,dative,3,7000,3,175,3,0,1
+E1-020,frase8,dative,3,1086,1,176,3,1,1
+E1-021,frase04,dative,3,2127,1,180,3,1,1
+E1-021,frase05,dative,3,2474,2,181,3,0,1
+E1-021,frase12,noun phrase,3,1619,1,1324,3,1,1
+E1-021,frase13,noun phrase,3,2765,1,1325,3,1,1
+E1-021,frase16,noun phrase,3,7000,3,1328,3,0,1
+E1-021,frase18,third person,3,1940,1,3610,3,1,1
+E1-021,frase20,third person,3,1606,2,3612,3,0,1
+E1-021,frase23,third person,3,2714,1,3615,3,1,1
+E1-021,frase28,question,3,2569,2,2468,3,0,1
+E1-021,frase32,question,3,2092,1,2472,3,1,1
+E1-022,frase01,dative,3,1745,1,185,3,1,1
+E1-022,frase02,dative,3,2414,1,186,3,1,1
+E1-022,frase03,dative,3,2126,1,187,3,1,1
+E1-022,frase04,dative,3,1505,1,188,3,1,1
+E1-022,frase05,dative,3,1660,1,189,3,1,1
+E1-022,frase09,noun phrase,3,1489,1,1329,3,1,1
+E1-022,frase11,noun phrase,3,1066,1,1331,3,1,1
+E1-022,frase12,noun phrase,3,974,1,1332,3,1,1
+E1-022,frase13,noun phrase,3,861,1,1333,3,1,1
+E1-022,frase14,noun phrase,3,1037,1,1334,3,1,1
+E1-022,frase15,noun phrase,3,1181,1,1335,3,1,1
+E1-022,frase16,noun phrase,3,1510,1,1336,3,1,1
+E1-022,frase17,third person,3,964,1,3617,3,1,1
+E1-022,frase18,third person,3,1382,2,3618,3,0,1
+E1-022,frase19,third person,3,1953,1,3619,3,1,1
+E1-022,frase20,third person,3,2402,1,3620,3,1,1
+E1-022,frase21,third person,3,1355,1,3621,3,1,1
+E1-022,frase22,third person,3,2108,1,3622,3,1,1
+E1-022,frase23,third person,3,1318,1,3623,3,1,1
+E1-022,frase24,third person,3,2129,2,3624,3,0,1
+E1-022,frase25,question,3,1795,1,2473,3,1,1
+E1-022,frase26,question,3,1104,1,2474,3,1,1
+E1-022,frase27,question,3,1393,1,2475,3,1,1
+E1-022,frase28,question,3,840,1,2476,3,1,1
+E1-022,frase29,question,3,1147,1,2477,3,1,1
+E1-022,frase31,question,3,1569,1,2479,3,1,1
+E1-022,frase32,question,3,1248,1,2480,3,1,1
+E1-022,frase6,dative,3,1458,1,190,3,1,1
+E1-022,frase7,dative,3,2772,1,191,3,1,1
+E1-022,frase8,dative,3,1472,1,192,3,1,1
+E1-023,frase01,dative,3,896,2,193,3,0,1
+E1-023,frase04,dative,3,2991,2,196,3,0,1
+E1-023,frase09,noun phrase,3,1364,2,1337,3,0,1
+E1-023,frase11,noun phrase,3,3382,1,1339,3,1,1
+E1-023,frase12,noun phrase,3,675,2,1340,3,0,1
+E1-023,frase13,noun phrase,3,1442,1,1341,3,1,1
+E1-023,frase14,noun phrase,3,1380,1,1342,3,1,1
+E1-023,frase15,noun phrase,3,3664,2,1343,3,0,1
+E1-023,frase16,noun phrase,3,1012,1,1344,3,1,1
+E1-023,frase18,third person,3,890,2,3626,3,0,1
+E1-023,frase21,third person,3,1033,1,3629,3,1,1
+E1-023,frase31,question,3,394,2,2487,3,0,1
+E1-024,frase02,dative,3,1389,1,202,3,1,1
+E1-024,frase03,dative,3,1472,1,203,3,1,1
+E1-024,frase04,dative,3,1614,1,204,3,1,1
+E1-024,frase05,dative,3,2536,1,205,3,1,1
+E1-024,frase09,noun phrase,3,1557,1,1345,3,1,1
+E1-024,frase11,noun phrase,3,1148,1,1347,3,1,1
+E1-024,frase12,noun phrase,3,1929,1,1348,3,1,1
+E1-024,frase13,noun phrase,3,1418,1,1349,3,1,1
+E1-024,frase14,noun phrase,3,1284,1,1350,3,1,1
+E1-024,frase15,noun phrase,3,1545,1,1351,3,1,1
+E1-024,frase16,noun phrase,3,1891,1,1352,3,1,1
+E1-024,frase17,third person,3,1626,1,3633,3,1,1
+E1-024,frase19,third person,3,2313,2,3635,3,0,1
+E1-024,frase20,third person,3,1749,2,3636,3,0,1
+E1-024,frase21,third person,3,1936,1,3637,3,1,1
+E1-024,frase24,third person,3,1429,1,3640,3,1,1
+E1-024,frase32,question,3,1492,1,2496,3,1,1
+E1-024,frase6,dative,3,1188,1,206,3,1,1
+E1-024,frase7,dative,3,2923,1,207,3,1,1
+E1-024,frase8,dative,3,2011,1,208,3,1,1
+E1-025,frase01,dative,3,1452,1,209,3,1,1
+E1-025,frase02,dative,3,1432,1,210,3,1,1
+E1-025,frase03,dative,3,1708,1,211,3,1,1
+E1-025,frase04,dative,3,1248,1,212,3,1,1
+E1-025,frase05,dative,3,975,1,213,3,1,1
+E1-025,frase09,noun phrase,3,1280,1,1353,3,1,1
+E1-025,frase10,noun phrase,3,1083,1,1354,3,1,1
+E1-025,frase11,noun phrase,3,1011,1,1355,3,1,1
+E1-025,frase12,noun phrase,3,1272,1,1356,3,1,1
+E1-025,frase13,noun phrase,3,1271,1,1357,3,1,1
+E1-025,frase14,noun phrase,3,1028,1,1358,3,1,1
+E1-025,frase15,noun phrase,3,1076,1,1359,3,1,1
+E1-025,frase16,noun phrase,3,1193,1,1360,3,1,1
+E1-025,frase17,third person,3,1584,1,3641,3,1,1
+E1-025,frase18,third person,3,2303,1,3642,3,1,1
+E1-025,frase19,third person,3,1680,1,3643,3,1,1
+E1-025,frase20,third person,3,1093,1,3644,3,1,1
+E1-025,frase21,third person,3,1104,2,3645,3,0,1
+E1-025,frase22,third person,3,1439,1,3646,3,1,1
+E1-025,frase23,third person,3,1327,2,3647,3,0,1
+E1-025,frase24,third person,3,1688,2,3648,3,0,1
+E1-025,frase27,question,3,1247,1,2499,3,1,1
+E1-025,frase29,question,3,1143,1,2501,3,1,1
+E1-025,frase30,question,3,980,1,2502,3,1,1
+E1-025,frase32,question,3,1012,1,2504,3,1,1
+E1-025,frase6,dative,3,1116,1,214,3,1,1
+E1-025,frase7,dative,3,1987,1,215,3,1,1
+E1-025,frase8,dative,3,1172,1,216,3,1,1
+E1-026,frase01,dative,3,1027,1,217,3,1,1
+E1-026,frase02,dative,3,1503,1,218,3,1,1
+E1-026,frase05,dative,3,1663,1,221,3,1,1
+E1-026,frase09,noun phrase,3,1100,1,1361,3,1,1
+E1-026,frase10,noun phrase,3,1356,1,1362,3,1,1
+E1-026,frase11,noun phrase,3,1135,1,1363,3,1,1
+E1-026,frase12,noun phrase,3,1076,1,1364,3,1,1
+E1-026,frase14,noun phrase,3,1154,1,1366,3,1,1
+E1-026,frase15,noun phrase,3,1013,1,1367,3,1,1
+E1-026,frase16,noun phrase,3,1157,1,1368,3,1,1
+E1-026,frase17,third person,3,1231,1,3649,3,1,1
+E1-026,frase20,third person,3,1427,2,3652,3,0,1
+E1-026,frase21,third person,3,1283,2,3653,3,0,1
+E1-026,frase22,third person,3,1242,1,3654,3,1,1
+E1-026,frase23,third person,3,1678,2,3655,3,0,1
+E1-026,frase24,third person,3,2288,1,3656,3,1,1
+E1-026,frase26,question,3,1136,1,2506,3,1,1
+E1-026,frase27,question,3,1430,1,2507,3,1,1
+E1-026,frase28,question,3,963,1,2508,3,1,1
+E1-026,frase29,question,3,1508,1,2509,3,1,1
+E1-026,frase31,question,3,1401,1,2511,3,1,1
+E1-026,frase6,dative,3,1101,1,222,3,1,1
+E1-026,frase7,dative,3,1663,2,223,3,0,1
+E1-026,frase8,dative,3,1361,2,224,3,0,1
+E1-027,frase01,dative,3,299,2,225,3,0,1
+E1-027,frase02,dative,3,248,2,226,3,0,1
+E1-027,frase04,dative,3,464,2,228,3,0,1
+E1-027,frase05,dative,3,1284,1,229,3,1,1
+E1-027,frase09,noun phrase,3,2038,1,1369,3,1,1
+E1-027,frase10,noun phrase,3,72,2,1370,3,0,1
+E1-027,frase13,noun phrase,3,227,1,1373,3,1,1
+E1-027,frase14,noun phrase,3,244,2,1374,3,0,1
+E1-027,frase17,third person,3,160,2,3657,3,0,1
+E1-027,frase19,third person,3,108,1,3659,3,1,1
+E1-027,frase20,third person,3,236,2,3660,3,0,1
+E1-027,frase24,third person,3,204,2,3664,3,0,1
+E1-027,frase26,question,3,216,1,2514,3,1,1
+E1-027,frase27,question,3,216,1,2515,3,1,1
+E1-027,frase30,question,3,335,2,2518,3,0,1
+E1-027,frase32,question,3,168,2,2520,3,0,1
+E1-027,frase7,dative,3,103,2,231,3,0,1
+E1-027,frase8,dative,3,198,1,232,3,1,1
+E1-028,frase01,dative,3,1904,1,233,3,1,1
+E1-028,frase02,dative,3,1520,2,234,3,0,1
+E1-028,frase04,dative,3,1919,2,236,3,0,1
+E1-028,frase05,dative,3,3407,1,237,3,1,1
+E1-028,frase09,noun phrase,3,1985,1,1377,3,1,1
+E1-028,frase12,noun phrase,3,2496,2,1380,3,0,1
+E1-028,frase13,noun phrase,3,2422,1,1381,3,1,1
+E1-028,frase15,noun phrase,3,2918,2,1383,3,0,1
+E1-028,frase16,noun phrase,3,2382,1,1384,3,1,1
+E1-028,frase17,third person,3,2704,1,3665,3,1,1
+E1-028,frase21,third person,3,3649,1,3669,3,1,1
+E1-028,frase27,question,3,1758,1,2523,3,1,1
+E1-028,frase29,question,3,1679,1,2525,3,1,1
+E1-028,frase30,question,3,1595,1,2526,3,1,1
+E1-028,frase31,question,3,1328,1,2527,3,1,1
+E1-028,frase32,question,3,1617,1,2528,3,1,1
+E1-028,frase7,dative,3,3579,2,239,3,0,1
+E1-028,frase8,dative,3,4391,2,240,3,0,1
+E1-029,frase01,dative,3,2041,1,241,3,1,1
+E1-029,frase02,dative,3,1023,1,242,3,1,1
+E1-029,frase03,dative,3,1447,1,243,3,1,1
+E1-029,frase04,dative,3,1477,1,244,3,1,1
+E1-029,frase05,dative,3,1189,1,245,3,1,1
+E1-029,frase09,noun phrase,3,1203,1,1385,3,1,1
+E1-029,frase10,noun phrase,3,1452,1,1386,3,1,1
+E1-029,frase11,noun phrase,3,839,1,1387,3,1,1
+E1-029,frase12,noun phrase,3,2661,1,1388,3,1,1
+E1-029,frase13,noun phrase,3,1778,1,1389,3,1,1
+E1-029,frase14,noun phrase,3,1304,1,1390,3,1,1
+E1-029,frase15,noun phrase,3,2304,1,1391,3,1,1
+E1-029,frase16,noun phrase,3,1744,1,1392,3,1,1
+E1-029,frase17,third person,3,944,1,3673,3,1,1
+E1-029,frase18,third person,3,1687,1,3674,3,1,1
+E1-029,frase19,third person,3,3282,2,3675,3,0,1
+E1-029,frase20,third person,3,916,1,3676,3,1,1
+E1-029,frase21,third person,3,4694,2,3677,3,0,1
+E1-029,frase22,third person,3,2010,2,3678,3,0,1
+E1-029,frase23,third person,3,2087,1,3679,3,1,1
+E1-029,frase24,third person,3,2088,2,3680,3,0,1
+E1-029,frase26,question,3,1360,1,2530,3,1,1
+E1-029,frase28,question,3,1108,1,2532,3,1,1
+E1-029,frase32,question,3,1399,1,2536,3,1,1
+E1-029,frase6,dative,3,1424,1,246,3,1,1
+E1-030,frase01,dative,3,1984,1,249,3,1,1
+E1-030,frase02,dative,3,2006,1,250,3,1,1
+E1-030,frase04,dative,3,1359,1,252,3,1,1
+E1-030,frase05,dative,3,3233,1,253,3,1,1
+E1-030,frase09,noun phrase,3,1473,1,1393,3,1,1
+E1-030,frase10,noun phrase,3,1633,1,1394,3,1,1
+E1-030,frase11,noun phrase,3,1168,1,1395,3,1,1
+E1-030,frase12,noun phrase,3,1559,1,1396,3,1,1
+E1-030,frase13,noun phrase,3,2420,1,1397,3,1,1
+E1-030,frase14,noun phrase,3,1386,1,1398,3,1,1
+E1-030,frase15,noun phrase,3,2796,1,1399,3,1,1
+E1-030,frase16,noun phrase,3,2516,1,1400,3,1,1
+E1-030,frase17,third person,3,1923,1,3681,3,1,1
+E1-030,frase18,third person,3,1371,2,3682,3,0,1
+E1-030,frase19,third person,3,2480,1,3683,3,1,1
+E1-030,frase20,third person,3,2347,2,3684,3,0,1
+E1-030,frase21,third person,3,2584,2,3685,3,0,1
+E1-030,frase23,third person,3,2354,1,3687,3,1,1
+E1-030,frase24,third person,3,1511,2,3688,3,0,1
+E1-030,frase25,question,3,2206,1,2537,3,1,1
+E1-030,frase26,question,3,1295,1,2538,3,1,1
+E1-030,frase27,question,3,2006,1,2539,3,1,1
+E1-030,frase28,question,3,2203,1,2540,3,1,1
+E1-030,frase29,question,3,1888,1,2541,3,1,1
+E1-030,frase30,question,3,1457,1,2542,3,1,1
+E1-030,frase7,dative,3,2719,1,255,3,1,1
+E1-030,frase8,dative,3,3258,1,256,3,1,1
+E1-031,frase01,dative,3,1621,1,257,3,1,1
+E1-031,frase02,dative,3,1027,1,258,3,1,1
+E1-031,frase03,dative,3,986,1,259,3,1,1
+E1-031,frase04,dative,3,1428,1,260,3,1,1
+E1-031,frase05,dative,3,1184,1,261,3,1,1
+E1-031,frase09,noun phrase,3,1005,1,1401,3,1,1
+E1-031,frase10,noun phrase,3,1617,1,1402,3,1,1
+E1-031,frase11,noun phrase,3,1185,1,1403,3,1,1
+E1-031,frase12,noun phrase,3,1253,1,1404,3,1,1
+E1-031,frase13,noun phrase,3,2127,1,1405,3,1,1
+E1-031,frase14,noun phrase,3,1012,1,1406,3,1,1
+E1-031,frase15,noun phrase,3,1254,1,1407,3,1,1
+E1-031,frase16,noun phrase,3,1570,1,1408,3,1,1
+E1-031,frase17,third person,3,1558,1,3689,3,1,1
+E1-031,frase18,third person,3,2113,1,3690,3,1,1
+E1-031,frase19,third person,3,1620,1,3691,3,1,1
+E1-031,frase20,third person,3,2148,1,3692,3,1,1
+E1-031,frase21,third person,3,2822,1,3693,3,1,1
+E1-031,frase22,third person,3,1887,1,3694,3,1,1
+E1-031,frase23,third person,3,1825,2,3695,3,0,1
+E1-031,frase24,third person,3,2112,2,3696,3,0,1
+E1-031,frase25,question,3,0,1,2545,3,1,1
+E1-031,frase26,question,3,1318,1,2546,3,1,1
+E1-031,frase27,question,3,1138,1,2547,3,1,1
+E1-031,frase28,question,3,1126,1,2548,3,1,1
+E1-031,frase30,question,3,950,1,2550,3,1,1
+E1-031,frase31,question,3,847,1,2551,3,1,1
+E1-031,frase6,dative,3,1282,1,262,3,1,1
+E1-031,frase7,dative,3,2000,2,263,3,0,1
+E1-031,frase8,dative,3,1340,1,264,3,1,1
+E1-032,frase02,dative,3,2486,2,266,3,0,1
+E1-032,frase03,dative,3,1604,1,267,3,1,1
+E1-032,frase04,dative,3,2255,1,268,3,1,1
+E1-032,frase05,dative,3,2763,2,269,3,0,1
+E1-032,frase09,noun phrase,3,2312,1,1409,3,1,1
+E1-032,frase10,noun phrase,3,1272,1,1410,3,1,1
+E1-032,frase11,noun phrase,3,2031,1,1411,3,1,1
+E1-032,frase12,noun phrase,3,3052,2,1412,3,0,1
+E1-032,frase13,noun phrase,3,1767,1,1413,3,1,1
+E1-032,frase14,noun phrase,3,1372,1,1414,3,1,1
+E1-032,frase15,noun phrase,3,2725,1,1415,3,1,1
+E1-032,frase16,noun phrase,3,5448,1,1416,3,1,1
+E1-032,frase20,third person,3,2837,1,3700,3,1,1
+E1-032,frase21,third person,3,2696,1,3701,3,1,1
+E1-032,frase22,third person,3,2314,2,3702,3,0,1
+E1-032,frase23,third person,3,1823,2,3703,3,0,1
+E1-032,frase24,third person,3,2367,2,3704,3,0,1
+E1-032,frase26,question,3,2156,1,2554,3,1,1
+E1-032,frase27,question,3,1549,1,2555,3,1,1
+E1-032,frase28,question,3,1725,1,2556,3,1,1
+E1-032,frase29,question,3,2097,1,2557,3,1,1
+E1-032,frase30,question,3,1549,1,2558,3,1,1
+E1-032,frase31,question,3,1963,1,2559,3,1,1
+E1-032,frase6,dative,3,2117,1,270,3,1,1
+E1-032,frase8,dative,3,2356,2,272,3,0,1
+E1-033,frase01,dative,3,3860,1,273,3,1,1
+E1-033,frase02,dative,3,3606,2,274,3,0,1
+E1-033,frase03,dative,3,2548,2,275,3,0,1
+E1-033,frase04,dative,3,2156,1,276,3,1,1
+E1-033,frase05,dative,3,3108,1,277,3,1,1
+E1-033,frase09,noun phrase,3,1947,1,1417,3,1,1
+E1-033,frase11,noun phrase,3,1467,1,1419,3,1,1
+E1-033,frase12,noun phrase,3,3492,1,1420,3,1,1
+E1-033,frase13,noun phrase,3,3264,1,1421,3,1,1
+E1-033,frase14,noun phrase,3,2196,1,1422,3,1,1
+E1-033,frase15,noun phrase,3,3133,1,1423,3,1,1
+E1-033,frase16,noun phrase,3,1680,2,1424,3,0,1
+E1-033,frase19,third person,3,4376,1,3707,3,1,1
+E1-033,frase20,third person,3,1715,1,3708,3,1,1
+E1-033,frase21,third person,3,2903,1,3709,3,1,1
+E1-033,frase22,third person,3,1804,1,3710,3,1,1
+E1-033,frase23,third person,3,2456,1,3711,3,1,1
+E1-033,frase24,third person,3,3520,1,3712,3,1,1
+E1-033,frase27,question,3,2619,1,2563,3,1,1
+E1-033,frase28,question,3,1928,1,2564,3,1,1
+E1-033,frase31,question,3,3120,2,2567,3,0,1
+E1-033,frase7,dative,3,4944,1,279,3,1,1
+E1-033,frase8,dative,3,1835,1,280,3,1,1
+E1-034,frase01,dative,3,2171,1,281,3,1,1
+E1-034,frase02,dative,3,1216,1,282,3,1,1
+E1-034,frase03,dative,3,1923,1,283,3,1,1
+E1-034,frase04,dative,3,1406,1,284,3,1,1
+E1-034,frase05,dative,3,2095,1,285,3,1,1
+E1-034,frase09,noun phrase,3,1793,1,1425,3,1,1
+E1-034,frase10,noun phrase,3,1536,1,1426,3,1,1
+E1-034,frase11,noun phrase,3,1682,1,1427,3,1,1
+E1-034,frase12,noun phrase,3,1662,1,1428,3,1,1
+E1-034,frase13,noun phrase,3,1168,1,1429,3,1,1
+E1-034,frase14,noun phrase,3,983,1,1430,3,1,1
+E1-034,frase15,noun phrase,3,847,1,1431,3,1,1
+E1-034,frase16,noun phrase,3,2079,1,1432,3,1,1
+E1-034,frase17,third person,3,1600,1,3713,3,1,1
+E1-034,frase18,third person,3,3195,1,3714,3,1,1
+E1-034,frase19,third person,3,1051,2,3715,3,0,1
+E1-034,frase21,third person,3,1651,1,3717,3,1,1
+E1-034,frase22,third person,3,4677,1,3718,3,1,1
+E1-034,frase23,third person,3,1429,1,3719,3,1,1
+E1-034,frase24,third person,3,1717,1,3720,3,1,1
+E1-034,frase25,question,3,1899,1,2569,3,1,1
+E1-034,frase26,question,3,895,1,2570,3,1,1
+E1-034,frase27,question,3,965,1,2571,3,1,1
+E1-034,frase28,question,3,1090,1,2572,3,1,1
+E1-034,frase29,question,3,949,1,2573,3,1,1
+E1-034,frase30,question,3,1266,1,2574,3,1,1
+E1-034,frase31,question,3,1951,1,2575,3,1,1
+E1-034,frase32,question,3,2142,1,2576,3,1,1
+E1-034,frase6,dative,3,1309,1,286,3,1,1
+E1-034,frase7,dative,3,2890,2,287,3,0,1
+E1-034,frase8,dative,3,1633,1,288,3,1,1
+E1-035,frase02,dative,3,1400,1,290,3,1,1
+E1-035,frase03,dative,3,2549,2,291,3,0,1
+E1-035,frase05,dative,3,2161,1,293,3,1,1
+E1-035,frase09,noun phrase,3,2596,1,1433,3,1,1
+E1-035,frase15,noun phrase,3,2443,1,1439,3,1,1
+E1-035,frase16,noun phrase,3,2388,1,1440,3,1,1
+E1-035,frase17,third person,3,3559,2,3721,3,0,1
+E1-035,frase18,third person,3,1775,1,3722,3,1,1
+E1-035,frase23,third person,3,1223,1,3727,3,1,1
+E1-035,frase26,question,3,1084,1,2578,3,1,1
+E1-035,frase27,question,3,1207,2,2579,3,0,1
+E1-035,frase28,question,3,2171,1,2580,3,1,1
+E1-035,frase30,question,3,3180,2,2582,3,0,1
+E1-035,frase8,dative,3,3594,1,296,3,1,1
+E1-036,frase03,dative,3,1586,1,299,3,1,1
+E1-036,frase05,dative,3,1618,1,301,3,1,1
+E1-036,frase11,noun phrase,3,3564,1,1443,3,1,1
+E1-036,frase13,noun phrase,3,2299,1,1445,3,1,1
+E1-036,frase14,noun phrase,3,918,1,1446,3,1,1
+E1-036,frase15,noun phrase,3,1600,1,1447,3,1,1
+E1-036,frase16,noun phrase,3,3188,1,1448,3,1,1
+E1-036,frase17,third person,3,3888,1,3729,3,1,1
+E1-036,frase18,third person,3,2767,2,3730,3,0,1
+E1-036,frase19,third person,3,4580,1,3731,3,1,1
+E1-036,frase20,third person,3,2207,1,3732,3,1,1
+E1-036,frase21,third person,3,2427,2,3733,3,0,1
+E1-036,frase22,third person,3,4982,1,3734,3,1,1
+E1-036,frase23,third person,3,5600,1,3735,3,1,1
+E1-036,frase26,question,3,7000,3,2586,3,0,1
+E1-036,frase27,question,3,1748,1,2587,3,1,1
+E1-036,frase29,question,3,1617,1,2589,3,1,1
+E1-036,frase30,question,3,1749,1,2590,3,1,1
+E1-036,frase31,question,3,2278,1,2591,3,1,1
+E1-036,frase32,question,3,3137,2,2592,3,0,1
+E1-036,frase6,dative,3,1439,1,302,3,1,1
+E1-036,frase7,dative,3,2069,1,303,3,1,1
+E1-037,frase01,dative,3,2355,1,305,3,1,1
+E1-037,frase02,dative,3,964,1,306,3,1,1
+E1-037,frase04,dative,3,3197,2,308,3,0,1
+E1-037,frase05,dative,3,2567,1,309,3,1,1
+E1-037,frase09,noun phrase,3,1012,1,1449,3,1,1
+E1-037,frase10,noun phrase,3,1468,1,1450,3,1,1
+E1-037,frase11,noun phrase,3,1430,1,1451,3,1,1
+E1-037,frase12,noun phrase,3,1616,2,1452,3,0,1
+E1-037,frase13,noun phrase,3,1951,1,1453,3,1,1
+E1-037,frase15,noun phrase,3,2204,1,1455,3,1,1
+E1-037,frase17,third person,3,924,1,3737,3,1,1
+E1-037,frase18,third person,3,2212,1,3738,3,1,1
+E1-037,frase20,third person,3,5765,1,3740,3,1,1
+E1-037,frase21,third person,3,3114,2,3741,3,0,1
+E1-037,frase23,third person,3,2162,1,3743,3,1,1
+E1-037,frase24,third person,3,2129,2,3744,3,0,1
+E1-037,frase27,question,3,2514,2,2595,3,0,1
+E1-037,frase29,question,3,3927,2,2597,3,0,1
+E1-037,frase7,dative,3,2302,1,311,3,1,1
+E1-038,frase02,dative,3,1800,2,322,3,0,1
+E1-038,frase03,dative,3,1580,1,323,3,1,1
+E1-038,frase04,dative,3,1749,1,324,3,1,1
+E1-038,frase05,dative,3,1745,1,325,3,1,1
+E1-038,frase09,noun phrase,3,1312,1,1465,3,1,1
+E1-038,frase10,noun phrase,3,1154,1,1466,3,1,1
+E1-038,frase11,noun phrase,3,1949,1,1467,3,1,1
+E1-038,frase12,noun phrase,3,1599,1,1468,3,1,1
+E1-038,frase14,noun phrase,3,1517,1,1470,3,1,1
+E1-038,frase16,noun phrase,3,1972,1,1472,3,1,1
+E1-038,frase17,third person,3,1547,2,3753,3,0,1
+E1-038,frase19,third person,3,1734,2,3755,3,0,1
+E1-038,frase20,third person,3,1294,1,3756,3,1,1
+E1-038,frase21,third person,3,1908,2,3757,3,0,1
+E1-038,frase24,third person,3,2726,2,3760,3,0,1
+E1-038,frase27,question,3,1537,1,2611,3,1,1
+E1-038,frase28,question,3,2191,2,2612,3,0,1
+E1-038,frase6,dative,3,1782,1,326,3,1,1
+E1-038,frase7,dative,3,2192,1,327,3,1,1
+E1-038,frase8,dative,3,1917,1,328,3,1,1
+E1-039,frase01,dative,3,2170,1,329,3,1,1
+E1-039,frase02,dative,3,2158,2,330,3,0,1
+E1-039,frase09,noun phrase,3,1027,1,1473,3,1,1
+E1-039,frase11,noun phrase,3,1066,1,1475,3,1,1
+E1-039,frase12,noun phrase,3,1534,1,1476,3,1,1
+E1-039,frase15,noun phrase,3,1394,1,1479,3,1,1
+E1-039,frase16,noun phrase,3,1383,1,1480,3,1,1
+E1-039,frase19,third person,3,986,1,3763,3,1,1
+E1-039,frase20,third person,3,1405,2,3764,3,0,1
+E1-039,frase21,third person,3,1998,1,3765,3,1,1
+E1-039,frase22,third person,3,1952,2,3766,3,0,1
+E1-039,frase23,third person,3,2309,1,3767,3,1,1
+E1-039,frase24,third person,3,1708,2,3768,3,0,1
+E1-039,frase26,question,3,1599,1,2618,3,1,1
+E1-039,frase27,question,3,1412,1,2619,3,1,1
+E1-039,frase28,question,3,1096,2,2620,3,0,1
+E1-039,frase29,question,3,1534,1,2621,3,1,1
+E1-039,frase30,question,3,1435,2,2622,3,0,1
+E1-039,frase32,question,3,2137,1,2624,3,1,1
+E1-039,frase6,dative,3,3040,1,334,3,1,1
+E1-039,frase7,dative,3,2447,1,335,3,1,1
+E1-039,frase8,dative,3,2160,2,336,3,0,1
+E1-040,frase04,dative,3,2958,1,340,3,1,1
+E1-040,frase09,noun phrase,3,3318,2,1481,3,0,1
+E1-040,frase11,noun phrase,3,2134,2,1483,3,0,1
+E1-040,frase13,noun phrase,3,1970,1,1485,3,1,1
+E1-040,frase14,noun phrase,3,1454,1,1486,3,1,1
+E1-040,frase15,noun phrase,3,1264,1,1487,3,1,1
+E1-040,frase16,noun phrase,3,1590,2,1488,3,0,1
+E1-040,frase20,third person,3,5889,1,3772,3,1,1
+E1-040,frase22,third person,3,2123,2,3774,3,0,1
+E1-040,frase26,question,3,5718,1,2626,2,1,1
+E1-040,frase30,question,3,1615,1,2630,3,1,1
+E1-040,frase31,question,3,757,2,2631,3,0,1
+E1-040,frase32,question,3,3204,1,2632,3,1,1
+E1-040,frase6,dative,3,2116,1,342,3,1,1
+E1-040,frase7,dative,3,3938,2,343,3,0,1
+E1-041,frase03,dative,3,2052,1,315,3,1,1
+E1-041,frase04,dative,3,1634,1,316,3,1,1
+E1-041,frase05,dative,3,1590,1,317,3,1,1
+E1-041,frase09,noun phrase,3,1294,1,1457,3,1,1
+E1-041,frase10,noun phrase,3,1181,1,1458,3,1,1
+E1-041,frase12,noun phrase,3,1041,1,1460,3,1,1
+E1-041,frase13,noun phrase,3,1493,1,1461,3,1,1
+E1-041,frase14,noun phrase,3,994,1,1462,3,1,1
+E1-041,frase15,noun phrase,3,1382,1,1463,3,1,1
+E1-041,frase16,noun phrase,3,1338,1,1464,3,1,1
+E1-041,frase17,third person,3,1126,1,3745,3,1,1
+E1-041,frase18,third person,3,2472,1,3746,3,1,1
+E1-041,frase19,third person,3,1394,1,3747,3,1,1
+E1-041,frase20,third person,3,1411,1,3748,3,1,1
+E1-041,frase21,third person,3,3115,2,3749,3,0,1
+E1-041,frase22,third person,3,2186,2,3750,3,0,1
+E1-041,frase23,third person,3,1251,1,3751,3,1,1
+E1-041,frase24,third person,3,1543,2,3752,3,0,1
+E1-041,frase26,question,3,1723,1,2602,3,1,1
+E1-041,frase27,question,3,1218,1,2603,3,1,1
+E1-041,frase29,question,3,1245,1,2605,3,1,1
+E1-041,frase6,dative,3,1405,1,318,3,1,1
+E1-041,frase8,dative,3,1714,2,320,3,0,1
+E1-042,frase01,dative,3,2507,1,345,3,1,1
+E1-042,frase02,dative,3,2082,1,346,3,1,1
+E1-042,frase03,dative,3,5241,1,347,2,1,1
+E1-042,frase04,dative,3,1564,2,348,2,0,1
+E1-042,frase05,dative,3,4653,1,349,3,1,1
+E1-042,frase09,noun phrase,3,3120,1,1489,3,1,1
+E1-042,frase13,noun phrase,3,3161,2,1493,3,0,1
+E1-042,frase16,noun phrase,3,3385,2,1496,3,0,1
+E1-042,frase20,third person,3,4472,2,3780,3,0,1
+E1-042,frase21,third person,3,2273,2,3781,3,0,1
+E1-042,frase26,question,3,2342,2,2634,3,0,1
+E1-042,frase27,question,3,2707,1,2635,3,1,1
+E1-042,frase28,question,3,3246,1,2636,3,1,1
+E1-042,frase31,question,3,1954,1,2639,3,1,1
+E1-042,frase6,dative,3,2325,2,350,3,0,1
+E1-042,frase7,dative,3,1921,2,351,3,0,1
+E1-043,frase02,dative,3,1771,1,354,3,1,1
+E1-043,frase04,dative,3,1626,2,356,3,0,1
+E1-043,frase05,dative,3,1351,1,357,3,1,1
+E1-043,frase09,noun phrase,3,5264,1,1497,3,1,1
+E1-043,frase10,noun phrase,3,1562,1,1498,3,1,1
+E1-043,frase12,noun phrase,3,2496,1,1500,3,1,1
+E1-043,frase13,noun phrase,3,1647,1,1501,3,1,1
+E1-043,frase15,noun phrase,3,1375,1,1503,3,1,1
+E1-043,frase16,noun phrase,3,1712,1,1504,3,1,1
+E1-043,frase18,third person,3,2156,1,3786,3,1,1
+E1-043,frase19,third person,3,3696,2,3787,3,0,1
+E1-043,frase20,third person,3,847,1,3788,3,1,1
+E1-043,frase21,third person,3,2112,1,3789,3,1,1
+E1-043,frase23,third person,3,1490,1,3791,3,1,1
+E1-043,frase24,third person,3,1593,1,3792,3,1,1
+E1-043,frase27,question,3,1627,1,2643,3,1,1
+E1-043,frase28,question,3,1775,2,2644,3,0,1
+E1-043,frase29,question,3,1724,1,2645,3,1,1
+E1-043,frase30,question,3,1375,1,2646,3,1,1
+E1-043,frase6,dative,3,2375,2,358,3,0,1
+E1-043,frase7,dative,3,2418,1,359,3,1,1
+E1-043,frase8,dative,3,1728,1,360,3,1,1
+E1-044,frase01,dative,3,1546,1,361,3,1,1
+E1-044,frase04,dative,3,1667,1,364,3,1,1
+E1-044,frase11,noun phrase,3,1524,2,1507,3,0,1
+E1-044,frase12,noun phrase,3,1351,2,1508,3,0,1
+E1-044,frase13,noun phrase,3,1580,1,1509,3,1,1
+E1-044,frase15,noun phrase,3,1743,1,1511,3,1,1
+E1-044,frase21,third person,3,1996,2,3797,3,0,1
+E1-044,frase26,question,3,1092,1,2650,3,1,1
+E1-044,frase27,question,3,1881,2,2651,3,0,1
+E1-044,frase28,question,3,1917,1,2652,3,1,1
+E1-044,frase29,question,3,1573,1,2653,3,1,1
+E1-044,frase31,question,3,1600,1,2655,3,1,1
+E1-044,frase8,dative,3,1543,1,368,3,1,1
+E1-045,frase02,dative,3,2051,1,370,3,1,1
+E1-045,frase03,dative,3,944,1,371,3,1,1
+E1-045,frase04,dative,3,2395,1,372,3,1,1
+E1-045,frase05,dative,3,1656,1,373,3,1,1
+E1-045,frase09,noun phrase,3,1487,1,1513,3,1,1
+E1-045,frase10,noun phrase,3,971,1,1514,3,1,1
+E1-045,frase11,noun phrase,3,1922,1,1515,3,1,1
+E1-045,frase12,noun phrase,3,1186,1,1516,3,1,1
+E1-045,frase13,noun phrase,3,1212,1,1517,3,1,1
+E1-045,frase14,noun phrase,3,2389,1,1518,3,1,1
+E1-045,frase15,noun phrase,3,1991,1,1519,3,1,1
+E1-045,frase16,noun phrase,3,1911,2,1520,3,0,1
+E1-045,frase17,third person,3,1777,1,3801,3,1,1
+E1-045,frase19,third person,3,1116,1,3803,3,1,1
+E1-045,frase20,third person,3,944,2,3804,3,0,1
+E1-045,frase21,third person,3,3323,2,3805,3,0,1
+E1-045,frase22,third person,3,3455,2,3806,3,0,1
+E1-045,frase24,third person,3,1528,2,3808,3,0,1
+E1-045,frase25,question,3,1392,1,2657,3,1,1
+E1-045,frase26,question,3,841,1,2658,3,1,1
+E1-045,frase27,question,3,1588,1,2659,3,1,1
+E1-045,frase28,question,3,1471,1,2660,3,1,1
+E1-045,frase32,question,3,2977,2,2664,3,0,1
+E1-045,frase6,dative,3,1301,1,374,3,1,1
+E1-045,frase7,dative,3,7000,3,375,3,0,1
+E1-045,frase8,dative,3,1495,1,376,3,1,1
+E1-046,frase02,dative,3,2103,1,378,3,1,1
+E1-046,frase03,dative,3,1367,1,379,3,1,1
+E1-046,frase04,dative,3,1206,1,380,3,1,1
+E1-046,frase05,dative,3,1431,1,381,3,1,1
+E1-046,frase09,noun phrase,3,1520,1,1521,3,1,1
+E1-046,frase10,noun phrase,3,1157,1,1522,3,1,1
+E1-046,frase11,noun phrase,3,1286,1,1523,3,1,1
+E1-046,frase12,noun phrase,3,1320,1,1524,3,1,1
+E1-046,frase13,noun phrase,3,1290,1,1525,3,1,1
+E1-046,frase14,noun phrase,3,973,1,1526,3,1,1
+E1-046,frase15,noun phrase,3,1335,1,1527,3,1,1
+E1-046,frase16,noun phrase,3,1905,1,1528,3,1,1
+E1-046,frase17,third person,3,1224,1,3809,3,1,1
+E1-046,frase18,third person,3,1903,1,3810,3,1,1
+E1-046,frase19,third person,3,1930,1,3811,3,1,1
+E1-046,frase20,third person,3,1514,1,3812,3,1,1
+E1-046,frase21,third person,3,2639,2,3813,3,0,1
+E1-046,frase22,third person,3,1100,1,3814,3,1,1
+E1-046,frase23,third person,3,2325,1,3815,3,1,1
+E1-046,frase24,third person,3,1873,1,3816,3,1,1
+E1-046,frase25,question,3,887,1,2665,3,1,1
+E1-046,frase26,question,3,1074,1,2666,3,1,1
+E1-046,frase27,question,3,880,1,2667,3,1,1
+E1-046,frase28,question,3,996,1,2668,3,1,1
+E1-046,frase29,question,3,1514,1,2669,3,1,1
+E1-046,frase30,question,3,971,1,2670,3,1,1
+E1-046,frase31,question,3,838,1,2671,3,1,1
+E1-046,frase32,question,3,1090,1,2672,3,1,1
+E1-046,frase6,dative,3,1746,1,382,3,1,1
+E1-046,frase8,dative,3,1407,1,384,3,1,1
+E1-047,frase03,dative,3,1765,1,387,3,1,1
+E1-047,frase04,dative,3,2172,1,388,3,1,1
+E1-047,frase05,dative,3,1111,1,389,3,1,1
+E1-047,frase11,noun phrase,3,2919,1,1531,3,1,1
+E1-047,frase12,noun phrase,3,3373,1,1532,3,1,1
+E1-047,frase14,noun phrase,3,3451,1,1534,3,1,1
+E1-047,frase17,third person,3,3172,2,3817,3,0,1
+E1-047,frase18,third person,3,1673,1,3818,3,1,1
+E1-047,frase19,third person,3,1288,2,3819,3,0,1
+E1-047,frase20,third person,3,1849,1,3820,3,1,1
+E1-047,frase21,third person,3,1719,1,3821,3,1,1
+E1-047,frase22,third person,3,4652,2,3822,3,0,1
+E1-047,frase23,third person,3,2778,2,3823,3,0,1
+E1-047,frase25,question,3,3363,1,2673,3,1,1
+E1-047,frase26,question,3,3050,1,2674,3,1,1
+E1-047,frase27,question,3,1047,1,2675,3,1,1
+E1-047,frase28,question,3,1292,1,2676,3,1,1
+E1-047,frase29,question,3,2439,1,2677,3,1,1
+E1-047,frase30,question,3,3420,2,2678,3,0,1
+E1-047,frase31,question,3,1756,1,2679,3,1,1
+E1-047,frase32,question,3,872,1,2680,3,1,1
+E1-047,frase7,dative,3,3366,1,391,3,1,1
+E1-047,frase8,dative,3,1451,1,392,3,1,1
+E1-048,frase01,dative,3,1980,1,393,3,1,1
+E1-048,frase02,dative,3,1816,1,394,3,1,1
+E1-048,frase03,dative,3,1079,2,395,3,0,1
+E1-048,frase04,dative,3,1853,1,396,3,1,1
+E1-048,frase05,dative,3,2351,1,397,3,1,1
+E1-048,frase09,noun phrase,3,1758,1,1537,3,1,1
+E1-048,frase10,noun phrase,3,1000,1,1538,3,1,1
+E1-048,frase11,noun phrase,3,1070,1,1539,3,1,1
+E1-048,frase12,noun phrase,3,2119,1,1540,3,1,1
+E1-048,frase13,noun phrase,3,1151,1,1541,3,1,1
+E1-048,frase14,noun phrase,3,956,1,1542,3,1,1
+E1-048,frase15,noun phrase,3,1677,1,1543,3,1,1
+E1-048,frase16,noun phrase,3,2076,1,1544,3,1,1
+E1-048,frase17,third person,3,1443,1,3825,3,1,1
+E1-048,frase18,third person,3,1831,2,3826,3,0,1
+E1-048,frase19,third person,3,1295,1,3827,3,1,1
+E1-048,frase20,third person,3,1270,1,3828,3,1,1
+E1-048,frase21,third person,3,2322,1,3829,3,1,1
+E1-048,frase22,third person,3,1573,2,3830,3,0,1
+E1-048,frase23,third person,3,1847,2,3831,3,0,1
+E1-048,frase24,third person,3,1748,2,3832,3,0,1
+E1-048,frase25,question,3,1060,1,2681,3,1,1
+E1-048,frase26,question,3,1188,1,2682,3,1,1
+E1-048,frase28,question,3,1079,1,2684,3,1,1
+E1-048,frase29,question,3,1322,1,2685,3,1,1
+E1-048,frase30,question,3,1712,1,2686,3,1,1
+E1-048,frase32,question,3,1451,1,2688,3,1,1
+E1-048,frase6,dative,3,1487,1,398,3,1,1
+E1-048,frase8,dative,3,2839,1,400,3,1,1
+E1-049,frase02,dative,3,2151,2,402,3,0,1
+E1-049,frase05,dative,3,3259,1,405,3,1,1
+E1-049,frase09,noun phrase,3,1392,1,1545,3,1,1
+E1-049,frase10,noun phrase,3,1344,2,1546,3,0,1
+E1-049,frase12,noun phrase,3,2419,1,1548,3,1,1
+E1-049,frase14,noun phrase,3,1558,1,1550,3,1,1
+E1-049,frase15,noun phrase,3,3425,1,1551,3,1,1
+E1-049,frase16,noun phrase,3,3162,2,1552,3,0,1
+E1-049,frase18,third person,3,3947,1,3834,3,1,1
+E1-049,frase20,third person,3,3697,2,3836,3,0,1
+E1-049,frase23,third person,3,1635,2,3839,3,0,1
+E1-049,frase25,question,3,1663,2,2689,3,0,1
+E1-049,frase26,question,3,1805,1,2690,3,1,1
+E1-049,frase27,question,3,2591,2,2691,3,0,1
+E1-049,frase28,question,3,2218,1,2692,3,1,1
+E1-049,frase29,question,3,2765,2,2693,3,0,1
+E1-049,frase32,question,3,2773,2,2696,3,0,1
+E1-049,frase7,dative,3,1823,1,407,3,1,1
+E1-050,frase01,dative,3,1213,1,409,3,1,1
+E1-050,frase02,dative,3,705,1,410,3,1,1
+E1-050,frase03,dative,3,1909,1,411,3,1,1
+E1-050,frase04,dative,3,861,1,412,3,1,1
+E1-050,frase05,dative,3,968,1,413,3,1,1
+E1-050,frase09,noun phrase,3,830,1,1553,3,1,1
+E1-050,frase10,noun phrase,3,804,1,1554,3,1,1
+E1-050,frase11,noun phrase,3,1196,1,1555,3,1,1
+E1-050,frase12,noun phrase,3,1388,1,1556,3,1,1
+E1-050,frase13,noun phrase,3,741,1,1557,3,1,1
+E1-050,frase14,noun phrase,3,841,1,1558,3,1,1
+E1-050,frase15,noun phrase,3,993,1,1559,3,1,1
+E1-050,frase16,noun phrase,3,1130,1,1560,3,1,1
+E1-050,frase17,third person,3,843,1,3841,3,1,1
+E1-050,frase18,third person,3,2273,1,3842,3,1,1
+E1-050,frase19,third person,3,623,2,3843,3,0,1
+E1-050,frase20,third person,3,4299,1,3844,3,1,1
+E1-050,frase21,third person,3,2639,2,3845,3,0,1
+E1-050,frase22,third person,3,878,2,3846,3,0,1
+E1-050,frase23,third person,3,1119,2,3847,3,0,1
+E1-050,frase24,third person,3,1226,1,3848,3,1,1
+E1-050,frase26,question,3,904,1,2698,3,1,1
+E1-050,frase27,question,3,990,1,2699,3,1,1
+E1-050,frase28,question,3,1105,1,2700,3,1,1
+E1-050,frase29,question,3,905,1,2701,3,1,1
+E1-050,frase32,question,3,990,1,2704,3,1,1
+E1-050,frase6,dative,3,1137,1,414,3,1,1
+E1-050,frase7,dative,3,1500,1,415,3,1,1
+E1-050,frase8,dative,3,938,1,416,3,1,1
+E1-051,frase01,dative,3,3072,1,417,3,1,1
+E1-051,frase02,dative,3,3523,2,418,3,0,1
+E1-051,frase03,dative,3,3532,1,419,3,1,1
+E1-051,frase04,dative,3,2045,1,420,3,1,1
+E1-051,frase05,dative,3,2816,1,421,3,1,1
+E1-051,frase09,noun phrase,3,1586,1,1561,3,1,1
+E1-051,frase11,noun phrase,3,1807,1,1563,3,1,1
+E1-051,frase13,noun phrase,3,2206,1,1565,3,1,1
+E1-051,frase14,noun phrase,3,1394,1,1566,3,1,1
+E1-051,frase15,noun phrase,3,2482,1,1567,3,1,1
+E1-051,frase19,third person,3,2678,1,3851,3,1,1
+E1-051,frase23,third person,3,4012,1,3855,3,1,1
+E1-051,frase25,question,3,1541,2,2705,3,0,1
+E1-051,frase26,question,3,1122,1,2706,3,1,1
+E1-051,frase27,question,3,1427,1,2707,3,1,1
+E1-051,frase28,question,3,2850,2,2708,3,0,1
+E1-051,frase29,question,3,3762,1,2709,3,1,1
+E1-051,frase32,question,3,1707,2,2712,3,0,1
+E1-051,frase6,dative,3,4146,1,422,3,1,1
+E1-051,frase8,dative,3,2638,2,424,3,0,1
+E1-052,frase04,dative,3,1204,2,428,3,0,1
+E1-052,frase05,dative,3,1499,2,429,3,0,1
+E1-052,frase09,noun phrase,3,2541,1,1569,3,1,1
+E1-052,frase11,noun phrase,3,2018,2,1571,3,0,1
+E1-052,frase13,noun phrase,3,2402,1,1573,3,1,1
+E1-052,frase16,noun phrase,3,2192,1,1576,3,1,1
+E1-052,frase17,third person,3,1572,1,3857,3,1,1
+E1-052,frase19,third person,3,1940,1,3859,3,1,1
+E1-052,frase20,third person,3,2805,1,3860,3,1,1
+E1-052,frase21,third person,3,1322,2,3861,3,0,1
+E1-052,frase22,third person,3,3471,1,3862,3,1,1
+E1-052,frase23,third person,3,1885,2,3863,3,0,1
+E1-052,frase24,third person,3,2542,2,3864,3,0,1
+E1-052,frase25,question,3,2176,1,2713,3,1,1
+E1-052,frase26,question,3,1587,1,2714,3,1,1
+E1-052,frase27,question,3,2101,1,2715,3,1,1
+E1-052,frase28,question,3,2145,1,2716,3,1,1
+E1-052,frase7,dative,3,2945,1,431,3,1,1
+E1-053,frase02,dative,3,1883,2,434,3,0,1
+E1-053,frase03,dative,3,1229,1,435,3,1,1
+E1-053,frase04,dative,3,1036,1,436,3,1,1
+E1-053,frase05,dative,3,1441,1,437,3,1,1
+E1-053,frase09,noun phrase,3,1341,1,1577,3,1,1
+E1-053,frase10,noun phrase,3,1134,1,1578,3,1,1
+E1-053,frase11,noun phrase,3,1105,1,1579,3,1,1
+E1-053,frase12,noun phrase,3,1347,1,1580,3,1,1
+E1-053,frase13,noun phrase,3,1468,1,1581,3,1,1
+E1-053,frase14,noun phrase,3,1004,1,1582,3,1,1
+E1-053,frase15,noun phrase,3,1311,1,1583,3,1,1
+E1-053,frase16,noun phrase,3,1857,1,1584,3,1,1
+E1-053,frase17,third person,3,1388,1,3865,3,1,1
+E1-053,frase18,third person,3,1618,2,3866,3,0,1
+E1-053,frase19,third person,3,1629,2,3867,3,0,1
+E1-053,frase20,third person,3,989,2,3868,3,0,1
+E1-053,frase21,third person,3,1946,2,3869,3,0,1
+E1-053,frase22,third person,3,992,1,3870,3,1,1
+E1-053,frase23,third person,3,1088,1,3871,3,1,1
+E1-053,frase24,third person,3,2382,2,3872,3,0,1
+E1-053,frase26,question,3,1314,1,2722,3,1,1
+E1-053,frase27,question,3,1105,1,2723,3,1,1
+E1-053,frase28,question,3,932,1,2724,3,1,1
+E1-053,frase29,question,3,964,1,2725,3,1,1
+E1-053,frase30,question,3,1066,1,2726,3,1,1
+E1-053,frase31,question,3,1149,1,2727,3,1,1
+E1-053,frase32,question,3,1517,1,2728,3,1,1
+E1-053,frase6,dative,3,919,1,438,3,1,1
+E1-053,frase7,dative,3,1780,1,439,3,1,1
+E1-053,frase8,dative,3,1278,1,440,3,1,1
+E1-054,frase01,dative,3,1729,1,441,3,1,1
+E1-054,frase02,dative,3,1089,1,442,3,1,1
+E1-054,frase03,dative,3,1744,1,443,3,1,1
+E1-054,frase04,dative,3,1073,1,444,3,1,1
+E1-054,frase05,dative,3,1162,1,445,3,1,1
+E1-054,frase09,noun phrase,3,1007,1,1585,3,1,1
+E1-054,frase10,noun phrase,3,1396,1,1586,3,1,1
+E1-054,frase11,noun phrase,3,1057,1,1587,3,1,1
+E1-054,frase12,noun phrase,3,1596,1,1588,3,1,1
+E1-054,frase13,noun phrase,3,925,1,1589,3,1,1
+E1-054,frase14,noun phrase,3,1235,1,1590,3,1,1
+E1-054,frase15,noun phrase,3,1214,1,1591,3,1,1
+E1-054,frase16,noun phrase,3,2608,1,1592,3,1,1
+E1-054,frase17,third person,3,1599,1,3873,3,1,1
+E1-054,frase18,third person,3,3745,1,3874,3,1,1
+E1-054,frase19,third person,3,1264,1,3875,3,1,1
+E1-054,frase20,third person,3,2481,1,3876,3,1,1
+E1-054,frase21,third person,3,4550,2,3877,3,0,1
+E1-054,frase22,third person,3,2208,2,3878,3,0,1
+E1-054,frase23,third person,3,2628,1,3879,3,1,1
+E1-054,frase24,third person,3,2188,2,3880,3,0,1
+E1-054,frase26,question,3,934,1,2730,3,1,1
+E1-054,frase27,question,3,1070,1,2731,3,1,1
+E1-054,frase31,question,3,1231,1,2735,3,1,1
+E1-054,frase6,dative,3,1343,1,446,3,1,1
+E1-054,frase7,dative,3,2630,1,447,3,1,1
+E1-054,frase8,dative,3,1402,1,448,3,1,1
+E1-055,frase02,dative,3,1242,1,450,3,1,1
+E1-055,frase04,dative,3,1698,1,452,3,1,1
+E1-055,frase05,dative,3,2367,1,453,3,1,1
+E1-055,frase09,noun phrase,3,1807,1,1593,3,1,1
+E1-055,frase10,noun phrase,3,1344,1,1594,3,1,1
+E1-055,frase11,noun phrase,3,1452,1,1595,3,1,1
+E1-055,frase12,noun phrase,3,2061,1,1596,3,1,1
+E1-055,frase13,noun phrase,3,1630,1,1597,3,1,1
+E1-055,frase14,noun phrase,3,1652,1,1598,3,1,1
+E1-055,frase15,noun phrase,3,1442,1,1599,3,1,1
+E1-055,frase16,noun phrase,3,1759,1,1600,3,1,1
+E1-055,frase17,third person,3,1247,1,3881,3,1,1
+E1-055,frase18,third person,3,2294,2,3882,3,0,1
+E1-055,frase19,third person,3,1295,1,3883,3,1,1
+E1-055,frase20,third person,3,1129,1,3884,3,1,1
+E1-055,frase21,third person,3,3101,2,3885,3,0,1
+E1-055,frase22,third person,3,2143,2,3886,3,0,1
+E1-055,frase23,third person,3,1512,1,3887,3,1,1
+E1-055,frase24,third person,3,1712,2,3888,3,0,1
+E1-055,frase25,question,3,1719,1,2737,3,1,1
+E1-055,frase31,question,3,1054,1,2743,3,1,1
+E1-055,frase6,dative,3,1562,1,454,3,1,1
+E1-055,frase8,dative,3,1720,1,456,3,1,1
+E1-056,frase04,dative,3,3806,2,460,3,0,1
+E1-056,frase05,dative,3,1943,1,461,3,1,1
+E1-056,frase10,noun phrase,3,1955,2,1602,3,0,1
+E1-056,frase13,noun phrase,3,4724,1,1605,3,1,1
+E1-056,frase14,noun phrase,3,1391,2,1606,3,0,1
+E1-056,frase15,noun phrase,3,2077,1,1607,3,1,1
+E1-056,frase16,noun phrase,3,1780,1,1608,3,1,1
+E1-056,frase19,third person,3,2540,2,3891,3,0,1
+E1-056,frase20,third person,3,2191,1,3892,3,1,1
+E1-056,frase21,third person,3,1448,1,3893,3,1,1
+E1-056,frase23,third person,3,2112,2,3895,3,0,1
+E1-056,frase24,third person,3,4240,2,3896,3,0,1
+E1-056,frase25,question,3,1669,1,2745,3,1,1
+E1-056,frase27,question,3,1553,2,2747,3,0,1
+E1-056,frase31,question,3,1640,1,2751,3,1,1
+E1-056,frase8,dative,3,1425,1,464,3,1,1
+E1-057,frase01,dative,3,1570,1,465,3,1,1
+E1-057,frase02,dative,3,3844,1,466,3,1,1
+E1-057,frase03,dative,3,1195,1,467,3,1,1
+E1-057,frase04,dative,3,1030,1,468,3,1,1
+E1-057,frase05,dative,3,1009,1,469,3,1,1
+E1-057,frase09,noun phrase,3,804,1,1609,3,1,1
+E1-057,frase10,noun phrase,3,885,1,1610,3,1,1
+E1-057,frase11,noun phrase,3,1281,1,1611,3,1,1
+E1-057,frase12,noun phrase,3,1231,1,1612,3,1,1
+E1-057,frase13,noun phrase,3,1825,1,1613,3,1,1
+E1-057,frase14,noun phrase,3,1111,1,1614,3,1,1
+E1-057,frase15,noun phrase,3,1264,1,1615,3,1,1
+E1-057,frase16,noun phrase,3,1412,1,1616,3,1,1
+E1-057,frase17,third person,3,1195,1,3897,3,1,1
+E1-057,frase18,third person,3,1953,1,3898,3,1,1
+E1-057,frase19,third person,3,1747,2,3899,3,0,1
+E1-057,frase20,third person,3,1250,2,3900,3,0,1
+E1-057,frase21,third person,3,1840,2,3901,3,0,1
+E1-057,frase22,third person,3,1588,1,3902,3,1,1
+E1-057,frase24,third person,3,1614,2,3904,3,0,1
+E1-057,frase27,question,3,1679,1,2755,3,1,1
+E1-057,frase28,question,3,897,1,2756,3,1,1
+E1-057,frase6,dative,3,1285,1,470,3,1,1
+E1-057,frase7,dative,3,2667,2,471,3,0,1
+E1-057,frase8,dative,3,1857,1,472,3,1,1
+E1-058,frase02,dative,3,4476,2,474,3,0,1
+E1-058,frase09,noun phrase,3,2767,2,1617,2,0,1
+E1-058,frase11,noun phrase,3,1839,1,1619,3,1,1
+E1-058,frase12,noun phrase,3,3468,2,1620,3,0,1
+E1-058,frase14,noun phrase,3,3052,1,1622,3,1,1
+E1-058,frase22,third person,3,3583,1,3910,3,1,1
+E1-058,frase23,third person,3,3479,2,3911,3,0,1
+E1-058,frase27,question,3,3788,2,2763,3,0,1
+E1-058,frase28,question,3,2976,2,2764,3,0,1
+E1-058,frase29,question,3,2080,2,2765,3,0,1
+E1-058,frase32,question,3,3460,1,2768,3,1,1
+E1-058,frase6,dative,3,3101,2,478,3,0,1
+E1-059,frase02,dative,3,1855,1,506,3,1,1
+E1-059,frase03,dative,3,3654,2,507,3,0,1
+E1-059,frase04,dative,3,2082,1,508,3,1,1
+E1-059,frase05,dative,3,1589,1,509,3,1,1
+E1-059,frase10,noun phrase,3,1049,1,1650,3,1,1
+E1-059,frase11,noun phrase,3,2224,1,1651,3,1,1
+E1-059,frase12,noun phrase,3,2274,1,1652,3,1,1
+E1-059,frase13,noun phrase,3,1599,1,1653,3,1,1
+E1-059,frase14,noun phrase,3,901,1,1654,3,1,1
+E1-059,frase15,noun phrase,3,1948,1,1655,3,1,1
+E1-059,frase16,noun phrase,3,2138,1,1656,3,1,1
+E1-059,frase19,third person,3,1070,1,3939,3,1,1
+E1-059,frase20,third person,3,1551,2,3940,3,0,1
+E1-059,frase21,third person,3,2479,2,3941,3,0,1
+E1-059,frase23,third person,3,2334,1,3943,3,1,1
+E1-059,frase25,question,3,3535,1,2793,3,1,1
+E1-059,frase27,question,3,1544,1,2795,3,1,1
+E1-059,frase28,question,3,1966,2,2796,3,0,1
+E1-059,frase30,question,3,1562,2,2798,3,0,1
+E1-059,frase6,dative,3,2267,1,510,3,1,1
+E1-060,frase01,dative,3,1775,1,513,3,1,1
+E1-060,frase02,dative,3,1189,1,514,3,1,1
+E1-060,frase03,dative,3,2501,2,515,3,0,1
+E1-060,frase04,dative,3,1288,1,516,3,1,1
+E1-060,frase05,dative,3,1252,1,517,3,1,1
+E1-060,frase09,noun phrase,3,1317,1,1657,3,1,1
+E1-060,frase10,noun phrase,3,1836,1,1658,3,1,1
+E1-060,frase11,noun phrase,3,1153,1,1659,3,1,1
+E1-060,frase12,noun phrase,3,1269,1,1660,3,1,1
+E1-060,frase13,noun phrase,3,1484,1,1661,3,1,1
+E1-060,frase14,noun phrase,3,1191,1,1662,3,1,1
+E1-060,frase15,noun phrase,3,2116,1,1663,3,1,1
+E1-060,frase16,noun phrase,3,1552,1,1664,3,1,1
+E1-060,frase17,third person,3,1386,1,3945,3,1,1
+E1-060,frase18,third person,3,1884,1,3946,3,1,1
+E1-060,frase19,third person,3,1292,2,3947,3,0,1
+E1-060,frase21,third person,3,2028,2,3949,3,0,1
+E1-060,frase24,third person,3,1800,1,3952,3,1,1
+E1-060,frase28,question,3,1335,1,2804,3,1,1
+E1-060,frase6,dative,3,1250,1,518,3,1,1
+E1-060,frase8,dative,3,2194,2,520,3,0,1
+E1-061,frase02,dative,3,3512,1,522,3,1,1
+E1-061,frase03,dative,3,3276,2,523,3,0,1
+E1-061,frase04,dative,3,2931,1,524,3,1,1
+E1-061,frase05,dative,3,1548,1,525,3,1,1
+E1-061,frase15,noun phrase,3,3940,2,1671,3,0,1
+E1-061,frase16,noun phrase,3,3716,1,1672,3,1,1
+E1-061,frase18,third person,3,2220,1,3954,3,1,1
+E1-061,frase19,third person,3,3268,2,3955,3,0,1
+E1-061,frase20,third person,3,3143,2,3956,3,0,1
+E1-061,frase21,third person,3,3644,2,3957,3,0,1
+E1-061,frase22,third person,3,2843,1,3958,3,1,1
+E1-061,frase23,third person,3,4227,1,3959,3,1,1
+E1-061,frase25,question,3,3235,1,2809,3,1,1
+E1-061,frase26,question,3,2616,1,2810,3,1,1
+E1-061,frase27,question,3,3363,1,2811,3,1,1
+E1-061,frase28,question,3,4048,1,2812,3,1,1
+E1-061,frase29,question,3,2827,2,2813,3,0,1
+E1-062,frase01,dative,3,1548,1,529,3,1,1
+E1-062,frase02,dative,3,734,1,530,3,1,1
+E1-062,frase03,dative,3,873,1,531,3,1,1
+E1-062,frase04,dative,3,1770,1,532,3,1,1
+E1-062,frase05,dative,3,1152,1,533,3,1,1
+E1-062,frase09,noun phrase,3,1263,1,1673,3,1,1
+E1-062,frase10,noun phrase,3,1296,1,1674,3,1,1
+E1-062,frase11,noun phrase,3,1136,1,1675,3,1,1
+E1-062,frase12,noun phrase,3,1718,1,1676,3,1,1
+E1-062,frase14,noun phrase,3,613,1,1678,3,1,1
+E1-062,frase15,noun phrase,3,515,1,1679,3,1,1
+E1-062,frase16,noun phrase,3,725,1,1680,3,1,1
+E1-062,frase17,third person,3,1105,1,3961,3,1,1
+E1-062,frase18,third person,3,2304,1,3962,3,1,1
+E1-062,frase20,third person,3,790,1,3964,3,1,1
+E1-062,frase21,third person,3,1057,2,3965,3,0,1
+E1-062,frase22,third person,3,2388,1,3966,3,1,1
+E1-062,frase23,third person,3,4060,1,3967,3,1,1
+E1-062,frase24,third person,3,2798,2,3968,3,0,1
+E1-062,frase25,question,3,1120,1,2817,3,1,1
+E1-062,frase26,question,3,1150,1,2818,3,1,1
+E1-062,frase27,question,3,1045,1,2819,3,1,1
+E1-062,frase28,question,3,1285,1,2820,3,1,1
+E1-062,frase29,question,3,1040,1,2821,3,1,1
+E1-062,frase30,question,3,1150,1,2822,3,1,1
+E1-062,frase31,question,3,622,1,2823,3,1,1
+E1-062,frase32,question,3,1263,1,2824,3,1,1
+E1-062,frase6,dative,3,805,1,534,3,1,1
+E1-062,frase7,dative,3,2004,1,535,3,1,1
+E1-062,frase8,dative,3,1635,1,536,3,1,1
+E1-063,frase01,dative,3,3166,1,537,3,1,1
+E1-063,frase02,dative,3,3072,2,538,3,0,1
+E1-063,frase03,dative,3,2704,1,539,3,1,1
+E1-063,frase05,dative,3,2088,1,541,3,1,1
+E1-063,frase09,noun phrase,3,1220,1,1681,3,1,1
+E1-063,frase10,noun phrase,3,2931,2,1682,3,0,1
+E1-063,frase11,noun phrase,3,1935,1,1683,3,1,1
+E1-063,frase12,noun phrase,3,2223,1,1684,3,1,1
+E1-063,frase13,noun phrase,3,1647,1,1685,3,1,1
+E1-063,frase14,noun phrase,3,1188,1,1686,3,1,1
+E1-063,frase15,noun phrase,3,2128,1,1687,3,1,1
+E1-063,frase16,noun phrase,3,2248,1,1688,3,1,1
+E1-063,frase17,third person,3,2486,2,3969,3,0,1
+E1-063,frase21,third person,3,2646,2,3973,3,0,1
+E1-063,frase26,question,3,2259,2,2826,2,0,1
+E1-063,frase29,question,3,3159,1,2829,3,1,1
+E1-063,frase30,question,3,3184,1,2830,3,1,1
+E1-063,frase7,dative,3,3433,1,543,3,1,1
+E1-064,frase02,dative,3,130,2,594,3,0,1
+E1-064,frase03,dative,3,941,2,595,3,0,1
+E1-064,frase05,dative,3,2528,1,597,3,1,1
+E1-064,frase10,noun phrase,3,2043,1,1738,3,1,1
+E1-064,frase12,noun phrase,3,1196,2,1740,3,0,1
+E1-064,frase13,noun phrase,3,220,2,1741,3,0,1
+E1-064,frase15,noun phrase,3,1346,1,1743,3,1,1
+E1-064,frase16,noun phrase,3,3791,2,1744,2,0,1
+E1-064,frase17,third person,3,847,2,4025,3,0,1
+E1-064,frase18,third person,3,699,2,4026,2,0,1
+E1-064,frase21,third person,3,2381,2,4029,3,0,1
+E1-064,frase22,third person,3,1121,1,4030,3,1,1
+E1-064,frase23,third person,3,2174,1,4031,3,1,1
+E1-064,frase24,third person,3,18,1,4032,3,1,1
+E1-064,frase25,question,3,1503,1,2881,3,1,1
+E1-064,frase27,question,3,1143,1,2883,3,1,1
+E1-064,frase28,question,3,1673,2,2884,3,0,1
+E1-064,frase29,question,3,1255,2,2885,3,0,1
+E1-065,frase01,dative,3,1628,1,609,3,1,1
+E1-065,frase02,dative,3,1644,1,610,3,1,1
+E1-065,frase03,dative,3,2384,1,611,3,1,1
+E1-065,frase05,dative,3,1894,1,613,3,1,1
+E1-065,frase09,noun phrase,3,1567,1,1753,3,1,1
+E1-065,frase10,noun phrase,3,1088,1,1754,3,1,1
+E1-065,frase11,noun phrase,3,1396,1,1755,3,1,1
+E1-065,frase12,noun phrase,3,1203,1,1756,3,1,1
+E1-065,frase13,noun phrase,3,1981,1,1757,3,1,1
+E1-065,frase14,noun phrase,3,1489,1,1758,3,1,1
+E1-065,frase15,noun phrase,3,1774,1,1759,3,1,1
+E1-065,frase16,noun phrase,3,2754,1,1760,3,1,1
+E1-065,frase18,third person,3,2449,2,4042,3,0,1
+E1-065,frase21,third person,3,2266,2,4045,3,0,1
+E1-065,frase22,third person,3,2388,1,4046,3,1,1
+E1-065,frase23,third person,3,1378,2,4047,3,0,1
+E1-065,frase25,question,3,1665,1,2897,3,1,1
+E1-065,frase26,question,3,2703,1,2898,3,1,1
+E1-065,frase27,question,3,1984,1,2899,3,1,1
+E1-065,frase28,question,3,2018,2,2900,3,0,1
+E1-065,frase29,question,3,1551,2,2901,3,0,1
+E1-065,frase30,question,3,2162,1,2902,3,1,1
+E1-065,frase8,dative,3,1790,1,616,3,1,1
+E1-066,frase01,dative,3,1151,1,617,3,1,1
+E1-066,frase02,dative,3,956,1,618,3,1,1
+E1-066,frase03,dative,3,1253,1,619,3,1,1
+E1-066,frase04,dative,3,949,1,620,3,1,1
+E1-066,frase05,dative,3,1057,1,621,3,1,1
+E1-066,frase10,noun phrase,3,1308,1,1762,3,1,1
+E1-066,frase11,noun phrase,3,1442,1,1763,3,1,1
+E1-066,frase12,noun phrase,3,1053,1,1764,3,1,1
+E1-066,frase13,noun phrase,3,1005,1,1765,3,1,1
+E1-066,frase14,noun phrase,3,661,1,1766,3,1,1
+E1-066,frase15,noun phrase,3,945,1,1767,3,1,1
+E1-066,frase16,noun phrase,3,1313,1,1768,3,1,1
+E1-066,frase18,third person,3,2434,1,4050,3,1,1
+E1-066,frase19,third person,3,1008,2,4051,3,0,1
+E1-066,frase20,third person,3,1026,1,4052,3,1,1
+E1-066,frase21,third person,3,1249,2,4053,3,0,1
+E1-066,frase22,third person,3,1983,2,4054,3,0,1
+E1-066,frase25,question,3,1013,1,2905,3,1,1
+E1-066,frase26,question,3,977,1,2906,3,1,1
+E1-066,frase27,question,3,820,1,2907,3,1,1
+E1-066,frase28,question,3,861,1,2908,3,1,1
+E1-066,frase29,question,3,766,1,2909,3,1,1
+E1-066,frase30,question,3,972,1,2910,3,1,1
+E1-066,frase32,question,3,1119,1,2912,3,1,1
+E1-066,frase6,dative,3,1158,1,622,3,1,1
+E1-066,frase7,dative,3,1580,1,623,3,1,1
+E1-066,frase8,dative,3,1493,1,624,3,1,1
+E1-067,frase02,dative,3,1251,1,554,3,1,1
+E1-067,frase03,dative,3,1807,1,555,3,1,1
+E1-067,frase04,dative,3,939,1,556,3,1,1
+E1-067,frase05,dative,3,1560,1,557,3,1,1
+E1-067,frase09,noun phrase,3,1378,1,1697,3,1,1
+E1-067,frase11,noun phrase,3,1829,1,1699,3,1,1
+E1-067,frase12,noun phrase,3,2098,1,1700,3,1,1
+E1-067,frase13,noun phrase,3,1738,1,1701,3,1,1
+E1-067,frase14,noun phrase,3,1295,1,1702,3,1,1
+E1-067,frase15,noun phrase,3,1452,1,1703,3,1,1
+E1-067,frase16,noun phrase,3,1642,1,1704,3,1,1
+E1-067,frase17,third person,3,1291,1,3985,3,1,1
+E1-067,frase18,third person,3,2455,1,3986,3,1,1
+E1-067,frase19,third person,3,3121,1,3987,3,1,1
+E1-067,frase20,third person,3,1824,1,3988,3,1,1
+E1-067,frase21,third person,3,3784,2,3989,3,0,1
+E1-067,frase22,third person,3,3468,1,3990,3,1,1
+E1-067,frase23,third person,3,1509,1,3991,3,1,1
+E1-067,frase24,third person,3,1123,1,3992,3,1,1
+E1-067,frase25,question,3,1036,1,2841,3,1,1
+E1-067,frase26,question,3,2170,1,2842,3,1,1
+E1-067,frase27,question,3,1265,1,2843,3,1,1
+E1-067,frase28,question,3,2020,1,2844,3,1,1
+E1-067,frase29,question,3,1605,1,2845,3,1,1
+E1-067,frase30,question,3,1001,1,2846,3,1,1
+E1-067,frase31,question,3,1432,1,2847,3,1,1
+E1-067,frase32,question,3,1096,1,2848,3,1,1
+E1-067,frase6,dative,3,1490,1,558,3,1,1
+E1-067,frase7,dative,3,5849,1,559,3,1,1
+E1-067,frase8,dative,3,1340,1,560,3,1,1
+E1-068,frase01,dative,3,1133,1,561,3,1,1
+E1-068,frase02,dative,3,1076,1,562,3,1,1
+E1-068,frase03,dative,3,1316,1,563,3,1,1
+E1-068,frase05,dative,3,1067,1,565,3,1,1
+E1-068,frase09,noun phrase,3,1345,1,1705,3,1,1
+E1-068,frase10,noun phrase,3,1108,1,1706,3,1,1
+E1-068,frase11,noun phrase,3,1500,1,1707,3,1,1
+E1-068,frase12,noun phrase,3,1027,1,1708,3,1,1
+E1-068,frase13,noun phrase,3,948,1,1709,3,1,1
+E1-068,frase14,noun phrase,3,972,1,1710,3,1,1
+E1-068,frase15,noun phrase,3,1201,1,1711,3,1,1
+E1-068,frase16,noun phrase,3,1407,1,1712,3,1,1
+E1-068,frase17,third person,3,1232,1,3993,3,1,1
+E1-068,frase18,third person,3,1460,1,3994,3,1,1
+E1-068,frase19,third person,3,1242,2,3995,3,0,1
+E1-068,frase20,third person,3,1105,1,3996,3,1,1
+E1-068,frase21,third person,3,994,2,3997,3,0,1
+E1-068,frase22,third person,3,1063,1,3998,3,1,1
+E1-068,frase23,third person,3,2433,1,3999,3,1,1
+E1-068,frase24,third person,3,1381,2,4000,3,0,1
+E1-068,frase25,question,3,1121,1,2849,3,1,1
+E1-068,frase26,question,3,1365,1,2850,3,1,1
+E1-068,frase27,question,3,1456,1,2851,3,1,1
+E1-068,frase29,question,3,957,1,2853,3,1,1
+E1-068,frase31,question,3,866,1,2855,3,1,1
+E1-068,frase6,dative,3,1405,1,566,3,1,1
+E1-068,frase7,dative,3,1890,1,567,3,1,1
+E1-068,frase8,dative,3,1266,1,568,3,1,1
+E1-069,frase02,dative,3,1392,1,546,3,1,1
+E1-069,frase03,dative,3,2610,1,547,3,1,1
+E1-069,frase04,dative,3,1910,1,548,3,1,1
+E1-069,frase05,dative,3,1431,1,549,3,1,1
+E1-069,frase09,noun phrase,3,1952,1,1689,3,1,1
+E1-069,frase10,noun phrase,3,3284,2,1690,3,0,1
+E1-069,frase11,noun phrase,3,1544,1,1691,3,1,1
+E1-069,frase12,noun phrase,3,1491,1,1692,3,1,1
+E1-069,frase13,noun phrase,3,1264,1,1693,3,1,1
+E1-069,frase14,noun phrase,3,1556,1,1694,3,1,1
+E1-069,frase15,noun phrase,3,1484,1,1695,3,1,1
+E1-069,frase16,noun phrase,3,0,1,1696,3,1,1
+E1-069,frase17,third person,3,2196,1,3977,3,1,1
+E1-069,frase18,third person,3,2611,2,3978,3,0,1
+E1-069,frase19,third person,3,2144,1,3979,3,1,1
+E1-069,frase20,third person,3,2564,1,3980,3,1,1
+E1-069,frase21,third person,3,2552,1,3981,3,1,1
+E1-069,frase22,third person,3,3472,1,3982,3,1,1
+E1-069,frase23,third person,3,2772,2,3983,3,0,1
+E1-069,frase24,third person,3,2769,2,3984,3,0,1
+E1-069,frase25,question,3,1979,1,2833,3,1,1
+E1-069,frase26,question,3,1364,1,2834,3,1,1
+E1-069,frase27,question,3,1404,1,2835,3,1,1
+E1-069,frase28,question,3,1288,1,2836,3,1,1
+E1-069,frase29,question,3,1845,1,2837,3,1,1
+E1-069,frase30,question,3,2409,1,2838,3,1,1
+E1-069,frase31,question,3,1423,1,2839,3,1,1
+E1-069,frase32,question,3,1348,1,2840,3,1,1
+E1-069,frase6,dative,3,2195,1,550,3,1,1
+E1-069,frase7,dative,3,2875,1,551,3,1,1
+E1-069,frase8,dative,3,2267,1,552,3,1,1
+E1-070,frase01,dative,3,930,1,585,3,1,1
+E1-070,frase02,dative,3,1236,1,586,3,1,1
+E1-070,frase03,dative,3,894,1,587,3,1,1
+E1-070,frase04,dative,3,1120,1,588,3,1,1
+E1-070,frase05,dative,3,1188,1,589,3,1,1
+E1-070,frase09,noun phrase,3,989,1,1729,3,1,1
+E1-070,frase10,noun phrase,3,1404,1,1730,3,1,1
+E1-070,frase11,noun phrase,3,1984,1,1731,3,1,1
+E1-070,frase12,noun phrase,3,995,1,1732,3,1,1
+E1-070,frase13,noun phrase,3,878,1,1733,3,1,1
+E1-070,frase14,noun phrase,3,1170,1,1734,3,1,1
+E1-070,frase15,noun phrase,3,861,1,1735,3,1,1
+E1-070,frase16,noun phrase,3,1888,1,1736,3,1,1
+E1-070,frase17,third person,3,763,1,4017,3,1,1
+E1-070,frase18,third person,3,2109,1,4018,3,1,1
+E1-070,frase19,third person,3,1270,1,4019,3,1,1
+E1-070,frase20,third person,3,2414,1,4020,3,1,1
+E1-070,frase21,third person,3,892,1,4021,3,1,1
+E1-070,frase22,third person,3,893,1,4022,3,1,1
+E1-070,frase24,third person,3,1972,2,4024,3,0,1
+E1-070,frase25,question,3,1666,1,2873,3,1,1
+E1-070,frase26,question,3,1225,1,2874,3,1,1
+E1-070,frase27,question,3,821,1,2875,3,1,1
+E1-070,frase28,question,3,644,1,2876,3,1,1
+E1-070,frase7,dative,3,1774,1,591,3,1,1
+E1-070,frase8,dative,3,1237,1,592,3,1,1
+E1-071,frase02,dative,3,936,1,570,3,1,1
+E1-071,frase03,dative,3,1216,1,571,3,1,1
+E1-071,frase04,dative,3,1067,1,572,3,1,1
+E1-071,frase05,dative,3,1326,1,573,3,1,1
+E1-071,frase09,noun phrase,3,1247,1,1713,3,1,1
+E1-071,frase10,noun phrase,3,1094,1,1714,3,1,1
+E1-071,frase11,noun phrase,3,947,1,1715,3,1,1
+E1-071,frase12,noun phrase,3,1620,1,1716,3,1,1
+E1-071,frase13,noun phrase,3,1068,1,1717,3,1,1
+E1-071,frase14,noun phrase,3,939,1,1718,3,1,1
+E1-071,frase15,noun phrase,3,1355,1,1719,3,1,1
+E1-071,frase16,noun phrase,3,1379,1,1720,3,1,1
+E1-071,frase17,third person,3,1000,1,4001,3,1,1
+E1-071,frase18,third person,3,2155,1,4002,3,1,1
+E1-071,frase19,third person,3,1023,2,4003,3,0,1
+E1-071,frase20,third person,3,1772,1,4004,3,1,1
+E1-071,frase21,third person,3,1572,2,4005,3,0,1
+E1-071,frase22,third person,3,1560,2,4006,3,0,1
+E1-071,frase23,third person,3,1735,1,4007,3,1,1
+E1-071,frase24,third person,3,1068,1,4008,3,1,1
+E1-071,frase25,question,3,620,1,2857,3,1,1
+E1-071,frase26,question,3,1124,1,2858,3,1,1
+E1-071,frase27,question,3,852,1,2859,3,1,1
+E1-071,frase28,question,3,1120,1,2860,3,1,1
+E1-071,frase29,question,3,1379,1,2861,3,1,1
+E1-071,frase32,question,3,1145,1,2864,3,1,1
+E1-071,frase8,dative,3,819,1,576,3,1,1
+E1-072,frase02,dative,3,3031,2,578,3,0,1
+E1-072,frase04,dative,3,301,1,580,3,1,1
+E1-072,frase05,dative,3,2448,1,581,3,1,1
+E1-072,frase14,noun phrase,3,1041,1,1726,3,1,1
+E1-072,frase15,noun phrase,3,3619,1,1727,3,1,1
+E1-072,frase19,third person,3,372,1,4011,3,1,1
+E1-072,frase21,third person,3,2688,2,4013,3,0,1
+E1-072,frase25,question,3,1902,1,2865,3,1,1
+E1-072,frase27,question,3,1808,1,2867,3,1,1
+E1-072,frase8,dative,3,1902,2,584,3,0,1
+E1-073,frase01,dative,3,1375,1,601,3,1,1
+E1-073,frase02,dative,3,1023,1,602,3,1,1
+E1-073,frase03,dative,3,1226,1,603,3,1,1
+E1-073,frase04,dative,3,1199,1,604,3,1,1
+E1-073,frase05,dative,3,1425,1,605,3,1,1
+E1-073,frase09,noun phrase,3,1629,1,1745,3,1,1
+E1-073,frase10,noun phrase,3,1088,1,1746,3,1,1
+E1-073,frase11,noun phrase,3,971,1,1747,3,1,1
+E1-073,frase12,noun phrase,3,1469,1,1748,3,1,1
+E1-073,frase13,noun phrase,3,922,1,1749,3,1,1
+E1-073,frase14,noun phrase,3,1226,1,1750,3,1,1
+E1-073,frase15,noun phrase,3,932,1,1751,3,1,1
+E1-073,frase16,noun phrase,3,1300,1,1752,3,1,1
+E1-073,frase17,third person,3,859,1,4033,3,1,1
+E1-073,frase18,third person,3,1534,1,4034,3,1,1
+E1-073,frase19,third person,3,2659,1,4035,3,1,1
+E1-073,frase20,third person,3,4140,1,4036,3,1,1
+E1-073,frase21,third person,3,2048,2,4037,3,0,1
+E1-073,frase23,third person,3,1681,1,4039,3,1,1
+E1-073,frase24,third person,3,2399,2,4040,3,0,1
+E1-073,frase25,question,3,928,1,2889,3,1,1
+E1-073,frase26,question,3,684,1,2890,3,1,1
+E1-073,frase27,question,3,1102,1,2891,3,1,1
+E1-073,frase28,question,3,629,1,2892,3,1,1
+E1-073,frase29,question,3,843,1,2893,3,1,1
+E1-073,frase31,question,3,831,1,2895,3,1,1
+E1-073,frase32,question,3,1002,1,2896,3,1,1
+E1-073,frase6,dative,3,1135,1,606,3,1,1
+E1-073,frase8,dative,3,1518,1,608,3,1,1
+E1-074,frase01,dative,3,1528,1,641,3,1,1
+E1-074,frase02,dative,3,3040,1,642,3,1,1
+E1-074,frase03,dative,3,1373,1,643,3,1,1
+E1-074,frase04,dative,3,1239,1,644,3,1,1
+E1-074,frase05,dative,3,2108,1,645,3,1,1
+E1-074,frase09,noun phrase,3,1064,1,1785,3,1,1
+E1-074,frase10,noun phrase,3,1408,1,1786,3,1,1
+E1-074,frase11,noun phrase,3,2323,1,1787,3,1,1
+E1-074,frase12,noun phrase,3,1583,1,1788,3,1,1
+E1-074,frase13,noun phrase,3,2264,1,1789,3,1,1
+E1-074,frase14,noun phrase,3,1392,1,1790,3,1,1
+E1-074,frase15,noun phrase,3,1324,1,1791,3,1,1
+E1-074,frase17,third person,3,2092,1,4073,3,1,1
+E1-074,frase18,third person,3,4736,2,4074,3,0,1
+E1-074,frase19,third person,3,3924,2,4075,3,0,1
+E1-074,frase20,third person,3,2571,1,4076,3,1,1
+E1-074,frase21,third person,3,1839,1,4077,3,1,1
+E1-074,frase23,third person,3,2080,1,4079,3,1,1
+E1-074,frase24,third person,3,1832,2,4080,3,0,1
+E1-074,frase25,question,3,2076,1,2929,3,1,1
+E1-074,frase26,question,3,1300,1,2930,3,1,1
+E1-074,frase27,question,3,1204,1,2931,3,1,1
+E1-074,frase6,dative,3,1453,1,646,3,1,1
+E1-074,frase7,dative,3,2387,1,647,3,1,1
+E1-074,frase8,dative,3,2216,1,648,3,1,1
+E1-075,frase02,dative,3,2703,2,634,3,0,1
+E1-075,frase03,dative,3,3796,1,635,3,1,1
+E1-075,frase09,noun phrase,3,4584,2,1777,3,0,1
+E1-075,frase12,noun phrase,3,4285,2,1780,3,0,1
+E1-075,frase14,noun phrase,3,1763,1,1782,3,1,1
+E1-075,frase15,noun phrase,3,2886,2,1783,3,0,1
+E1-075,frase16,noun phrase,3,1123,1,1784,3,1,1
+E1-075,frase17,third person,3,2931,2,4065,3,0,1
+E1-075,frase18,third person,3,2492,1,4066,3,1,1
+E1-075,frase20,third person,3,3196,1,4068,3,1,1
+E1-075,frase21,third person,3,2738,2,4069,3,0,1
+E1-075,frase24,third person,3,3271,2,4072,3,0,1
+E1-075,frase25,question,3,2788,1,2921,3,1,1
+E1-075,frase26,question,3,4723,1,2922,3,1,1
+E1-075,frase27,question,3,2239,1,2923,2,1,1
+E1-075,frase28,question,3,2280,2,2924,3,0,1
+E1-075,frase29,question,3,4103,1,2925,3,1,1
+E1-075,frase30,question,3,2122,1,2926,3,1,1
+E1-075,frase31,question,3,2444,1,2927,3,1,1
+E1-075,frase32,question,3,4887,1,2928,3,1,1
+E1-075,frase6,dative,3,4459,1,638,3,1,1
+E1-076,frase01,dative,3,1825,1,625,3,1,1
+E1-076,frase03,dative,3,1522,1,627,3,1,1
+E1-076,frase04,dative,3,1500,1,628,3,1,1
+E1-076,frase05,dative,3,1276,1,629,3,1,1
+E1-076,frase09,noun phrase,3,1554,1,1769,3,1,1
+E1-076,frase14,noun phrase,3,1435,1,1774,3,1,1
+E1-076,frase15,noun phrase,3,1420,1,1775,3,1,1
+E1-076,frase20,third person,3,2801,2,4060,3,0,1
+E1-076,frase21,third person,3,1210,1,4061,3,1,1
+E1-076,frase22,third person,3,1739,2,4062,3,0,1
+E1-076,frase23,third person,3,2322,2,4063,3,0,1
+E1-076,frase25,question,3,1463,1,2913,3,1,1
+E1-076,frase26,question,3,1854,1,2914,3,1,1
+E1-076,frase27,question,3,1254,1,2915,3,1,1
+E1-076,frase28,question,3,2097,1,2916,3,1,1
+E1-076,frase30,question,3,2208,2,2918,2,0,1
+E1-076,frase31,question,3,1328,1,2919,3,1,1
+E1-076,frase32,question,3,2463,1,2920,3,1,1
+E1-076,frase8,dative,3,1651,1,632,3,1,1
+E1-077,frase01,dative,3,2789,2,649,3,0,1
+E1-077,frase02,dative,3,3348,2,650,3,0,1
+E1-077,frase03,dative,3,2556,1,651,3,1,1
+E1-077,frase04,dative,3,3227,1,652,3,1,1
+E1-077,frase05,dative,3,1984,1,653,3,1,1
+E1-077,frase09,noun phrase,3,2360,1,1793,3,1,1
+E1-077,frase10,noun phrase,3,3296,1,1794,3,1,1
+E1-077,frase11,noun phrase,3,4518,2,1795,3,0,1
+E1-077,frase12,noun phrase,3,2640,1,1796,3,1,1
+E1-077,frase13,noun phrase,3,2392,1,1797,3,1,1
+E1-077,frase14,noun phrase,3,1248,1,1798,3,1,1
+E1-077,frase15,noun phrase,3,2291,1,1799,3,1,1
+E1-077,frase16,noun phrase,3,3088,1,1800,3,1,1
+E1-077,frase19,third person,3,1958,2,4083,3,0,1
+E1-077,frase21,third person,3,2640,2,4085,3,0,1
+E1-077,frase24,third person,3,4568,1,4088,3,1,1
+E1-077,frase25,question,3,1755,1,2937,3,1,1
+E1-077,frase26,question,3,2160,1,2938,3,1,1
+E1-077,frase27,question,3,2840,2,2939,3,0,1
+E1-077,frase28,question,3,1947,1,2940,3,1,1
+E1-077,frase31,question,3,3347,1,2943,3,1,1
+E1-077,frase6,dative,3,2115,1,654,3,1,1
+E1-077,frase8,dative,3,2655,1,656,3,1,1
+E1-078,frase01,dative,3,1453,1,657,3,1,1
+E1-078,frase02,dative,3,1089,1,658,3,1,1
+E1-078,frase03,dative,3,1726,1,659,3,1,1
+E1-078,frase04,dative,3,1438,1,660,3,1,1
+E1-078,frase05,dative,3,1244,1,661,3,1,1
+E1-078,frase09,noun phrase,3,1293,1,1801,3,1,1
+E1-078,frase10,noun phrase,3,1205,1,1802,3,1,1
+E1-078,frase11,noun phrase,3,2046,1,1803,3,1,1
+E1-078,frase12,noun phrase,3,2305,1,1804,3,1,1
+E1-078,frase13,noun phrase,3,1162,1,1805,3,1,1
+E1-078,frase14,noun phrase,3,1924,1,1806,3,1,1
+E1-078,frase15,noun phrase,3,1297,1,1807,3,1,1
+E1-078,frase16,noun phrase,3,1409,1,1808,3,1,1
+E1-078,frase17,third person,3,2344,1,4089,3,1,1
+E1-078,frase18,third person,3,2501,1,4090,3,1,1
+E1-078,frase19,third person,3,2288,2,4091,3,0,1
+E1-078,frase20,third person,3,1077,1,4092,3,1,1
+E1-078,frase21,third person,3,1584,2,4093,3,0,1
+E1-078,frase22,third person,3,1343,2,4094,3,0,1
+E1-078,frase23,third person,3,1734,1,4095,3,1,1
+E1-078,frase25,question,3,879,1,2945,3,1,1
+E1-078,frase26,question,3,977,1,2946,3,1,1
+E1-078,frase27,question,3,789,1,2947,3,1,1
+E1-078,frase28,question,3,1828,1,2948,3,1,1
+E1-078,frase29,question,3,851,1,2949,3,1,1
+E1-078,frase30,question,3,1537,1,2950,3,1,1
+E1-078,frase31,question,3,1338,1,2951,3,1,1
+E1-078,frase32,question,3,949,1,2952,3,1,1
+E1-078,frase6,dative,3,1504,1,662,3,1,1
+E1-078,frase8,dative,3,1067,1,664,3,1,1
+E1-079,frase01,dative,3,1463,1,673,3,1,1
+E1-079,frase02,dative,3,2555,1,674,3,1,1
+E1-079,frase03,dative,3,2504,1,675,3,1,1
+E1-079,frase04,dative,3,1116,1,676,3,1,1
+E1-079,frase05,dative,3,1067,1,677,3,1,1
+E1-079,frase09,noun phrase,3,1416,1,1817,3,1,1
+E1-079,frase10,noun phrase,3,1347,1,1818,3,1,1
+E1-079,frase11,noun phrase,3,1335,1,1819,3,1,1
+E1-079,frase12,noun phrase,3,1696,1,1820,3,1,1
+E1-079,frase13,noun phrase,3,1710,1,1821,3,1,1
+E1-079,frase14,noun phrase,3,1143,1,1822,3,1,1
+E1-079,frase15,noun phrase,3,1316,1,1823,3,1,1
+E1-079,frase16,noun phrase,3,1392,1,1824,3,1,1
+E1-079,frase17,third person,3,1132,1,4105,3,1,1
+E1-079,frase18,third person,3,3012,1,4106,3,1,1
+E1-079,frase19,third person,3,3394,2,4107,3,0,1
+E1-079,frase20,third person,3,1147,2,4108,3,0,1
+E1-079,frase21,third person,3,1179,2,4109,3,0,1
+E1-079,frase23,third person,3,2240,1,4111,3,1,1
+E1-079,frase24,third person,3,1176,1,4112,3,1,1
+E1-079,frase25,question,3,1035,1,2961,3,1,1
+E1-079,frase26,question,3,1156,1,2962,3,1,1
+E1-079,frase28,question,3,843,1,2964,3,1,1
+E1-079,frase7,dative,3,1990,1,679,3,1,1
+E1-079,frase8,dative,3,1959,1,680,3,1,1
+E1-080,frase03,dative,3,4760,1,667,3,1,1
+E1-080,frase04,dative,3,2164,1,668,3,1,1
+E1-080,frase05,dative,3,2103,1,669,3,1,1
+E1-080,frase09,noun phrase,3,3856,1,1809,3,1,1
+E1-080,frase11,noun phrase,3,1828,2,1811,3,0,1
+E1-080,frase13,noun phrase,3,2234,2,1813,3,0,1
+E1-080,frase14,noun phrase,3,2705,2,1814,3,0,1
+E1-080,frase15,noun phrase,3,3851,1,1815,3,1,1
+E1-080,frase17,third person,3,3170,1,4097,3,1,1
+E1-080,frase18,third person,3,3400,2,4098,3,0,1
+E1-080,frase19,third person,3,2740,2,4099,3,0,1
+E1-080,frase21,third person,3,3075,1,4101,3,1,1
+E1-080,frase23,third person,3,7000,3,4103,3,0,1
+E1-080,frase24,third person,3,3152,2,4104,3,0,1
+E1-080,frase26,question,3,2909,2,2954,3,0,1
+E1-080,frase30,question,3,1696,1,2958,3,1,1
+E1-080,frase32,question,3,3496,1,2960,3,1,1
+E1-081,frase01,dative,3,1303,1,681,3,1,1
+E1-081,frase02,dative,3,1108,1,682,3,1,1
+E1-081,frase03,dative,3,2944,2,683,3,0,1
+E1-081,frase05,dative,3,1219,1,685,3,1,1
+E1-081,frase09,noun phrase,3,1631,1,1825,3,1,1
+E1-081,frase10,noun phrase,3,1445,1,1826,3,1,1
+E1-081,frase11,noun phrase,3,1360,1,1827,3,1,1
+E1-081,frase12,noun phrase,3,1375,1,1828,3,1,1
+E1-081,frase13,noun phrase,3,1672,1,1829,3,1,1
+E1-081,frase14,noun phrase,3,904,1,1830,3,1,1
+E1-081,frase15,noun phrase,3,1736,1,1831,3,1,1
+E1-081,frase16,noun phrase,3,1831,1,1832,3,1,1
+E1-081,frase17,third person,3,1251,1,4113,3,1,1
+E1-081,frase18,third person,3,2017,1,4114,3,1,1
+E1-081,frase19,third person,3,1865,2,4115,3,0,1
+E1-081,frase20,third person,3,1032,1,4116,3,1,1
+E1-081,frase22,third person,3,1043,2,4118,3,0,1
+E1-081,frase23,third person,3,1732,1,4119,3,1,1
+E1-081,frase24,third person,3,1452,1,4120,3,1,1
+E1-081,frase25,question,3,1379,1,2969,3,1,1
+E1-081,frase27,question,3,1241,1,2971,3,1,1
+E1-081,frase28,question,3,1896,1,2972,3,1,1
+E1-081,frase31,question,3,1110,1,2975,3,1,1
+E1-081,frase32,question,3,1235,1,2976,3,1,1
+E1-081,frase6,dative,3,1399,2,686,3,0,1
+E1-081,frase7,dative,3,2787,2,687,3,0,1
+E1-081,frase8,dative,3,1480,1,688,3,1,1
+E1-082,frase03,dative,3,2375,2,691,3,0,1
+E1-082,frase05,dative,3,2565,2,693,3,0,1
+E1-082,frase12,noun phrase,3,2028,2,1836,3,0,1
+E1-082,frase13,noun phrase,3,3154,1,1837,3,1,1
+E1-082,frase16,noun phrase,3,2908,2,1840,3,0,1
+E1-082,frase18,third person,3,2534,1,4122,3,1,1
+E1-082,frase22,third person,3,2581,2,4126,3,0,1
+E1-082,frase23,third person,3,2613,1,4127,3,1,1
+E1-082,frase24,third person,3,2514,2,4128,3,0,1
+E1-082,frase25,question,3,2570,1,2977,3,1,1
+E1-082,frase26,question,3,3456,2,2978,3,0,1
+E1-082,frase29,question,3,2639,2,2981,3,0,1
+E1-082,frase30,question,3,1845,2,2982,3,0,1
+E1-082,frase7,dative,3,3199,1,695,3,1,1
+E1-083,frase03,dative,3,5584,1,699,3,1,1
+E1-083,frase05,dative,3,1821,1,701,3,1,1
+E1-083,frase13,noun phrase,3,2439,2,1845,3,0,1
+E1-083,frase18,third person,3,2709,1,4130,3,1,1
+E1-083,frase21,third person,3,2668,2,4133,3,0,1
+E1-083,frase22,third person,3,3688,1,4134,3,1,1
+E1-083,frase23,third person,3,2132,2,4135,3,0,1
+E1-083,frase25,question,3,2059,1,2985,3,1,1
+E1-083,frase28,question,3,2171,1,2988,3,1,1
+E1-083,frase32,question,3,1569,2,2992,3,0,1
+E1-083,frase7,dative,3,2067,1,703,3,1,1
+E1-083,frase8,dative,3,2994,1,704,3,1,1
+E1-084,frase02,dative,3,3209,2,706,3,0,1
+E1-084,frase03,dative,3,1312,1,707,3,1,1
+E1-084,frase04,dative,3,1591,1,708,3,1,1
+E1-084,frase05,dative,3,3268,2,709,3,0,1
+E1-084,frase11,noun phrase,3,3322,1,1851,3,1,1
+E1-084,frase12,noun phrase,3,1788,2,1852,3,0,1
+E1-084,frase16,noun phrase,3,3009,2,1856,3,0,1
+E1-084,frase19,third person,3,1841,2,4139,3,0,1
+E1-084,frase22,third person,3,4176,1,4142,3,1,1
+E1-084,frase25,question,3,1860,2,2993,3,0,1
+E1-084,frase26,question,3,1374,2,2994,3,0,1
+E1-084,frase27,question,3,1958,1,2995,3,1,1
+E1-084,frase7,dative,3,2387,1,711,3,1,1
+E1-084,frase8,dative,3,2037,2,712,3,0,1
+E1-085,frase05,dative,3,2099,1,717,3,1,1
+E1-085,frase12,noun phrase,3,1705,2,1860,3,0,1
+E1-085,frase18,third person,3,2274,1,4146,3,1,1
+E1-085,frase20,third person,3,2592,1,4148,3,1,1
+E1-085,frase21,third person,3,1887,2,4149,3,0,1
+E1-085,frase22,third person,3,1645,1,4150,3,1,1
+E1-085,frase23,third person,3,2026,1,4151,3,1,1
+E1-085,frase27,question,3,2434,2,3003,3,0,1
+E1-085,frase28,question,3,2965,1,3004,3,1,1
+E1-085,frase29,question,3,2270,2,3005,3,0,1
+E1-085,frase30,question,3,2127,1,3006,3,1,1
+E1-086,frase03,dative,3,2824,1,723,3,1,1
+E1-086,frase04,dative,3,981,1,724,3,1,1
+E1-086,frase09,noun phrase,3,1673,1,1865,3,1,1
+E1-086,frase10,noun phrase,3,1311,1,1866,3,1,1
+E1-086,frase11,noun phrase,3,2075,1,1867,3,1,1
+E1-086,frase13,noun phrase,3,2398,1,1869,3,1,1
+E1-086,frase14,noun phrase,3,1672,1,1870,3,1,1
+E1-086,frase15,noun phrase,3,1269,1,1871,3,1,1
+E1-086,frase16,noun phrase,3,1902,2,1872,3,0,1
+E1-086,frase17,third person,3,2481,2,4153,3,0,1
+E1-086,frase18,third person,3,1689,1,4154,3,1,1
+E1-086,frase19,third person,3,1223,2,4155,3,0,1
+E1-086,frase20,third person,3,1766,2,4156,3,0,1
+E1-086,frase21,third person,3,1460,2,4157,3,0,1
+E1-086,frase26,question,3,1342,1,3010,3,1,1
+E1-086,frase29,question,3,1577,1,3013,3,1,1
+E1-086,frase6,dative,3,1673,1,726,3,1,1
+E1-086,frase7,dative,3,1909,1,727,3,1,1
+E1-086,frase8,dative,3,1113,1,728,3,1,1
+E1-087,frase02,dative,3,2054,1,730,3,1,1
+E1-087,frase03,dative,3,1520,1,731,3,1,1
+E1-087,frase04,dative,3,2030,1,732,3,1,1
+E1-087,frase05,dative,3,2281,1,733,3,1,1
+E1-087,frase11,noun phrase,3,1802,1,1875,3,1,1
+E1-087,frase14,noun phrase,3,1464,1,1878,3,1,1
+E1-087,frase15,noun phrase,3,3486,1,1879,3,1,1
+E1-087,frase16,noun phrase,3,2208,2,1880,3,0,1
+E1-087,frase21,third person,3,1524,1,4165,3,1,1
+E1-087,frase25,question,3,2197,2,3017,3,0,1
+E1-087,frase26,question,3,1622,1,3018,3,1,1
+E1-087,frase27,question,3,1670,2,3019,3,0,1
+E1-087,frase28,question,3,1656,1,3020,3,1,1
+E1-087,frase30,question,3,1444,2,3022,3,0,1
+E1-088,frase01,dative,3,2919,1,737,3,1,1
+E1-088,frase04,dative,3,1741,2,740,3,0,1
+E1-088,frase10,noun phrase,3,1432,2,1882,3,0,1
+E1-088,frase11,noun phrase,3,1408,2,1883,3,0,1
+E1-088,frase13,noun phrase,3,1297,2,1885,3,0,1
+E1-088,frase14,noun phrase,3,2185,1,1886,3,1,1
+E1-088,frase15,noun phrase,3,2059,1,1887,3,1,1
+E1-088,frase17,third person,3,4568,2,4169,3,0,1
+E1-088,frase21,third person,3,3113,2,4173,3,0,1
+E1-088,frase22,third person,3,3597,1,4174,3,1,1
+E1-088,frase23,third person,3,3078,2,4175,2,0,1
+E1-088,frase25,question,3,1285,2,3025,3,0,1
+E1-088,frase26,question,3,7000,3,3026,3,0,1
+E1-088,frase27,question,3,2631,2,3027,3,0,1
+E1-088,frase31,question,3,2507,2,3031,3,0,1
+E1-088,frase32,question,3,1935,1,3032,3,1,1
+E1-088,frase6,dative,3,7000,3,742,3,0,1
+E1-089,frase02,dative,3,1923,1,746,3,1,1
+E1-089,frase03,dative,3,2424,1,747,3,1,1
+E1-089,frase04,dative,3,1924,1,748,3,1,1
+E1-089,frase05,dative,3,1332,1,749,3,1,1
+E1-089,frase09,noun phrase,3,1524,1,1889,3,1,1
+E1-089,frase10,noun phrase,3,1267,1,1890,3,1,1
+E1-089,frase11,noun phrase,3,1856,1,1891,3,1,1
+E1-089,frase12,noun phrase,3,2256,1,1892,3,1,1
+E1-089,frase13,noun phrase,3,2395,1,1893,3,1,1
+E1-089,frase14,noun phrase,3,1436,1,1894,3,1,1
+E1-089,frase15,noun phrase,3,1924,1,1895,3,1,1
+E1-089,frase16,noun phrase,3,2229,1,1896,3,1,1
+E1-089,frase17,third person,3,1999,1,4177,3,1,1
+E1-089,frase18,third person,3,3324,2,4178,3,0,1
+E1-089,frase19,third person,3,2144,1,4179,3,1,1
+E1-089,frase20,third person,3,2101,2,4180,3,0,1
+E1-089,frase21,third person,3,5424,2,4181,3,0,1
+E1-089,frase22,third person,3,2520,2,4182,3,0,1
+E1-089,frase24,third person,3,2000,1,4184,3,1,1
+E1-089,frase26,question,3,1164,1,3034,3,1,1
+E1-089,frase27,question,3,1335,1,3035,3,1,1
+E1-089,frase28,question,3,1700,1,3036,3,1,1
+E1-089,frase31,question,3,1860,1,3039,3,1,1
+E1-089,frase6,dative,3,1733,1,750,3,1,1
+E1-089,frase7,dative,3,3299,2,751,3,0,1
+E1-089,frase8,dative,3,1716,1,752,3,1,1
+E1-090,frase02,dative,3,1634,1,754,3,1,1
+E1-090,frase03,dative,3,1790,1,755,3,1,1
+E1-090,frase04,dative,3,1423,2,756,3,0,1
+E1-090,frase05,dative,3,1760,1,757,3,1,1
+E1-090,frase09,noun phrase,3,1136,1,1897,3,1,1
+E1-090,frase10,noun phrase,3,1903,1,1898,3,1,1
+E1-090,frase13,noun phrase,3,1249,1,1901,3,1,1
+E1-090,frase14,noun phrase,3,959,1,1902,3,1,1
+E1-090,frase15,noun phrase,3,1569,1,1903,3,1,1
+E1-090,frase16,noun phrase,3,1915,1,1904,3,1,1
+E1-090,frase18,third person,3,1123,1,4186,3,1,1
+E1-090,frase19,third person,3,1314,2,4187,3,0,1
+E1-090,frase20,third person,3,1794,2,4188,3,0,1
+E1-090,frase21,third person,3,1732,2,4189,3,0,1
+E1-090,frase22,third person,3,1359,1,4190,3,1,1
+E1-090,frase23,third person,3,1809,2,4191,3,0,1
+E1-090,frase24,third person,3,1707,2,4192,3,0,1
+E1-090,frase26,question,3,1133,2,3042,3,0,1
+E1-090,frase27,question,3,1598,1,3043,3,1,1
+E1-091,frase01,dative,3,1019,1,761,3,1,1
+E1-091,frase02,dative,3,627,1,762,3,1,1
+E1-091,frase03,dative,3,880,1,763,3,1,1
+E1-091,frase04,dative,3,832,1,764,3,1,1
+E1-091,frase05,dative,3,865,1,765,3,1,1
+E1-091,frase09,noun phrase,3,735,1,1905,3,1,1
+E1-091,frase10,noun phrase,3,960,1,1906,3,1,1
+E1-091,frase11,noun phrase,3,749,1,1907,3,1,1
+E1-091,frase12,noun phrase,3,736,1,1908,3,1,1
+E1-091,frase13,noun phrase,3,829,1,1909,3,1,1
+E1-091,frase14,noun phrase,3,670,1,1910,3,1,1
+E1-091,frase15,noun phrase,3,1468,1,1911,3,1,1
+E1-091,frase16,noun phrase,3,918,1,1912,3,1,1
+E1-091,frase17,third person,3,825,1,4193,3,1,1
+E1-091,frase18,third person,3,1391,1,4194,3,1,1
+E1-091,frase19,third person,3,1473,1,4195,3,1,1
+E1-091,frase20,third person,3,843,1,4196,3,1,1
+E1-091,frase21,third person,3,1675,2,4197,3,0,1
+E1-091,frase23,third person,3,1216,1,4199,3,1,1
+E1-091,frase24,third person,3,1243,1,4200,3,1,1
+E1-091,frase25,question,3,567,1,3049,3,1,1
+E1-091,frase26,question,3,528,1,3050,3,1,1
+E1-091,frase28,question,3,811,1,3052,3,1,1
+E1-091,frase29,question,3,778,1,3053,3,1,1
+E1-091,frase30,question,3,1008,1,3054,3,1,1
+E1-091,frase31,question,3,810,1,3055,3,1,1
+E1-091,frase32,question,3,513,1,3056,3,1,1
+E1-091,frase6,dative,3,917,1,766,3,1,1
+E1-091,frase7,dative,3,1540,1,767,3,1,1
+E1-091,frase8,dative,3,895,1,768,3,1,1
+E1-092,frase01,dative,3,1392,1,769,3,1,1
+E1-092,frase02,dative,3,1281,1,770,3,1,1
+E1-092,frase03,dative,3,1366,1,771,3,1,1
+E1-092,frase04,dative,3,1270,1,772,3,1,1
+E1-092,frase05,dative,3,804,1,773,3,1,1
+E1-092,frase09,noun phrase,3,1011,1,1913,3,1,1
+E1-092,frase10,noun phrase,3,992,1,1914,3,1,1
+E1-092,frase11,noun phrase,3,1120,1,1915,3,1,1
+E1-092,frase12,noun phrase,3,1441,1,1916,3,1,1
+E1-092,frase13,noun phrase,3,990,1,1917,3,1,1
+E1-092,frase14,noun phrase,3,916,1,1918,3,1,1
+E1-092,frase15,noun phrase,3,1060,1,1919,3,1,1
+E1-092,frase16,noun phrase,3,1526,1,1920,3,1,1
+E1-092,frase17,third person,3,1392,1,4201,3,1,1
+E1-092,frase18,third person,3,1920,1,4202,3,1,1
+E1-092,frase19,third person,3,1406,2,4203,3,0,1
+E1-092,frase20,third person,3,977,2,4204,3,0,1
+E1-092,frase21,third person,3,947,1,4205,3,1,1
+E1-092,frase22,third person,3,1531,1,4206,3,1,1
+E1-092,frase23,third person,3,1244,1,4207,3,1,1
+E1-092,frase24,third person,3,1137,2,4208,3,0,1
+E1-092,frase25,question,3,822,1,3057,3,1,1
+E1-092,frase27,question,3,1051,1,3059,3,1,1
+E1-092,frase28,question,3,882,1,3060,3,1,1
+E1-092,frase29,question,3,898,1,3061,3,1,1
+E1-092,frase31,question,3,913,1,3063,3,1,1
+E1-092,frase32,question,3,1236,1,3064,3,1,1
+E1-092,frase6,dative,3,1237,1,774,3,1,1
+E1-092,frase7,dative,3,1632,2,775,3,0,1
+E1-092,frase8,dative,3,1234,1,776,3,1,1
+E1-093,frase02,dative,3,1185,1,778,3,1,1
+E1-093,frase03,dative,3,975,1,779,3,1,1
+E1-093,frase04,dative,3,997,1,780,3,1,1
+E1-093,frase05,dative,3,1829,2,781,3,0,1
+E1-093,frase10,noun phrase,3,1083,1,1922,3,1,1
+E1-093,frase11,noun phrase,3,1021,1,1923,3,1,1
+E1-093,frase12,noun phrase,3,859,1,1924,3,1,1
+E1-093,frase13,noun phrase,3,772,1,1925,3,1,1
+E1-093,frase15,noun phrase,3,1085,1,1927,3,1,1
+E1-093,frase16,noun phrase,3,993,1,1928,3,1,1
+E1-093,frase17,third person,3,1028,1,4209,3,1,1
+E1-093,frase18,third person,3,2358,2,4210,3,0,1
+E1-093,frase19,third person,3,1010,1,4211,3,1,1
+E1-093,frase20,third person,3,1453,1,4212,3,1,1
+E1-093,frase21,third person,3,1923,2,4213,3,0,1
+E1-093,frase22,third person,3,1856,1,4214,3,1,1
+E1-093,frase23,third person,3,1121,2,4215,3,0,1
+E1-093,frase24,third person,3,854,1,4216,3,1,1
+E1-093,frase25,question,3,717,1,3065,3,1,1
+E1-093,frase26,question,3,785,1,3066,3,1,1
+E1-093,frase27,question,3,672,1,3067,3,1,1
+E1-093,frase28,question,3,795,1,3068,3,1,1
+E1-093,frase29,question,3,1309,1,3069,3,1,1
+E1-093,frase30,question,3,640,1,3070,3,1,1
+E1-093,frase32,question,3,786,1,3072,3,1,1
+E1-093,frase6,dative,3,1053,1,782,3,1,1
+E1-093,frase7,dative,3,1760,1,783,3,1,1
+E1-093,frase8,dative,3,1245,1,784,3,1,1
+E1-094,frase02,dative,3,2272,1,786,3,1,1
+E1-094,frase03,dative,3,2312,1,787,3,1,1
+E1-094,frase04,dative,3,1665,1,788,3,1,1
+E1-094,frase05,dative,3,1583,1,789,3,1,1
+E1-094,frase11,noun phrase,3,4676,1,1931,3,1,1
+E1-094,frase12,noun phrase,3,2638,1,1932,3,1,1
+E1-094,frase13,noun phrase,3,1582,1,1933,3,1,1
+E1-094,frase14,noun phrase,3,1306,1,1934,3,1,1
+E1-094,frase15,noun phrase,3,1697,1,1935,3,1,1
+E1-094,frase16,noun phrase,3,3611,1,1936,3,1,1
+E1-094,frase19,third person,3,1869,1,4219,3,1,1
+E1-094,frase21,third person,3,2090,2,4221,3,0,1
+E1-094,frase24,third person,3,2370,2,4224,3,0,1
+E1-094,frase27,question,3,1861,1,3075,3,1,1
+E1-094,frase28,question,3,1312,1,3076,3,1,1
+E1-094,frase29,question,3,2091,1,3077,3,1,1
+E1-094,frase30,question,3,2012,1,3078,3,1,1
+E1-094,frase6,dative,3,1617,1,790,3,1,1
+E1-094,frase7,dative,3,3743,1,791,3,1,1
+E1-095,frase01,dative,3,2596,1,793,3,1,1
+E1-095,frase02,dative,3,3696,1,794,3,1,1
+E1-095,frase04,dative,3,3313,1,796,3,1,1
+E1-095,frase05,dative,3,2935,2,797,3,0,1
+E1-095,frase09,noun phrase,3,1964,1,1937,3,1,1
+E1-095,frase11,noun phrase,3,2479,1,1939,3,1,1
+E1-095,frase13,noun phrase,3,2189,1,1941,3,1,1
+E1-095,frase14,noun phrase,3,2901,1,1942,3,1,1
+E1-095,frase16,noun phrase,3,2423,1,1944,3,1,1
+E1-095,frase18,third person,3,3387,1,4226,3,1,1
+E1-095,frase19,third person,3,2455,2,4227,3,0,1
+E1-095,frase20,third person,3,2879,1,4228,3,1,1
+E1-095,frase21,third person,3,2505,2,4229,3,0,1
+E1-095,frase22,third person,3,4207,1,4230,3,1,1
+E1-095,frase23,third person,3,3401,1,4231,3,1,1
+E1-095,frase24,third person,3,3068,2,4232,3,0,1
+E1-095,frase25,question,3,2574,1,3081,3,1,1
+E1-095,frase27,question,3,3653,1,3083,3,1,1
+E1-095,frase31,question,3,4492,2,3087,3,0,1
+E1-095,frase8,dative,3,3277,1,800,3,1,1
+E1-096,frase01,dative,3,1758,1,801,3,1,1
+E1-096,frase02,dative,3,1554,2,802,3,0,1
+E1-096,frase03,dative,3,960,1,803,3,1,1
+E1-096,frase04,dative,3,1077,1,804,3,1,1
+E1-096,frase05,dative,3,1968,1,805,3,1,1
+E1-096,frase09,noun phrase,3,1812,1,1945,3,1,1
+E1-096,frase10,noun phrase,3,1756,1,1946,3,1,1
+E1-096,frase11,noun phrase,3,1440,1,1947,3,1,1
+E1-096,frase12,noun phrase,3,3393,1,1948,3,1,1
+E1-096,frase13,noun phrase,3,1115,1,1949,3,1,1
+E1-096,frase14,noun phrase,3,2002,1,1950,3,1,1
+E1-096,frase15,noun phrase,3,1230,1,1951,3,1,1
+E1-096,frase16,noun phrase,3,4404,1,1952,3,1,1
+E1-096,frase17,third person,3,2080,1,4233,3,1,1
+E1-096,frase18,third person,3,3088,1,4234,3,1,1
+E1-096,frase19,third person,3,4381,1,4235,3,1,1
+E1-096,frase20,third person,3,1952,1,4236,3,1,1
+E1-096,frase21,third person,3,3021,1,4237,3,1,1
+E1-096,frase22,third person,3,2053,1,4238,3,1,1
+E1-096,frase23,third person,3,1885,1,4239,3,1,1
+E1-096,frase24,third person,3,2034,1,4240,3,1,1
+E1-096,frase25,question,3,736,1,3089,3,1,1
+E1-096,frase26,question,3,1184,1,3090,3,1,1
+E1-096,frase27,question,3,1423,1,3091,3,1,1
+E1-096,frase28,question,3,1049,1,3092,3,1,1
+E1-096,frase29,question,3,736,1,3093,3,1,1
+E1-096,frase30,question,3,1422,1,3094,3,1,1
+E1-096,frase31,question,3,752,1,3095,3,1,1
+E1-096,frase32,question,3,2419,1,3096,3,1,1
+E1-096,frase7,dative,3,1824,1,807,3,1,1
+E1-096,frase8,dative,3,4130,2,808,3,0,1
+E1-097,frase02,dative,3,1296,1,810,3,1,1
+E1-097,frase03,dative,3,1865,1,811,3,1,1
+E1-097,frase04,dative,3,1670,1,812,3,1,1
+E1-097,frase05,dative,3,1364,1,813,3,1,1
+E1-097,frase09,noun phrase,3,1154,1,1953,3,1,1
+E1-097,frase10,noun phrase,3,1592,1,1954,3,1,1
+E1-097,frase11,noun phrase,3,1324,1,1955,3,1,1
+E1-097,frase12,noun phrase,3,1621,1,1956,3,1,1
+E1-097,frase14,noun phrase,3,1107,1,1958,3,1,1
+E1-097,frase15,noun phrase,3,1998,1,1959,3,1,1
+E1-097,frase16,noun phrase,3,1439,1,1960,3,1,1
+E1-097,frase18,third person,3,2996,2,4242,3,0,1
+E1-097,frase19,third person,3,1922,1,4243,3,1,1
+E1-097,frase20,third person,3,2031,2,4244,3,0,1
+E1-097,frase21,third person,3,2807,2,4245,3,0,1
+E1-097,frase24,third person,3,656,1,4248,1,1,1
+E1-097,frase25,question,3,1352,1,3097,3,1,1
+E1-097,frase26,question,3,1743,1,3098,3,1,1
+E1-097,frase27,question,3,1453,1,3099,3,1,1
+E1-097,frase28,question,3,2108,1,3100,3,1,1
+E1-097,frase29,question,3,2054,1,3101,3,1,1
+E1-097,frase30,question,3,2448,1,3102,3,1,1
+E1-097,frase31,question,3,1396,1,3103,3,1,1
+E1-097,frase8,dative,3,1791,1,816,3,1,1
+E1-098,frase01,dative,3,898,1,817,3,1,1
+E1-098,frase02,dative,3,1398,1,818,3,1,1
+E1-098,frase03,dative,3,1047,1,819,3,1,1
+E1-098,frase04,dative,3,908,1,820,3,1,1
+E1-098,frase05,dative,3,1012,1,821,3,1,1
+E1-098,frase09,noun phrase,3,1226,1,1961,3,1,1
+E1-098,frase10,noun phrase,3,1164,1,1962,3,1,1
+E1-098,frase11,noun phrase,3,893,1,1963,3,1,1
+E1-098,frase12,noun phrase,3,2018,1,1964,3,1,1
+E1-098,frase13,noun phrase,3,1065,1,1965,3,1,1
+E1-098,frase14,noun phrase,3,908,1,1966,3,1,1
+E1-098,frase15,noun phrase,3,957,1,1967,3,1,1
+E1-098,frase16,noun phrase,3,1378,2,1968,3,0,1
+E1-098,frase18,third person,3,1727,2,4250,3,0,1
+E1-098,frase19,third person,3,778,1,4251,3,1,1
+E1-098,frase20,third person,3,1049,1,4252,3,1,1
+E1-098,frase21,third person,3,1349,2,4253,3,0,1
+E1-098,frase22,third person,3,1163,2,4254,3,0,1
+E1-098,frase23,third person,3,1464,2,4255,3,0,1
+E1-098,frase24,third person,3,1126,2,4256,3,0,1
+E1-098,frase26,question,3,1859,1,3106,3,1,1
+E1-098,frase27,question,3,820,1,3107,3,1,1
+E1-098,frase28,question,3,1468,1,3108,3,1,1
+E1-098,frase29,question,3,870,1,3109,3,1,1
+E1-098,frase30,question,3,1011,1,3110,3,1,1
+E1-098,frase31,question,3,1411,1,3111,3,1,1
+E1-098,frase32,question,3,1119,1,3112,3,1,1
+E1-098,frase6,dative,3,1302,1,822,3,1,1
+E1-098,frase8,dative,3,926,1,824,3,1,1
+E1-099,frase01,dative,3,1764,1,825,3,1,1
+E1-099,frase02,dative,3,1421,1,826,3,1,1
+E1-099,frase03,dative,3,929,1,827,3,1,1
+E1-099,frase04,dative,3,1148,1,828,3,1,1
+E1-099,frase05,dative,3,928,1,829,3,1,1
+E1-099,frase09,noun phrase,3,1254,1,1969,3,1,1
+E1-099,frase10,noun phrase,3,1388,1,1970,3,1,1
+E1-099,frase11,noun phrase,3,1173,1,1971,3,1,1
+E1-099,frase12,noun phrase,3,1071,1,1972,3,1,1
+E1-099,frase13,noun phrase,3,842,1,1973,3,1,1
+E1-099,frase14,noun phrase,3,931,1,1974,3,1,1
+E1-099,frase15,noun phrase,3,861,1,1975,3,1,1
+E1-099,frase16,noun phrase,3,906,1,1976,3,1,1
+E1-099,frase17,third person,3,1187,1,4257,3,1,1
+E1-099,frase18,third person,3,2103,1,4258,3,1,1
+E1-099,frase19,third person,3,1123,1,4259,3,1,1
+E1-099,frase20,third person,3,983,1,4260,3,1,1
+E1-099,frase21,third person,3,1047,1,4261,3,1,1
+E1-099,frase22,third person,3,1489,1,4262,3,1,1
+E1-099,frase23,third person,3,1300,1,4263,3,1,1
+E1-099,frase24,third person,3,1868,1,4264,3,1,1
+E1-099,frase25,question,3,789,1,3113,3,1,1
+E1-099,frase26,question,3,1041,1,3114,3,1,1
+E1-099,frase27,question,3,856,1,3115,3,1,1
+E1-099,frase29,question,3,1546,1,3117,3,1,1
+E1-099,frase31,question,3,1038,1,3119,3,1,1
+E1-099,frase32,question,3,942,1,3120,3,1,1
+E1-099,frase6,dative,3,1016,1,830,3,1,1
+E1-099,frase7,dative,3,1947,1,831,3,1,1
+E1-099,frase8,dative,3,1216,1,832,3,1,1
+E1-100,frase01,dative,3,2600,1,833,3,1,1
+E1-100,frase02,dative,3,1501,1,834,3,1,1
+E1-100,frase03,dative,3,1286,1,835,3,1,1
+E1-100,frase04,dative,3,1614,1,836,3,1,1
+E1-100,frase05,dative,3,1461,1,837,3,1,1
+E1-100,frase09,noun phrase,3,1086,1,1977,3,1,1
+E1-100,frase11,noun phrase,3,1036,1,1979,3,1,1
+E1-100,frase12,noun phrase,3,1316,1,1980,3,1,1
+E1-100,frase13,noun phrase,3,1399,1,1981,3,1,1
+E1-100,frase14,noun phrase,3,1136,1,1982,3,1,1
+E1-100,frase15,noun phrase,3,1349,1,1983,3,1,1
+E1-100,frase16,noun phrase,3,1957,1,1984,3,1,1
+E1-100,frase17,third person,3,915,1,4265,3,1,1
+E1-100,frase18,third person,3,2005,1,4266,3,1,1
+E1-100,frase19,third person,3,1458,2,4267,3,0,1
+E1-100,frase21,third person,3,2399,2,4269,3,0,1
+E1-100,frase23,third person,3,1833,1,4271,3,1,1
+E1-100,frase24,third person,3,1226,1,4272,3,1,1
+E1-100,frase25,question,3,1084,1,3121,3,1,1
+E1-100,frase26,question,3,2904,1,3122,3,1,1
+E1-100,frase28,question,3,2404,1,3124,3,1,1
+E1-100,frase32,question,3,1362,1,3128,3,1,1
+E1-100,frase6,dative,3,1166,1,838,3,1,1
+E1-100,frase8,dative,3,2759,1,840,3,1,1
+E1-101,frase02,dative,3,2906,2,842,3,0,1
+E1-101,frase04,dative,3,1367,1,844,3,1,1
+E1-101,frase05,dative,3,1864,1,845,3,1,1
+E1-101,frase09,noun phrase,3,1324,1,1985,3,1,1
+E1-101,frase11,noun phrase,3,1448,1,1987,3,1,1
+E1-101,frase12,noun phrase,3,2231,1,1988,3,1,1
+E1-101,frase14,noun phrase,3,1095,1,1990,3,1,1
+E1-101,frase15,noun phrase,3,1461,1,1991,3,1,1
+E1-101,frase16,noun phrase,3,1591,2,1992,3,0,1
+E1-101,frase17,third person,3,3492,2,4273,3,0,1
+E1-101,frase19,third person,3,1155,2,4275,3,0,1
+E1-101,frase21,third person,3,1707,2,4277,3,0,1
+E1-101,frase23,third person,3,2036,2,4279,3,0,1
+E1-101,frase25,question,3,1896,1,3129,3,1,1
+E1-101,frase26,question,3,1496,1,3130,3,1,1
+E1-101,frase27,question,3,1784,1,3131,3,1,1
+E1-101,frase30,question,3,1064,1,3134,3,1,1
+E1-101,frase6,dative,3,2455,1,846,3,1,1
+E1-101,frase7,dative,3,3171,2,847,3,0,1
+E1-101,frase8,dative,3,1800,1,848,3,1,1
+E1-102,frase01,dative,3,2128,1,849,3,1,1
+E1-102,frase02,dative,3,1574,1,850,3,1,1
+E1-102,frase03,dative,3,1173,1,851,3,1,1
+E1-102,frase04,dative,3,1011,1,852,3,1,1
+E1-102,frase05,dative,3,725,1,853,3,1,1
+E1-102,frase09,noun phrase,3,1422,1,1993,3,1,1
+E1-102,frase10,noun phrase,3,1358,1,1994,3,1,1
+E1-102,frase11,noun phrase,3,1408,1,1995,3,1,1
+E1-102,frase12,noun phrase,3,1827,1,1996,3,1,1
+E1-102,frase13,noun phrase,3,1491,1,1997,3,1,1
+E1-102,frase14,noun phrase,3,1169,1,1998,3,1,1
+E1-102,frase15,noun phrase,3,1259,1,1999,3,1,1
+E1-102,frase16,noun phrase,3,2236,1,2000,3,1,1
+E1-102,frase17,third person,3,2507,1,4281,3,1,1
+E1-102,frase18,third person,3,1233,2,4282,3,0,1
+E1-102,frase19,third person,3,1265,2,4283,3,0,1
+E1-102,frase21,third person,3,1846,1,4285,3,1,1
+E1-102,frase22,third person,3,1111,1,4286,3,1,1
+E1-102,frase23,third person,3,2802,1,4287,3,1,1
+E1-102,frase24,third person,3,1793,2,4288,3,0,1
+E1-102,frase25,question,3,822,1,3137,3,1,1
+E1-102,frase26,question,3,1312,1,3138,3,1,1
+E1-102,frase27,question,3,1234,1,3139,3,1,1
+E1-102,frase28,question,3,1137,1,3140,3,1,1
+E1-102,frase29,question,3,1618,1,3141,3,1,1
+E1-102,frase30,question,3,1312,1,3142,3,1,1
+E1-102,frase31,question,3,719,1,3143,3,1,1
+E1-102,frase32,question,3,1052,1,3144,3,1,1
+E1-102,frase6,dative,3,2288,1,854,3,1,1
+E1-102,frase7,dative,3,2677,1,855,3,1,1
+E1-102,frase8,dative,3,1834,1,856,3,1,1
+E1-103,frase03,dative,3,2067,2,859,3,0,1
+E1-103,frase05,dative,3,3919,2,861,3,0,1
+E1-103,frase09,noun phrase,3,3868,2,2001,3,0,1
+E1-103,frase11,noun phrase,3,2655,2,2003,3,0,1
+E1-103,frase12,noun phrase,3,2292,1,2004,3,1,1
+E1-103,frase13,noun phrase,3,2487,2,2005,3,0,1
+E1-103,frase18,third person,3,3603,2,4290,3,0,1
+E1-103,frase19,third person,3,2528,2,4291,3,0,1
+E1-103,frase20,third person,3,1739,2,4292,3,0,1
+E1-103,frase23,third person,3,4275,2,4295,3,0,1
+E1-103,frase24,third person,3,1304,1,4296,3,1,1
+E1-103,frase27,question,3,2396,2,3147,3,0,1
+E1-103,frase30,question,3,1539,1,3150,3,1,1
+E1-103,frase31,question,3,1659,1,3151,3,1,1
+E1-103,frase6,dative,3,1552,1,862,3,1,1
+E1-103,frase8,dative,3,3436,2,864,3,0,1
+E1-104,frase02,dative,3,2012,1,866,3,1,1
+E1-104,frase04,dative,3,1357,1,868,3,1,1
+E1-104,frase05,dative,3,1831,2,869,3,0,1
+E1-104,frase09,noun phrase,3,1363,1,2009,3,1,1
+E1-104,frase10,noun phrase,3,2736,1,2010,3,1,1
+E1-104,frase11,noun phrase,3,1235,1,2011,3,1,1
+E1-104,frase12,noun phrase,3,3908,2,2012,3,0,1
+E1-104,frase13,noun phrase,3,2087,1,2013,3,1,1
+E1-104,frase14,noun phrase,3,1155,1,2014,3,1,1
+E1-104,frase15,noun phrase,3,1207,1,2015,3,1,1
+E1-104,frase16,noun phrase,3,1843,1,2016,3,1,1
+E1-104,frase17,third person,3,2431,1,4297,3,1,1
+E1-104,frase18,third person,3,1689,2,4298,3,0,1
+E1-104,frase20,third person,3,2144,2,4300,3,0,1
+E1-104,frase21,third person,3,1859,2,4301,3,0,1
+E1-104,frase27,question,3,2868,2,3155,3,0,1
+E1-104,frase28,question,3,1876,2,3156,3,0,1
+E1-104,frase30,question,3,2240,1,3158,3,1,1
+E1-104,frase6,dative,3,3292,2,870,3,0,1
+E1-104,frase8,dative,3,2687,2,872,3,0,1
+E1-105,frase01,dative,3,3383,1,873,3,1,1
+E1-105,frase03,dative,3,2372,1,875,3,1,1
+E1-105,frase04,dative,3,6183,1,876,3,1,1
+E1-105,frase11,noun phrase,3,3271,1,2019,3,1,1
+E1-105,frase13,noun phrase,3,3701,1,2021,3,1,1
+E1-105,frase15,noun phrase,3,3473,2,2023,3,0,1
+E1-105,frase19,third person,3,2792,2,4307,3,0,1
+E1-105,frase20,third person,3,5031,2,4308,3,0,1
+E1-105,frase21,third person,3,3120,2,4309,3,0,1
+E1-105,frase22,third person,3,3136,1,4310,3,1,1
+E1-105,frase25,question,3,3520,1,3161,3,1,1
+E1-105,frase27,question,3,1547,1,3163,3,1,1
+E1-105,frase28,question,3,2440,1,3164,3,1,1
+E1-105,frase29,question,3,3045,2,3165,3,0,1
+E1-105,frase31,question,3,2491,2,3167,3,0,1
+E1-105,frase32,question,3,2063,2,3168,3,0,1
+E1-105,frase8,dative,3,3464,1,880,3,1,1
+E1-106,frase03,dative,3,1304,1,883,3,1,1
+E1-106,frase05,dative,3,1692,1,885,3,1,1
+E1-106,frase09,noun phrase,3,439,1,2025,3,1,1
+E1-106,frase11,noun phrase,3,1732,1,2027,3,1,1
+E1-106,frase14,noun phrase,3,979,1,2030,3,1,1
+E1-106,frase15,noun phrase,3,2295,1,2031,3,1,1
+E1-106,frase17,third person,3,2127,2,4313,3,0,1
+E1-106,frase19,third person,3,1248,1,4315,3,1,1
+E1-106,frase22,third person,3,1206,1,4318,3,1,1
+E1-106,frase25,question,3,967,1,3169,3,1,1
+E1-106,frase28,question,3,1471,2,3172,3,0,1
+E1-106,frase30,question,3,1987,1,3174,3,1,1
+E1-106,frase6,dative,3,894,1,886,3,1,1
+E1-107,frase01,dative,3,1472,1,889,3,1,1
+E1-107,frase02,dative,3,933,1,890,3,1,1
+E1-107,frase03,dative,3,1132,1,891,3,1,1
+E1-107,frase04,dative,3,834,1,892,3,1,1
+E1-107,frase05,dative,3,1171,1,893,3,1,1
+E1-107,frase09,noun phrase,3,1099,1,2033,3,1,1
+E1-107,frase10,noun phrase,3,1154,1,2034,3,1,1
+E1-107,frase11,noun phrase,3,815,1,2035,3,1,1
+E1-107,frase12,noun phrase,3,933,1,2036,3,1,1
+E1-107,frase13,noun phrase,3,1114,1,2037,3,1,1
+E1-107,frase14,noun phrase,3,782,1,2038,3,1,1
+E1-107,frase15,noun phrase,3,768,1,2039,3,1,1
+E1-107,frase16,noun phrase,3,1872,1,2040,3,1,1
+E1-107,frase17,third person,3,945,1,4321,3,1,1
+E1-107,frase18,third person,3,1611,2,4322,3,0,1
+E1-107,frase19,third person,3,1125,1,4323,3,1,1
+E1-107,frase20,third person,3,907,2,4324,3,0,1
+E1-107,frase21,third person,3,1053,1,4325,3,1,1
+E1-107,frase22,third person,3,2336,1,4326,3,1,1
+E1-107,frase23,third person,3,1117,1,4327,3,1,1
+E1-107,frase24,third person,3,1220,1,4328,3,1,1
+E1-107,frase25,question,3,691,1,3177,3,1,1
+E1-107,frase26,question,3,801,1,3178,3,1,1
+E1-107,frase27,question,3,624,1,3179,3,1,1
+E1-107,frase28,question,3,801,1,3180,3,1,1
+E1-107,frase29,question,3,1067,1,3181,3,1,1
+E1-107,frase30,question,3,924,1,3182,3,1,1
+E1-107,frase31,question,3,1002,1,3183,3,1,1
+E1-107,frase32,question,3,890,1,3184,3,1,1
+E1-107,frase6,dative,3,1181,1,894,3,1,1
+E1-107,frase7,dative,3,2220,1,895,3,1,1
+E1-107,frase8,dative,3,1394,1,896,3,1,1
+E1-108,frase02,dative,3,1219,1,898,3,1,1
+E1-108,frase03,dative,3,2115,1,899,3,1,1
+E1-108,frase04,dative,3,2774,1,900,3,1,1
+E1-108,frase05,dative,3,1624,1,901,3,1,1
+E1-108,frase09,noun phrase,3,1320,1,2041,3,1,1
+E1-108,frase10,noun phrase,3,2319,1,2042,3,1,1
+E1-108,frase12,noun phrase,3,2064,1,2044,3,1,1
+E1-108,frase13,noun phrase,3,2565,1,2045,3,1,1
+E1-108,frase16,noun phrase,3,2251,1,2048,3,1,1
+E1-108,frase17,third person,3,1427,1,4329,3,1,1
+E1-108,frase18,third person,3,2427,2,4330,3,0,1
+E1-108,frase19,third person,3,2375,1,4331,3,1,1
+E1-108,frase20,third person,3,1795,1,4332,3,1,1
+E1-108,frase21,third person,3,2916,2,4333,3,0,1
+E1-108,frase22,third person,3,2503,1,4334,3,1,1
+E1-108,frase23,third person,3,2275,2,4335,3,0,1
+E1-108,frase24,third person,3,2180,1,4336,3,1,1
+E1-108,frase25,question,3,2844,1,3185,2,1,1
+E1-108,frase26,question,3,2736,1,3186,3,1,1
+E1-108,frase27,question,3,1576,1,3187,3,1,1
+E1-108,frase28,question,3,1220,1,3188,3,1,1
+E1-108,frase30,question,3,2863,2,3190,3,0,1
+E1-108,frase31,question,3,1932,1,3191,3,1,1
+E1-108,frase32,question,3,2871,1,3192,3,1,1
+E1-108,frase6,dative,3,1747,1,902,3,1,1
+E1-108,frase7,dative,3,2511,1,903,3,1,1
+E1-108,frase8,dative,3,1887,1,904,3,1,1
+E1-109,frase01,dative,3,2710,2,905,3,0,1
+E1-109,frase04,dative,3,2739,1,908,3,1,1
+E1-109,frase05,dative,3,3155,1,909,3,1,1
+E1-109,frase10,noun phrase,3,2659,1,2050,3,1,1
+E1-109,frase11,noun phrase,3,1933,1,2051,3,1,1
+E1-109,frase15,noun phrase,3,3516,1,2055,3,1,1
+E1-109,frase16,noun phrase,3,2289,1,2056,3,1,1
+E1-109,frase19,third person,3,5371,1,4339,3,1,1
+E1-109,frase20,third person,3,6570,2,4340,3,0,1
+E1-109,frase21,third person,3,6061,1,4341,3,1,1
+E1-109,frase22,third person,3,1814,2,4342,3,0,1
+E1-109,frase23,third person,3,4496,1,4343,3,1,1
+E1-109,frase25,question,3,1954,2,3193,3,0,1
+E1-109,frase30,question,3,3412,1,3198,3,1,1
+E1-109,frase31,question,3,3921,1,3199,3,1,1
+E1-109,frase32,question,3,4446,2,3200,3,0,1
+E1-109,frase8,dative,3,3028,1,912,3,1,1
+E1-110,frase01,dative,3,1007,2,913,3,0,1
+E1-110,frase03,dative,3,111,1,915,3,1,1
+E1-110,frase05,dative,3,2759,2,917,3,0,1
+E1-110,frase13,noun phrase,3,891,1,2061,3,1,1
+E1-110,frase15,noun phrase,3,2181,1,2063,3,1,1
+E1-110,frase18,third person,3,1438,1,4346,2,1,1
+E1-110,frase23,third person,3,1308,1,4351,3,1,1
+E1-110,frase24,third person,3,970,1,4352,3,1,1
+E1-110,frase26,question,3,1127,1,3202,3,1,1
+E1-110,frase28,question,3,930,2,3204,3,0,1
+E1-110,frase29,question,3,1687,1,3205,3,1,1
+E1-110,frase32,question,3,1179,1,3208,2,1,1
+E1-110,frase6,dative,3,4819,1,918,3,1,1
+E1-111,frase02,dative,3,1523,1,922,3,1,1
+E1-111,frase03,dative,3,5274,1,923,3,1,1
+E1-111,frase04,dative,3,3147,1,924,3,1,1
+E1-111,frase05,dative,3,1909,1,925,3,1,1
+E1-111,frase09,noun phrase,3,1278,1,2065,3,1,1
+E1-111,frase10,noun phrase,3,1579,1,2066,3,1,1
+E1-111,frase11,noun phrase,3,1097,1,2067,3,1,1
+E1-111,frase12,noun phrase,3,1476,1,2068,3,1,1
+E1-111,frase14,noun phrase,3,1445,1,2070,3,1,1
+E1-111,frase15,noun phrase,3,1454,1,2071,3,1,1
+E1-111,frase16,noun phrase,3,1727,1,2072,3,1,1
+E1-111,frase17,third person,3,3167,1,4353,3,1,1
+E1-111,frase19,third person,3,2437,2,4355,3,0,1
+E1-111,frase20,third person,3,1599,2,4356,3,0,1
+E1-111,frase21,third person,3,2108,1,4357,3,1,1
+E1-111,frase22,third person,3,1411,2,4358,3,0,1
+E1-111,frase23,third person,3,3186,1,4359,3,1,1
+E1-111,frase24,third person,3,2179,1,4360,3,1,1
+E1-111,frase26,question,3,2673,1,3210,3,1,1
+E1-111,frase27,question,3,3460,1,3211,3,1,1
+E1-111,frase28,question,3,2845,1,3212,3,1,1
+E1-111,frase30,question,3,1344,1,3214,3,1,1
+E1-111,frase6,dative,3,2192,1,926,3,1,1
+E1-111,frase7,dative,3,2121,1,927,3,1,1
+E1-111,frase8,dative,3,2379,1,928,3,1,1
+E1-112,frase01,dative,3,2197,1,929,3,1,1
+E1-112,frase02,dative,3,2580,1,930,3,1,1
+E1-112,frase03,dative,3,2998,1,931,3,1,1
+E1-112,frase04,dative,3,1480,1,932,3,1,1
+E1-112,frase05,dative,3,1885,1,933,3,1,1
+E1-112,frase09,noun phrase,3,1928,1,2073,3,1,1
+E1-112,frase11,noun phrase,3,4108,1,2075,3,1,1
+E1-112,frase12,noun phrase,3,3748,1,2076,3,1,1
+E1-112,frase13,noun phrase,3,1352,1,2077,3,1,1
+E1-112,frase14,noun phrase,3,2017,1,2078,3,1,1
+E1-112,frase15,noun phrase,3,1898,1,2079,3,1,1
+E1-112,frase16,noun phrase,3,4121,1,2080,3,1,1
+E1-112,frase17,third person,3,958,1,4361,3,1,1
+E1-112,frase18,third person,3,2496,1,4362,3,1,1
+E1-112,frase19,third person,3,2847,2,4363,3,0,1
+E1-112,frase21,third person,3,2071,2,4365,3,0,1
+E1-112,frase22,third person,3,1681,2,4366,3,0,1
+E1-112,frase23,third person,3,2182,1,4367,3,1,1
+E1-112,frase24,third person,3,1759,1,4368,3,1,1
+E1-112,frase25,question,3,1149,1,3217,3,1,1
+E1-112,frase27,question,3,1029,1,3219,3,1,1
+E1-112,frase30,question,3,920,1,3222,3,1,1
+E1-112,frase32,question,3,1852,1,3224,3,1,1
+E1-112,frase6,dative,3,2241,1,934,3,1,1
+E1-112,frase8,dative,3,3111,1,936,2,1,1
+E1-113,frase02,dative,3,79,2,938,3,0,1
+E1-113,frase03,dative,3,1644,1,939,3,1,1
+E1-113,frase05,dative,3,1128,1,941,3,1,1
+E1-113,frase09,noun phrase,3,258,2,2081,3,0,1
+E1-113,frase12,noun phrase,3,196,2,2084,3,0,1
+E1-113,frase15,noun phrase,3,1599,1,2087,3,1,1
+E1-113,frase17,third person,3,104,2,4369,3,0,1
+E1-113,frase18,third person,3,2620,2,4370,3,0,1
+E1-113,frase19,third person,3,116,1,4371,3,1,1
+E1-113,frase20,third person,3,1752,2,4372,3,0,1
+E1-113,frase21,third person,3,1954,2,4373,3,0,1
+E1-113,frase23,third person,3,1939,1,4375,3,1,1
+E1-113,frase24,third person,3,76,1,4376,3,1,1
+E1-113,frase30,question,3,408,2,3230,3,0,1
+E1-113,frase6,dative,3,1464,1,942,3,1,1
+E1-113,frase7,dative,3,2651,1,943,3,1,1
+E1-113,frase8,dative,3,1159,1,944,3,1,1
+E1-114,frase03,dative,3,1211,2,947,3,0,1
+E1-114,frase04,dative,3,1391,2,948,3,0,1
+E1-114,frase05,dative,3,2187,2,949,3,0,1
+E1-114,frase09,noun phrase,3,1476,1,2089,3,1,1
+E1-114,frase10,noun phrase,3,1728,1,2090,3,1,1
+E1-114,frase11,noun phrase,3,2674,2,2091,3,0,1
+E1-114,frase13,noun phrase,3,984,2,2093,3,0,1
+E1-114,frase14,noun phrase,3,1616,1,2094,3,1,1
+E1-114,frase15,noun phrase,3,1559,1,2095,3,1,1
+E1-114,frase18,third person,3,1744,1,4378,3,1,1
+E1-114,frase19,third person,3,1444,2,4379,3,0,1
+E1-114,frase20,third person,3,1068,2,4380,3,0,1
+E1-114,frase21,third person,3,2740,1,4381,3,1,1
+E1-114,frase23,third person,3,1520,1,4383,3,1,1
+E1-114,frase26,question,3,1192,1,3234,3,1,1
+E1-114,frase27,question,3,1717,1,3235,3,1,1
+E1-114,frase28,question,3,1056,1,3236,3,1,1
+E1-114,frase31,question,3,1340,1,3239,3,1,1
+E1-114,frase7,dative,3,4111,1,951,3,1,1
+E1-115,frase01,dative,3,3104,1,953,3,1,1
+E1-115,frase02,dative,3,1404,1,954,3,1,1
+E1-115,frase03,dative,3,3939,1,955,3,1,1
+E1-115,frase04,dative,3,1704,1,956,3,1,1
+E1-115,frase05,dative,3,1604,1,957,3,1,1
+E1-115,frase09,noun phrase,3,1980,1,2097,3,1,1
+E1-115,frase10,noun phrase,3,3284,1,2098,3,1,1
+E1-115,frase11,noun phrase,3,4438,1,2099,3,1,1
+E1-115,frase12,noun phrase,3,1920,1,2100,3,1,1
+E1-115,frase13,noun phrase,3,1687,1,2101,3,1,1
+E1-115,frase14,noun phrase,3,1396,1,2102,3,1,1
+E1-115,frase15,noun phrase,3,1716,1,2103,3,1,1
+E1-115,frase16,noun phrase,3,2952,1,2104,3,1,1
+E1-115,frase17,third person,3,1428,1,4385,3,1,1
+E1-115,frase18,third person,3,4100,1,4386,3,1,1
+E1-115,frase19,third person,3,1856,2,4387,3,0,1
+E1-115,frase21,third person,3,2768,2,4389,3,0,1
+E1-115,frase22,third person,3,2107,1,4390,3,1,1
+E1-115,frase23,third person,3,2756,1,4391,3,1,1
+E1-115,frase24,third person,3,4400,2,4392,3,0,1
+E1-115,frase26,question,3,3419,1,3242,3,1,1
+E1-115,frase27,question,3,1891,1,3243,3,1,1
+E1-115,frase30,question,3,2153,1,3246,3,1,1
+E1-115,frase31,question,3,2259,1,3247,3,1,1
+E1-115,frase32,question,3,2117,1,3248,3,1,1
+E1-115,frase6,dative,3,1672,1,958,3,1,1
+E1-115,frase7,dative,3,2846,1,959,3,1,1
+E1-115,frase8,dative,3,2644,1,960,3,1,1
+E1-116,frase02,dative,3,1695,1,962,3,1,1
+E1-116,frase03,dative,3,2646,1,963,3,1,1
+E1-116,frase04,dative,3,4585,2,964,3,0,1
+E1-116,frase05,dative,3,1896,1,965,3,1,1
+E1-116,frase09,noun phrase,3,1558,1,2105,3,1,1
+E1-116,frase10,noun phrase,3,2851,1,2106,3,1,1
+E1-116,frase11,noun phrase,3,1514,1,2107,3,1,1
+E1-116,frase12,noun phrase,3,3432,1,2108,3,1,1
+E1-116,frase13,noun phrase,3,1652,1,2109,3,1,1
+E1-116,frase14,noun phrase,3,1223,1,2110,3,1,1
+E1-116,frase15,noun phrase,3,1924,1,2111,3,1,1
+E1-116,frase16,noun phrase,3,1736,1,2112,3,1,1
+E1-116,frase17,third person,3,4377,1,4393,3,1,1
+E1-116,frase18,third person,3,2804,1,4394,3,1,1
+E1-116,frase19,third person,3,1924,2,4395,3,0,1
+E1-116,frase20,third person,3,5305,2,4396,3,0,1
+E1-116,frase23,third person,3,3567,2,4399,3,0,1
+E1-116,frase24,third person,3,1972,1,4400,3,1,1
+E1-116,frase26,question,3,2824,1,3250,3,1,1
+E1-116,frase27,question,3,1744,1,3251,3,1,1
+E1-116,frase28,question,3,1552,1,3252,3,1,1
+E1-116,frase30,question,3,1531,1,3254,3,1,1
+E1-116,frase6,dative,3,2342,1,966,3,1,1
+E1-117,frase01,dative,3,1521,1,969,3,1,1
+E1-117,frase02,dative,3,1296,1,970,3,1,1
+E1-117,frase03,dative,3,1409,2,971,3,0,1
+E1-117,frase04,dative,3,1517,1,972,3,1,1
+E1-117,frase05,dative,3,1824,1,973,3,1,1
+E1-117,frase09,noun phrase,3,1669,1,2113,3,1,1
+E1-117,frase10,noun phrase,3,1024,1,2114,3,1,1
+E1-117,frase11,noun phrase,3,1267,1,2115,3,1,1
+E1-117,frase12,noun phrase,3,694,1,2116,3,1,1
+E1-117,frase13,noun phrase,3,1180,1,2117,3,1,1
+E1-117,frase14,noun phrase,3,1343,1,2118,3,1,1
+E1-117,frase15,noun phrase,3,1377,1,2119,3,1,1
+E1-117,frase16,noun phrase,3,1511,1,2120,3,1,1
+E1-117,frase17,third person,3,1386,1,4401,3,1,1
+E1-117,frase18,third person,3,1983,1,4402,3,1,1
+E1-117,frase19,third person,3,1525,2,4403,3,0,1
+E1-117,frase20,third person,3,1600,1,4404,3,1,1
+E1-117,frase21,third person,3,1686,2,4405,3,0,1
+E1-117,frase22,third person,3,2289,1,4406,3,1,1
+E1-117,frase23,third person,3,2629,1,4407,3,1,1
+E1-117,frase24,third person,3,2196,1,4408,3,1,1
+E1-117,frase25,question,3,1376,1,3257,3,1,1
+E1-117,frase27,question,3,1580,1,3259,3,1,1
+E1-117,frase28,question,3,1052,1,3260,3,1,1
+E1-117,frase29,question,3,1213,1,3261,3,1,1
+E1-117,frase6,dative,3,1238,1,974,3,1,1
+E1-117,frase8,dative,3,1537,1,976,3,1,1
+E1-118,frase01,dative,3,1612,1,977,3,1,1
+E1-118,frase02,dative,3,1679,2,978,3,0,1
+E1-118,frase03,dative,3,1516,1,979,3,1,1
+E1-118,frase04,dative,3,1204,1,980,3,1,1
+E1-118,frase05,dative,3,1384,1,981,3,1,1
+E1-118,frase09,noun phrase,3,964,1,2121,3,1,1
+E1-118,frase10,noun phrase,3,1192,1,2122,3,1,1
+E1-118,frase11,noun phrase,3,1423,1,2123,3,1,1
+E1-118,frase12,noun phrase,3,1456,1,2124,3,1,1
+E1-118,frase13,noun phrase,3,1824,1,2125,3,1,1
+E1-118,frase14,noun phrase,3,1149,1,2126,3,1,1
+E1-118,frase15,noun phrase,3,1004,1,2127,3,1,1
+E1-118,frase16,noun phrase,3,1882,1,2128,3,1,1
+E1-118,frase17,third person,3,1320,2,4409,3,0,1
+E1-118,frase18,third person,3,1643,1,4410,3,1,1
+E1-118,frase19,third person,3,1791,2,4411,3,0,1
+E1-118,frase20,third person,3,2451,1,4412,3,1,1
+E1-118,frase21,third person,3,1680,2,4413,3,0,1
+E1-118,frase22,third person,3,1607,2,4414,3,0,1
+E1-118,frase23,third person,3,1344,2,4415,3,0,1
+E1-118,frase24,third person,3,2332,2,4416,3,0,1
+E1-118,frase25,question,3,1288,1,3265,3,1,1
+E1-118,frase26,question,3,1028,1,3266,3,1,1
+E1-118,frase27,question,3,1092,1,3267,3,1,1
+E1-118,frase6,dative,3,1665,1,982,3,1,1
+E1-118,frase7,dative,3,2719,2,983,3,0,1
+E1-118,frase8,dative,3,1639,1,984,3,1,1
+E1-119,frase02,dative,3,1612,2,986,3,0,1
+E1-119,frase05,dative,3,1564,1,989,3,1,1
+E1-119,frase09,noun phrase,3,1360,1,2129,3,1,1
+E1-119,frase13,noun phrase,3,1424,1,2133,3,1,1
+E1-119,frase14,noun phrase,3,2061,1,2134,3,1,1
+E1-119,frase15,noun phrase,3,1630,1,2135,3,1,1
+E1-119,frase16,noun phrase,3,2456,1,2136,3,1,1
+E1-119,frase18,third person,3,2430,2,4418,3,0,1
+E1-119,frase19,third person,3,1198,2,4419,3,0,1
+E1-119,frase20,third person,3,1075,1,4420,3,1,1
+E1-119,frase21,third person,3,1662,2,4421,3,0,1
+E1-119,frase22,third person,3,1326,2,4422,3,0,1
+E1-119,frase24,third person,3,995,1,4424,3,1,1
+E1-119,frase25,question,3,1402,1,3273,3,1,1
+E1-119,frase27,question,3,1374,1,3275,3,1,1
+E1-119,frase28,question,3,1733,2,3276,3,0,1
+E1-119,frase6,dative,3,1730,1,990,3,1,1
+E1-120,frase01,dative,3,1567,1,993,3,1,1
+E1-120,frase02,dative,3,0,1,994,3,1,1
+E1-120,frase03,dative,3,1259,1,995,3,1,1
+E1-120,frase04,dative,3,1102,1,996,3,1,1
+E1-120,frase05,dative,3,1590,1,997,3,1,1
+E1-120,frase09,noun phrase,3,1557,1,2137,3,1,1
+E1-120,frase10,noun phrase,3,1182,1,2138,3,1,1
+E1-120,frase11,noun phrase,3,1065,1,2139,3,1,1
+E1-120,frase12,noun phrase,3,1306,1,2140,3,1,1
+E1-120,frase13,noun phrase,3,0,1,2141,3,1,1
+E1-120,frase14,noun phrase,3,1132,1,2142,3,1,1
+E1-120,frase15,noun phrase,3,1170,1,2143,3,1,1
+E1-120,frase16,noun phrase,3,1709,1,2144,3,1,1
+E1-120,frase17,third person,3,1499,1,4425,3,1,1
+E1-120,frase18,third person,3,1511,1,4426,3,1,1
+E1-120,frase19,third person,3,1388,2,4427,3,0,1
+E1-120,frase20,third person,3,975,2,4428,3,0,1
+E1-120,frase21,third person,3,1314,2,4429,3,0,1
+E1-120,frase23,third person,3,2033,1,4431,3,1,1
+E1-120,frase24,third person,3,1058,1,4432,3,1,1
+E1-120,frase26,question,3,1085,1,3282,3,1,1
+E1-120,frase27,question,3,928,1,3283,3,1,1
+E1-120,frase30,question,3,863,1,3286,3,1,1
+E1-120,frase31,question,3,1166,1,3287,3,1,1
+E1-120,frase32,question,3,1178,1,3288,3,1,1
+E1-120,frase6,dative,3,1291,1,998,3,1,1
+E1-120,frase8,dative,3,1405,1,1000,3,1,1
+E1-121,frase02,dative,3,2390,2,1002,3,0,1
+E1-121,frase03,dative,3,2367,1,1003,3,1,1
+E1-121,frase04,dative,3,877,1,1004,3,1,1
+E1-121,frase05,dative,3,2040,2,1005,3,0,1
+E1-121,frase09,noun phrase,3,2873,1,2145,3,1,1
+E1-121,frase10,noun phrase,3,3282,2,2146,3,0,1
+E1-121,frase16,noun phrase,3,2175,2,2152,3,0,1
+E1-121,frase19,third person,3,1250,1,4435,3,1,1
+E1-121,frase21,third person,3,1509,1,4437,3,1,1
+E1-121,frase27,question,3,2716,1,3291,3,1,1
+E1-121,frase28,question,3,2509,2,3292,3,0,1
+E1-121,frase7,dative,3,3593,2,1007,3,0,1
+E1-121,frase8,dative,3,1629,1,1008,3,1,1
+E1-122,frase01,dative,3,1786,2,1009,3,0,1
+E1-122,frase02,dative,3,1713,1,1010,3,1,1
+E1-122,frase03,dative,3,1580,1,1011,3,1,1
+E1-122,frase04,dative,3,1295,1,1012,3,1,1
+E1-122,frase05,dative,3,1484,1,1013,3,1,1
+E1-122,frase09,noun phrase,3,1133,1,2153,3,1,1
+E1-122,frase10,noun phrase,3,853,1,2154,3,1,1
+E1-122,frase11,noun phrase,3,831,1,2155,3,1,1
+E1-122,frase12,noun phrase,3,1168,1,2156,3,1,1
+E1-122,frase13,noun phrase,3,1246,1,2157,3,1,1
+E1-122,frase14,noun phrase,3,1285,1,2158,3,1,1
+E1-122,frase15,noun phrase,3,934,1,2159,3,1,1
+E1-122,frase16,noun phrase,3,1139,1,2160,3,1,1
+E1-122,frase17,third person,3,914,1,4441,3,1,1
+E1-122,frase18,third person,3,1872,2,4442,3,0,1
+E1-122,frase19,third person,3,1520,2,4443,3,0,1
+E1-122,frase20,third person,3,1046,1,4444,3,1,1
+E1-122,frase22,third person,3,1616,1,4446,3,1,1
+E1-122,frase23,third person,3,1505,1,4447,3,1,1
+E1-122,frase24,third person,3,1074,2,4448,3,0,1
+E1-122,frase25,question,3,1356,1,3297,3,1,1
+E1-122,frase26,question,3,1008,1,3298,3,1,1
+E1-122,frase27,question,3,960,1,3299,3,1,1
+E1-122,frase29,question,3,858,1,3301,3,1,1
+E1-122,frase6,dative,3,2048,1,1014,3,1,1
+E1-122,frase7,dative,3,2202,1,1015,3,1,1
+E1-122,frase8,dative,3,1440,1,1016,3,1,1
+E1-123,frase01,dative,3,1512,1,1017,3,1,1
+E1-123,frase02,dative,3,4731,2,1018,3,0,1
+E1-123,frase03,dative,3,2602,2,1019,3,0,1
+E1-123,frase04,dative,3,2361,1,1020,3,1,1
+E1-123,frase05,dative,3,1223,1,1021,3,1,1
+E1-123,frase09,noun phrase,3,1428,1,2161,3,1,1
+E1-123,frase11,noun phrase,3,1152,1,2163,3,1,1
+E1-123,frase12,noun phrase,3,3426,1,2164,3,1,1
+E1-123,frase13,noun phrase,3,3585,1,2165,3,1,1
+E1-123,frase14,noun phrase,3,1272,1,2166,3,1,1
+E1-123,frase15,noun phrase,3,1318,1,2167,3,1,1
+E1-123,frase16,noun phrase,3,1536,1,2168,3,1,1
+E1-123,frase17,third person,3,2994,1,4449,3,1,1
+E1-123,frase18,third person,3,2582,1,4450,3,1,1
+E1-123,frase19,third person,3,1828,1,4451,3,1,1
+E1-123,frase20,third person,3,4317,2,4452,3,0,1
+E1-123,frase21,third person,3,2426,2,4453,3,0,1
+E1-123,frase22,third person,3,1652,2,4454,3,0,1
+E1-123,frase23,third person,3,3811,2,4455,3,0,1
+E1-123,frase24,third person,3,5296,1,4456,3,1,1
+E1-123,frase26,question,3,4187,2,3306,3,0,1
+E1-123,frase27,question,3,2793,2,3307,3,0,1
+E1-123,frase28,question,3,3136,1,3308,3,1,1
+E1-123,frase6,dative,3,1323,1,1022,3,1,1
+E1-123,frase8,dative,3,2177,1,1024,3,1,1
+E1-124,frase01,dative,3,2377,1,1025,3,1,1
+E1-124,frase02,dative,3,2506,1,1026,3,1,1
+E1-124,frase03,dative,3,1493,1,1027,3,1,1
+E1-124,frase04,dative,3,2439,1,1028,3,1,1
+E1-124,frase05,dative,3,1128,1,1029,3,1,1
+E1-124,frase09,noun phrase,3,1890,1,2169,3,1,1
+E1-124,frase10,noun phrase,3,1832,1,2170,3,1,1
+E1-124,frase11,noun phrase,3,988,1,2171,3,1,1
+E1-124,frase13,noun phrase,3,2073,1,2173,3,1,1
+E1-124,frase15,noun phrase,3,1679,1,2175,3,1,1
+E1-124,frase16,noun phrase,3,2861,1,2176,3,1,1
+E1-124,frase18,third person,3,1588,2,4458,3,0,1
+E1-124,frase19,third person,3,1408,1,4459,3,1,1
+E1-124,frase20,third person,3,1033,1,4460,3,1,1
+E1-124,frase24,third person,3,1339,2,4464,3,0,1
+E1-124,frase25,question,3,1270,1,3313,3,1,1
+E1-124,frase27,question,3,1492,1,3315,3,1,1
+E1-124,frase30,question,3,1825,2,3318,3,0,1
+E1-124,frase6,dative,3,1691,2,1030,3,0,1
+E1-125,frase02,dative,3,1553,2,1034,3,0,1
+E1-125,frase03,dative,3,1615,1,1035,3,1,1
+E1-125,frase04,dative,3,1241,1,1036,3,1,1
+E1-125,frase05,dative,3,1526,1,1037,3,1,1
+E1-125,frase09,noun phrase,3,1052,1,2177,3,1,1
+E1-125,frase11,noun phrase,3,1115,1,2179,3,1,1
+E1-125,frase12,noun phrase,3,1430,1,2180,3,1,1
+E1-125,frase13,noun phrase,3,1264,1,2181,3,1,1
+E1-125,frase14,noun phrase,3,1212,1,2182,3,1,1
+E1-125,frase15,noun phrase,3,1076,1,2183,3,1,1
+E1-125,frase16,noun phrase,3,1487,1,2184,3,1,1
+E1-125,frase19,third person,3,981,1,4467,3,1,1
+E1-125,frase20,third person,3,1251,2,4468,3,0,1
+E1-125,frase21,third person,3,1251,2,4469,3,0,1
+E1-125,frase23,third person,3,1345,2,4471,3,0,1
+E1-125,frase24,third person,3,1290,1,4472,3,1,1
+E1-125,frase27,question,3,1356,1,3323,3,1,1
+E1-125,frase28,question,3,1131,1,3324,3,1,1
+E1-125,frase30,question,3,1434,1,3326,3,1,1
+E1-125,frase31,question,3,1708,2,3327,3,0,1
+E1-125,frase6,dative,3,1629,1,1038,3,1,1
+E1-125,frase8,dative,3,1447,1,1040,3,1,1
+E1-126,frase01,dative,3,1168,1,1041,3,1,1
+E1-126,frase02,dative,3,866,1,1042,3,1,1
+E1-126,frase03,dative,3,1093,1,1043,3,1,1
+E1-126,frase04,dative,3,1407,1,1044,3,1,1
+E1-126,frase05,dative,3,1388,1,1045,3,1,1
+E1-126,frase09,noun phrase,3,1283,1,2185,3,1,1
+E1-126,frase10,noun phrase,3,1296,1,2186,3,1,1
+E1-126,frase11,noun phrase,3,973,1,2187,3,1,1
+E1-126,frase12,noun phrase,3,2940,1,2188,3,1,1
+E1-126,frase13,noun phrase,3,968,1,2189,3,1,1
+E1-126,frase14,noun phrase,3,1090,1,2190,3,1,1
+E1-126,frase15,noun phrase,3,1424,1,2191,3,1,1
+E1-126,frase16,noun phrase,3,1945,1,2192,3,1,1
+E1-126,frase17,third person,3,1886,1,4473,3,1,1
+E1-126,frase18,third person,3,3135,1,4474,3,1,1
+E1-126,frase19,third person,3,974,1,4475,3,1,1
+E1-126,frase20,third person,3,1002,1,4476,3,1,1
+E1-126,frase21,third person,3,1613,1,4477,3,1,1
+E1-126,frase22,third person,3,2282,2,4478,3,0,1
+E1-126,frase23,third person,3,2580,1,4479,3,1,1
+E1-126,frase24,third person,3,1972,2,4480,3,0,1
+E1-126,frase25,question,3,789,1,3329,3,1,1
+E1-126,frase26,question,3,923,1,3330,3,1,1
+E1-126,frase27,question,3,1124,1,3331,3,1,1
+E1-126,frase28,question,3,926,1,3332,3,1,1
+E1-126,frase29,question,3,863,1,3333,3,1,1
+E1-126,frase31,question,3,1014,1,3335,3,1,1
+E1-126,frase32,question,3,941,1,3336,3,1,1
+E1-126,frase7,dative,3,1708,1,1047,3,1,1
+E1-126,frase8,dative,3,1151,1,1048,3,1,1
+E1-127,frase04,dative,3,1232,1,1052,3,1,1
+E1-127,frase05,dative,3,2020,1,1053,3,1,1
+E1-127,frase09,noun phrase,3,1664,1,2193,3,1,1
+E1-127,frase10,noun phrase,3,2176,2,2194,3,0,1
+E1-127,frase11,noun phrase,3,1331,1,2195,3,1,1
+E1-127,frase12,noun phrase,3,1409,2,2196,3,0,1
+E1-127,frase13,noun phrase,3,2188,1,2197,3,1,1
+E1-127,frase14,noun phrase,3,1752,2,2198,3,0,1
+E1-127,frase15,noun phrase,3,1932,1,2199,3,1,1
+E1-127,frase16,noun phrase,3,1620,1,2200,3,1,1
+E1-127,frase17,third person,3,1990,1,4481,3,1,1
+E1-127,frase18,third person,3,1340,1,4482,3,1,1
+E1-127,frase19,third person,3,2036,2,4483,3,0,1
+E1-127,frase21,third person,3,3029,1,4485,3,1,1
+E1-127,frase23,third person,3,1520,2,4487,3,0,1
+E1-127,frase27,question,3,1336,2,3339,3,0,1
+E1-127,frase31,question,3,1291,1,3343,3,1,1
+E1-127,frase32,question,3,1484,1,3344,3,1,1
+E1-127,frase7,dative,3,2111,1,1055,3,1,1
+E1-127,frase8,dative,3,1891,1,1056,3,1,1
+E1-128,frase03,dative,3,2840,1,1059,3,1,1
+E1-128,frase05,dative,3,879,1,1061,3,1,1
+E1-128,frase12,noun phrase,3,2284,1,2204,3,1,1
+E1-128,frase15,noun phrase,3,2960,1,2207,3,1,1
+E1-128,frase19,third person,3,3414,2,4491,3,0,1
+E1-128,frase20,third person,3,2171,1,4492,3,1,1
+E1-128,frase21,third person,3,1248,2,4493,3,0,1
+E1-128,frase22,third person,3,2442,1,4494,3,1,1
+E1-128,frase23,third person,3,2179,2,4495,3,0,1
+E1-128,frase24,third person,3,1814,1,4496,3,1,1
+E1-128,frase25,question,3,1632,2,3345,3,0,1
+E1-128,frase27,question,3,1221,1,3347,3,1,1
+E1-128,frase29,question,3,943,2,3349,3,0,1
+E1-128,frase31,question,3,2873,1,3351,3,1,1
+E1-128,frase32,question,3,1850,1,3352,3,1,1
+E1-128,frase7,dative,3,3812,1,1063,3,1,1
+E1-129,frase01,dative,3,1601,1,1065,3,1,1
+E1-129,frase02,dative,3,2129,2,1066,3,0,1
+E1-129,frase03,dative,3,1854,1,1067,3,1,1
+E1-129,frase04,dative,3,1743,1,1068,3,1,1
+E1-129,frase05,dative,3,1793,1,1069,3,1,1
+E1-129,frase09,noun phrase,3,1792,1,2209,3,1,1
+E1-129,frase10,noun phrase,3,1549,1,2210,3,1,1
+E1-129,frase11,noun phrase,3,1205,1,2211,3,1,1
+E1-129,frase12,noun phrase,3,2098,1,2212,3,1,1
+E1-129,frase13,noun phrase,3,2007,1,2213,3,1,1
+E1-129,frase14,noun phrase,3,2226,1,2214,3,1,1
+E1-129,frase15,noun phrase,3,1418,1,2215,3,1,1
+E1-129,frase16,noun phrase,3,1692,1,2216,3,1,1
+E1-129,frase17,third person,3,1537,1,4497,3,1,1
+E1-129,frase18,third person,3,2070,1,4498,3,1,1
+E1-129,frase19,third person,3,2138,1,4499,3,1,1
+E1-129,frase20,third person,3,2716,1,4500,3,1,1
+E1-129,frase21,third person,3,2397,1,4501,3,1,1
+E1-129,frase22,third person,3,1803,1,4502,3,1,1
+E1-129,frase23,third person,3,1575,1,4503,3,1,1
+E1-129,frase24,third person,3,2797,1,4504,3,1,1
+E1-129,frase25,question,3,1188,1,3353,3,1,1
+E1-129,frase26,question,3,1778,1,3354,3,1,1
+E1-129,frase27,question,3,1154,1,3355,3,1,1
+E1-129,frase28,question,3,1652,1,3356,3,1,1
+E1-129,frase30,question,3,2496,1,3358,3,1,1
+E1-129,frase31,question,3,1504,1,3359,3,1,1
+E1-129,frase6,dative,3,1509,1,1070,3,1,1
+E1-129,frase7,dative,3,2025,1,1071,3,1,1
+E1-129,frase8,dative,3,1805,1,1072,3,1,1
+E1-130,frase01,dative,3,3121,1,1073,3,1,1
+E1-130,frase02,dative,3,1889,1,1074,3,1,1
+E1-130,frase03,dative,3,2547,1,1075,3,1,1
+E1-130,frase05,dative,3,1707,1,1077,3,1,1
+E1-130,frase09,noun phrase,3,1571,1,2217,3,1,1
+E1-130,frase10,noun phrase,3,2377,1,2218,3,1,1
+E1-130,frase11,noun phrase,3,1703,1,2219,3,1,1
+E1-130,frase12,noun phrase,3,1252,1,2220,3,1,1
+E1-130,frase13,noun phrase,3,2047,1,2221,3,1,1
+E1-130,frase14,noun phrase,3,1243,1,2222,3,1,1
+E1-130,frase15,noun phrase,3,1950,1,2223,3,1,1
+E1-130,frase16,noun phrase,3,2238,1,2224,3,1,1
+E1-130,frase17,third person,3,1538,1,4505,3,1,1
+E1-130,frase18,third person,3,1816,1,4506,3,1,1
+E1-130,frase19,third person,3,1781,1,4507,3,1,1
+E1-130,frase20,third person,3,1421,1,4508,3,1,1
+E1-130,frase21,third person,3,2395,1,4509,3,1,1
+E1-130,frase23,third person,3,2099,1,4511,3,1,1
+E1-130,frase24,third person,3,1982,1,4512,3,1,1
+E1-130,frase25,question,3,1253,1,3361,3,1,1
+E1-130,frase26,question,3,1379,1,3362,3,1,1
+E1-130,frase28,question,3,1594,1,3364,3,1,1
+E1-130,frase7,dative,3,2147,1,1079,3,1,1
+E1-130,frase8,dative,3,1929,1,1080,3,1,1
+E1-131,frase02,dative,3,1448,1,1082,3,1,1
+E1-131,frase03,dative,3,2636,1,1083,3,1,1
+E1-131,frase05,dative,3,1316,1,1085,3,1,1
+E1-131,frase09,noun phrase,3,922,1,2225,3,1,1
+E1-131,frase11,noun phrase,3,1291,1,2227,3,1,1
+E1-131,frase12,noun phrase,3,1560,1,2228,3,1,1
+E1-131,frase13,noun phrase,3,1432,1,2229,3,1,1
+E1-131,frase14,noun phrase,3,855,1,2230,3,1,1
+E1-131,frase15,noun phrase,3,1734,1,2231,3,1,1
+E1-131,frase16,noun phrase,3,1355,1,2232,3,1,1
+E1-131,frase18,third person,3,1268,1,4514,3,1,1
+E1-131,frase20,third person,3,1736,1,4516,3,1,1
+E1-131,frase21,third person,3,2027,2,4517,3,0,1
+E1-131,frase23,third person,3,2292,2,4519,3,0,1
+E1-131,frase25,question,3,3052,1,3369,3,1,1
+E1-131,frase28,question,3,1592,2,3372,3,0,1
+E1-131,frase29,question,3,1667,1,3373,3,1,1
+E1-131,frase6,dative,3,1319,1,1086,3,1,1
+E1-131,frase7,dative,3,2343,1,1087,3,1,1
+E1-131,frase8,dative,3,2263,1,1088,3,1,1
+E1-132,frase01,dative,3,1812,1,1089,3,1,1
+E1-132,frase02,dative,3,1276,1,1090,3,1,1
+E1-132,frase03,dative,3,1798,1,1091,3,1,1
+E1-132,frase04,dative,3,1553,1,1092,3,1,1
+E1-132,frase05,dative,3,2000,1,1093,3,1,1
+E1-132,frase09,noun phrase,3,1588,1,2233,3,1,1
+E1-132,frase10,noun phrase,3,2157,1,2234,3,1,1
+E1-132,frase11,noun phrase,3,2027,1,2235,3,1,1
+E1-132,frase12,noun phrase,3,2207,1,2236,3,1,1
+E1-132,frase13,noun phrase,3,1711,1,2237,3,1,1
+E1-132,frase14,noun phrase,3,2165,1,2238,3,1,1
+E1-132,frase15,noun phrase,3,1899,1,2239,3,1,1
+E1-132,frase16,noun phrase,3,3329,1,2240,3,1,1
+E1-132,frase17,third person,3,1603,1,4521,3,1,1
+E1-132,frase18,third person,3,2502,2,4522,3,0,1
+E1-132,frase19,third person,3,1244,2,4523,3,0,1
+E1-132,frase20,third person,3,1670,1,4524,3,1,1
+E1-132,frase21,third person,3,2156,2,4525,3,0,1
+E1-132,frase22,third person,3,1633,2,4526,3,0,1
+E1-132,frase23,third person,3,1319,1,4527,3,1,1
+E1-132,frase24,third person,3,1802,2,4528,3,0,1
+E1-132,frase26,question,3,1250,1,3378,3,1,1
+E1-132,frase27,question,3,1137,1,3379,3,1,1
+E1-132,frase28,question,3,1298,1,3380,3,1,1
+E1-132,frase30,question,3,1537,1,3382,3,1,1
+E1-132,frase31,question,3,1200,1,3383,3,1,1
+E1-132,frase32,question,3,1573,1,3384,3,1,1
+E1-132,frase6,dative,3,1573,1,1094,3,1,1
+E1-132,frase7,dative,3,2335,1,1095,3,1,1
+E1-132,frase8,dative,3,2035,1,1096,3,1,1
+E1-133,frase02,dative,3,1372,1,1098,3,1,1
+E1-133,frase03,dative,3,2593,1,1099,3,1,1
+E1-133,frase04,dative,3,1255,1,1100,3,1,1
+E1-133,frase05,dative,3,1180,1,1101,3,1,1
+E1-133,frase10,noun phrase,3,1616,2,2242,3,0,1
+E1-133,frase11,noun phrase,3,1443,1,2243,3,1,1
+E1-133,frase12,noun phrase,3,2288,1,2244,3,1,1
+E1-133,frase13,noun phrase,3,1904,1,2245,3,1,1
+E1-133,frase14,noun phrase,3,980,1,2246,3,1,1
+E1-133,frase15,noun phrase,3,1951,2,2247,3,0,1
+E1-133,frase16,noun phrase,3,4924,1,2248,3,1,1
+E1-133,frase18,third person,3,1747,2,4530,3,0,1
+E1-133,frase19,third person,3,2364,2,4531,3,0,1
+E1-133,frase20,third person,3,1488,1,4532,3,1,1
+E1-133,frase21,third person,3,2975,2,4533,3,0,1
+E1-133,frase22,third person,3,2207,2,4534,3,0,1
+E1-133,frase23,third person,3,2647,1,4535,3,1,1
+E1-133,frase24,third person,3,2227,1,4536,3,1,1
+E1-133,frase25,question,3,2135,1,3385,3,1,1
+E1-133,frase26,question,3,2292,1,3386,3,1,1
+E1-133,frase27,question,3,1460,1,3387,3,1,1
+E1-133,frase28,question,3,1560,1,3388,3,1,1
+E1-133,frase30,question,3,2396,1,3390,3,1,1
+E1-133,frase7,dative,3,1772,1,1103,3,1,1
+E1-134,frase01,dative,3,3056,1,1105,3,1,1
+E1-134,frase03,dative,3,2272,1,1107,3,1,1
+E1-134,frase04,dative,3,2111,1,1108,3,1,1
+E1-134,frase05,dative,3,2212,2,1109,3,0,1
+E1-134,frase12,noun phrase,3,2812,1,2252,3,1,1
+E1-134,frase13,noun phrase,3,1829,1,2253,3,1,1
+E1-134,frase16,noun phrase,3,2575,1,2256,3,1,1
+E1-134,frase17,third person,3,1344,1,4537,3,1,1
+E1-134,frase18,third person,3,2336,2,4538,3,0,1
+E1-134,frase19,third person,3,2476,1,4539,3,1,1
+E1-134,frase20,third person,3,1880,1,4540,3,1,1
+E1-134,frase21,third person,3,3077,1,4541,3,1,1
+E1-134,frase22,third person,3,3009,1,4542,3,1,1
+E1-134,frase23,third person,3,2192,1,4543,3,1,1
+E1-134,frase24,third person,3,2882,1,4544,3,1,1
+E1-134,frase25,question,3,1752,1,3393,3,1,1
+E1-134,frase26,question,3,2471,2,3394,3,0,1
+E1-134,frase27,question,3,2592,1,3395,3,1,1
+E1-134,frase29,question,3,1835,2,3397,3,0,1
+E1-134,frase31,question,3,2743,1,3399,3,1,1
+E1-134,frase32,question,3,2714,1,3400,3,1,1
+E1-134,frase7,dative,3,2576,1,1111,3,1,1
+E1-134,frase8,dative,3,2006,1,1112,3,1,1
+E1-135,frase01,dative,3,1771,1,1113,3,1,1
+E1-135,frase03,dative,3,1248,1,1115,3,1,1
+E1-135,frase04,dative,3,1352,1,1116,3,1,1
+E1-135,frase05,dative,3,1388,1,1117,3,1,1
+E1-135,frase09,noun phrase,3,1108,1,2257,3,1,1
+E1-135,frase10,noun phrase,3,1164,1,2258,3,1,1
+E1-135,frase11,noun phrase,3,1208,1,2259,3,1,1
+E1-135,frase12,noun phrase,3,1352,1,2260,3,1,1
+E1-135,frase14,noun phrase,3,1036,1,2262,3,1,1
+E1-135,frase15,noun phrase,3,1263,1,2263,3,1,1
+E1-135,frase16,noun phrase,3,1652,2,2264,3,0,1
+E1-135,frase17,third person,3,1296,2,4545,3,0,1
+E1-135,frase19,third person,3,1032,1,4547,3,1,1
+E1-135,frase20,third person,3,1283,2,4548,3,0,1
+E1-135,frase21,third person,3,1880,1,4549,3,1,1
+E1-135,frase22,third person,3,1257,1,4550,3,1,1
+E1-135,frase23,third person,3,1508,1,4551,3,1,1
+E1-135,frase24,third person,3,1239,1,4552,3,1,1
+E1-135,frase25,question,3,1962,1,3401,3,1,1
+E1-135,frase26,question,3,1763,1,3402,3,1,1
+E1-135,frase27,question,3,1376,1,3403,3,1,1
+E1-135,frase28,question,3,1676,1,3404,3,1,1
+E1-135,frase31,question,3,1689,1,3407,3,1,1
+E1-135,frase32,question,3,1672,1,3408,3,1,1
+E1-135,frase6,dative,3,2,2,1118,3,0,1
+E1-135,frase8,dative,3,1567,1,1120,3,1,1
+E1-136,frase02,dative,3,4959,1,1122,3,1,1
+E1-136,frase03,dative,3,2325,1,1123,3,1,1
+E1-136,frase04,dative,3,2217,1,1124,3,1,1
+E1-136,frase05,dative,3,1845,1,1125,3,1,1
+E1-136,frase09,noun phrase,3,1587,1,2265,3,1,1
+E1-136,frase10,noun phrase,3,1603,1,2266,3,1,1
+E1-136,frase11,noun phrase,3,1323,1,2267,3,1,1
+E1-136,frase12,noun phrase,3,2065,1,2268,3,1,1
+E1-136,frase13,noun phrase,3,2313,1,2269,3,1,1
+E1-136,frase14,noun phrase,3,1165,1,2270,3,1,1
+E1-136,frase15,noun phrase,3,1578,1,2271,3,1,1
+E1-136,frase16,noun phrase,3,2764,1,2272,3,1,1
+E1-136,frase17,third person,3,1957,1,4553,3,1,1
+E1-136,frase18,third person,3,2935,1,4554,3,1,1
+E1-136,frase19,third person,3,1535,1,4555,3,1,1
+E1-136,frase20,third person,3,4879,1,4556,3,1,1
+E1-136,frase21,third person,3,2996,2,4557,3,0,1
+E1-136,frase22,third person,3,1416,2,4558,3,0,1
+E1-136,frase23,third person,3,4801,2,4559,3,0,1
+E1-136,frase24,third person,3,3446,1,4560,3,1,1
+E1-136,frase25,question,3,1487,1,3409,3,1,1
+E1-136,frase26,question,3,1332,1,3410,3,1,1
+E1-136,frase27,question,3,1353,1,3411,3,1,1
+E1-136,frase28,question,3,966,1,3412,3,1,1
+E1-136,frase30,question,3,1594,1,3414,3,1,1
+E1-136,frase31,question,3,910,1,3415,3,1,1
+E1-136,frase32,question,3,2502,1,3416,3,1,1
+E1-136,frase6,dative,3,1692,1,1126,3,1,1
+E1-136,frase7,dative,3,4127,1,1127,3,1,1
+E1-136,frase8,dative,3,3028,1,1128,3,1,1
+E1-137,frase02,dative,3,174,1,1130,3,1,1
+E1-137,frase11,noun phrase,3,177,1,2275,3,1,1
+E1-137,frase12,noun phrase,3,171,2,2276,3,0,1
+E1-137,frase16,noun phrase,3,512,1,2280,3,1,1
+E1-137,frase17,third person,3,428,2,4561,3,0,1
+E1-137,frase19,third person,3,890,2,4563,3,0,1
+E1-137,frase20,third person,3,33,1,4564,3,1,1
+E1-137,frase21,third person,3,207,1,4565,3,1,1
+E1-137,frase22,third person,3,156,2,4566,3,0,1
+E1-137,frase23,third person,3,157,2,4567,3,0,1
+E1-137,frase24,third person,3,193,1,4568,3,1,1
+E1-137,frase26,question,3,191,1,3418,3,1,1
+E1-137,frase29,question,3,156,2,3421,3,0,1
+E1-137,frase31,question,3,189,2,3423,3,0,1
+E1-137,frase6,dative,3,205,2,1134,3,0,1
+E1-137,frase8,dative,3,160,1,1136,2,1,1
+E1-138,frase01,dative,3,1450,1,1137,3,1,1
+E1-138,frase02,dative,3,1607,1,1138,3,1,1
+E1-138,frase03,dative,3,2335,1,1139,3,1,1
+E1-138,frase04,dative,3,1958,1,1140,3,1,1
+E1-138,frase05,dative,3,1445,1,1141,3,1,1
+E1-138,frase09,noun phrase,3,1275,1,2281,3,1,1
+E1-138,frase10,noun phrase,3,1532,1,2282,3,1,1
+E1-138,frase11,noun phrase,3,1361,1,2283,3,1,1
+E1-138,frase12,noun phrase,3,2531,1,2284,3,1,1
+E1-138,frase13,noun phrase,3,2140,1,2285,3,1,1
+E1-138,frase14,noun phrase,3,1062,1,2286,3,1,1
+E1-138,frase15,noun phrase,3,1284,1,2287,3,1,1
+E1-138,frase16,noun phrase,3,1830,1,2288,3,1,1
+E1-138,frase17,third person,3,2093,1,4569,3,1,1
+E1-138,frase18,third person,3,3275,1,4570,3,1,1
+E1-138,frase19,third person,3,1505,1,4571,3,1,1
+E1-138,frase20,third person,3,2333,1,4572,3,1,1
+E1-138,frase21,third person,3,2827,1,4573,3,1,1
+E1-138,frase23,third person,3,2996,2,4575,3,0,1
+E1-138,frase24,third person,3,2886,1,4576,3,1,1
+E1-138,frase25,question,3,975,1,3425,3,1,1
+E1-138,frase26,question,3,1208,1,3426,3,1,1
+E1-138,frase27,question,3,972,1,3427,3,1,1
+E1-138,frase28,question,3,1290,1,3428,3,1,1
+E1-138,frase29,question,3,1353,1,3429,3,1,1
+E1-138,frase30,question,3,1249,1,3430,3,1,1
+E1-138,frase31,question,3,1034,1,3431,3,1,1
+E1-138,frase32,question,3,1413,1,3432,3,1,1
+E1-138,frase6,dative,3,2326,1,1142,3,1,1
+E1-138,frase7,dative,3,2040,1,1143,3,1,1
+E1-138,frase8,dative,3,1473,1,1144,3,1,1
+E1-139,frase01,dative,3,3113,1,113,3,1,1
+E1-139,frase02,dative,3,2965,1,114,3,1,1
+E1-139,frase03,dative,3,2943,1,115,3,1,1
+E1-139,frase04,dative,3,2168,1,116,3,1,1
+E1-139,frase05,dative,3,3313,1,117,3,1,1
+E1-139,frase09,noun phrase,3,1753,1,1257,3,1,1
+E1-139,frase10,noun phrase,3,2704,1,1258,3,1,1
+E1-139,frase11,noun phrase,3,1379,1,1259,3,1,1
+E1-139,frase12,noun phrase,3,4033,1,1260,3,1,1
+E1-139,frase13,noun phrase,3,1322,1,1261,3,1,1
+E1-139,frase14,noun phrase,3,1312,1,1262,3,1,1
+E1-139,frase15,noun phrase,3,1581,1,1263,3,1,1
+E1-139,frase16,noun phrase,3,2303,1,1264,3,1,1
+E1-139,frase18,third person,3,2398,2,3546,3,0,1
+E1-139,frase19,third person,3,3644,1,3547,3,1,1
+E1-139,frase20,third person,3,3647,1,3548,3,1,1
+E1-139,frase22,third person,3,1557,1,3550,3,1,1
+E1-139,frase23,third person,3,3153,2,3551,3,0,1
+E1-139,frase24,third person,3,2828,1,3552,3,1,1
+E1-139,frase27,question,3,1885,1,2403,3,1,1
+E1-139,frase29,question,3,1498,1,2405,3,1,1
+E1-139,frase32,question,3,3194,1,2408,3,1,1
+E1-139,frase6,dative,3,2176,1,118,3,1,1
+E1-139,frase7,dative,3,3911,2,119,3,0,1
+E1-139,frase8,dative,3,2094,1,120,3,1,1
+E1-140,frase01,dative,3,2558,1,161,3,1,1
+E1-140,frase02,dative,3,1957,1,162,3,1,1
+E1-140,frase03,dative,3,4910,1,163,3,1,1
+E1-140,frase04,dative,3,2440,1,164,3,1,1
+E1-140,frase05,dative,3,1951,1,165,3,1,1
+E1-140,frase09,noun phrase,3,2608,1,1305,3,1,1
+E1-140,frase10,noun phrase,3,3969,1,1306,3,1,1
+E1-140,frase11,noun phrase,3,2535,1,1307,3,1,1
+E1-140,frase12,noun phrase,3,4277,1,1308,3,1,1
+E1-140,frase13,noun phrase,3,3039,1,1309,3,1,1
+E1-140,frase14,noun phrase,3,1984,1,1310,3,1,1
+E1-140,frase15,noun phrase,3,4928,1,1311,3,1,1
+E1-140,frase16,noun phrase,3,2687,1,1312,3,1,1
+E1-140,frase17,third person,3,3038,1,3593,3,1,1
+E1-140,frase19,third person,3,2073,2,3595,3,0,1
+E1-140,frase20,third person,3,1896,1,3596,3,1,1
+E1-140,frase23,third person,3,2128,1,3599,3,1,1
+E1-140,frase24,third person,3,2740,1,3600,3,1,1
+E1-140,frase26,question,3,2536,1,2450,3,1,1
+E1-140,frase27,question,3,1570,1,2451,3,1,1
+E1-140,frase28,question,3,2259,1,2452,3,1,1
+E1-140,frase29,question,3,1609,1,2453,3,1,1
+E1-140,frase30,question,3,1416,1,2454,3,1,1
+E1-140,frase31,question,3,1358,1,2455,3,1,1
+E1-140,frase32,question,3,3115,1,2456,3,1,1
+E1-140,frase6,dative,3,1441,1,166,3,1,1
+E1-140,frase7,dative,3,3754,1,167,3,1,1
+E1-140,frase8,dative,3,1850,1,168,3,1,1
+E1-141,frase02,dative,3,1568,1,482,3,1,1
+E1-141,frase03,dative,3,1609,1,483,3,1,1
+E1-141,frase05,dative,3,1231,1,485,3,1,1
+E1-141,frase10,noun phrase,3,2240,1,1626,3,1,1
+E1-141,frase11,noun phrase,3,1476,1,1627,3,1,1
+E1-141,frase12,noun phrase,3,2801,1,1628,3,1,1
+E1-141,frase13,noun phrase,3,2367,1,1629,3,1,1
+E1-141,frase14,noun phrase,3,1638,1,1630,3,1,1
+E1-141,frase15,noun phrase,3,1935,1,1631,3,1,1
+E1-141,frase16,noun phrase,3,3980,1,1632,3,1,1
+E1-141,frase17,third person,3,1520,1,3913,3,1,1
+E1-141,frase18,third person,3,2229,1,3914,3,1,1
+E1-141,frase19,third person,3,1542,1,3915,3,1,1
+E1-141,frase20,third person,3,2465,2,3916,3,0,1
+E1-141,frase21,third person,3,1969,1,3917,3,1,1
+E1-141,frase22,third person,3,2019,2,3918,3,0,1
+E1-141,frase23,third person,3,4480,1,3919,3,1,1
+E1-141,frase24,third person,3,3378,2,3920,3,0,1
+E1-141,frase26,question,3,1602,1,2770,3,1,1
+E1-141,frase27,question,3,1959,1,2771,3,1,1
+E1-141,frase31,question,3,1236,1,2775,3,1,1
+E1-141,frase6,dative,3,1871,1,486,3,1,1
+E1-141,frase8,dative,3,3995,1,488,3,1,1
+E1-142,frase02,dative,3,2188,2,490,3,0,1
+E1-142,frase03,dative,3,3918,1,491,3,1,1
+E1-142,frase04,dative,3,1831,1,492,3,1,1
+E1-142,frase05,dative,3,1766,2,493,3,0,1
+E1-142,frase09,noun phrase,3,2993,1,1633,3,1,1
+E1-142,frase13,noun phrase,3,2975,1,1637,3,1,1
+E1-142,frase14,noun phrase,3,1682,1,1638,3,1,1
+E1-142,frase15,noun phrase,3,1546,1,1639,3,1,1
+E1-142,frase16,noun phrase,3,2479,1,1640,3,1,1
+E1-142,frase17,third person,3,2429,2,3921,3,0,1
+E1-142,frase18,third person,3,2783,1,3922,3,1,1
+E1-142,frase19,third person,3,1456,2,3923,3,0,1
+E1-142,frase20,third person,3,1375,2,3924,3,0,1
+E1-142,frase21,third person,3,3439,2,3925,3,0,1
+E1-142,frase22,third person,3,2051,2,3926,3,0,1
+E1-142,frase23,third person,3,3018,1,3927,3,1,1
+E1-142,frase25,question,3,1793,2,2777,3,0,1
+E1-142,frase27,question,3,1629,1,2779,3,1,1
+E1-142,frase28,question,3,1807,1,2780,3,1,1
+E1-142,frase6,dative,3,2496,2,494,3,0,1
+E1-142,frase7,dative,3,4853,1,495,3,1,1
+E1-143,frase02,dative,3,1891,2,498,3,0,1
+E1-143,frase03,dative,3,2821,2,499,3,0,1
+E1-143,frase04,dative,3,1336,1,500,3,1,1
+E1-143,frase05,dative,3,2371,1,501,3,1,1
+E1-143,frase09,noun phrase,3,1596,1,1641,3,1,1
+E1-143,frase11,noun phrase,3,2142,2,1643,3,0,1
+E1-143,frase12,noun phrase,3,2287,1,1644,3,1,1
+E1-143,frase13,noun phrase,3,1226,1,1645,3,1,1
+E1-143,frase14,noun phrase,3,1232,1,1646,3,1,1
+E1-143,frase15,noun phrase,3,1555,1,1647,3,1,1
+E1-143,frase16,noun phrase,3,2324,2,1648,3,0,1
+E1-143,frase18,third person,3,1951,2,3930,3,0,1
+E1-143,frase19,third person,3,2539,2,3931,3,0,1
+E1-143,frase20,third person,3,1255,2,3932,3,0,1
+E1-143,frase21,third person,3,1162,1,3933,3,1,1
+E1-143,frase22,third person,3,2439,2,3934,3,0,1
+E1-143,frase24,third person,3,1839,2,3936,3,0,1
+E1-143,frase25,question,3,1429,2,2785,3,0,1
+E1-143,frase26,question,3,1404,2,2786,3,0,1
+E1-143,frase27,question,3,1256,2,2787,3,0,1
+E1-143,frase28,question,3,2111,2,2788,3,0,1
+E1-143,frase29,question,3,2234,2,2789,3,0,1
+E1-143,frase32,question,3,1824,2,2792,3,0,1
+E1-143,frase6,dative,3,2050,2,502,3,0,1
+E1-143,frase7,dative,3,2092,2,503,3,0,1
