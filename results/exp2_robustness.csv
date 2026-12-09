@@ -1,0 +1,31 @@
+"analysis","singular","row","term","value","lower","upper","p_holm"
+"primary: misspelled item excluded",FALSE,"estimate","NS",0.990573516915937,0.964265859789452,0.99756230457278,NA
+"primary: misspelled item excluded",FALSE,"estimate","VLT-5",0.968948106002566,0.90890842587671,0.989856465742592,NA
+"primary: misspelled item excluded",FALSE,"estimate","VLT-4+3",0.927808693054054,0.830194648484592,0.971251628369662,NA
+"primary: misspelled item excluded",FALSE,"contrast","NS - (VLT-5)",1.21420975660183,NA,NA,0.255226218736371
+"primary: misspelled item excluded",FALSE,"contrast","NS - (VLT-4+3)",2.10125508248629,NA,NA,0.0206033915178126
+"primary: misspelled item excluded",FALSE,"contrast","(VLT-5) - (VLT-4+3)",0.887045325884455,NA,NA,0.255226218736371
+"sensitivity: misspelled item retained",FALSE,"estimate","NS",0.990271977864706,0.962944410559509,0.997498503703651,NA
+"sensitivity: misspelled item retained",FALSE,"estimate","VLT-5",0.967907055300307,0.905850883734986,0.989532991726986,NA
+"sensitivity: misspelled item retained",FALSE,"estimate","VLT-4+3",0.931207647927004,0.834950438612478,0.973133806899056,NA
+"sensitivity: misspelled item retained",FALSE,"contrast","NS - (VLT-5)",1.21646917914902,NA,NA,0.255224049006913
+"sensitivity: misspelled item retained",FALSE,"contrast","NS - (VLT-4+3)",2.0175793169796,NA,NA,0.0299265707293454
+"sensitivity: misspelled item retained",FALSE,"contrast","(VLT-5) - (VLT-4+3)",0.801110137830578,NA,NA,0.259834981785583
+"sensitivity: pre-marked native file excluded",FALSE,"estimate","NS",0.992355724027804,0.96724441709088,0.99825084400833,NA
+"sensitivity: pre-marked native file excluded",FALSE,"estimate","VLT-5",0.970593787830564,0.910088299083584,0.990794359709287,NA
+"sensitivity: pre-marked native file excluded",FALSE,"estimate","VLT-4+3",0.930200865426616,0.830242167908324,0.973200668373898,NA
+"sensitivity: pre-marked native file excluded",FALSE,"contrast","NS - (VLT-5)",1.36942242062965,NA,NA,0.210800768098168
+"sensitivity: pre-marked native file excluded",FALSE,"contrast","NS - (VLT-4+3)",2.27634557081003,NA,NA,0.0183390411644003
+"sensitivity: pre-marked native file excluded",FALSE,"contrast","(VLT-5) - (VLT-4+3)",0.906923150180385,NA,NA,0.211137011208706
+"sensitivity: native reader below 50% excluded",FALSE,"estimate","NS",0.993220735225679,0.974955176426058,0.998189688171495,NA
+"sensitivity: native reader below 50% excluded",FALSE,"estimate","VLT-5",0.958157199152384,0.898455847410657,0.983406317562609,NA
+"sensitivity: native reader below 50% excluded",FALSE,"estimate","VLT-4+3",0.913686272336786,0.827939590408626,0.958826001278494,NA
+"sensitivity: native reader below 50% excluded",FALSE,"contrast","NS - (VLT-5)",1.85599217879824,NA,NA,0.0279975969151823
+"sensitivity: native reader below 50% excluded",FALSE,"contrast","NS - (VLT-4+3)",2.62758566380284,NA,NA,0.00106827791556403
+"sensitivity: native reader below 50% excluded",FALSE,"contrast","(VLT-5) - (VLT-4+3)",0.771593485004603,NA,NA,0.179812786821671
+"by-item random slope for group",TRUE,"estimate","NS",0.990326408417458,0.965871431761166,0.997306922447863,NA
+"by-item random slope for group",TRUE,"estimate","VLT-5",0.968931862606994,0.91686798325805,0.988787934951953,NA
+"by-item random slope for group",TRUE,"estimate","VLT-4+3",0.932588506620279,0.842956738871989,0.972718946596449,NA
+"by-item random slope for group",TRUE,"contrast","NS - (VLT-5)",1.18862341949284,NA,NA,0.320504569012772
+"by-item random slope for group",TRUE,"contrast","NS - (VLT-4+3)",2.00148640682723,NA,NA,0.0440986937499203
+"by-item random slope for group",TRUE,"contrast","(VLT-5) - (VLT-4+3)",0.812862987334385,NA,NA,0.320504569012772

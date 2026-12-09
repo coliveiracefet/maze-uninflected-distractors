@@ -1,0 +1,10 @@
+"grupo","condition","initiated","reached","correct","reach_rate","conditional_accuracy"
+"NS","Target-favored, temporal",168,163,159,0.970238095238095,0.975460122699387
+"NS","Distractor-favored, temporal",147,143,136,0.972789115646258,0.951048951048951
+"NS","Distractor-favored, manner",168,159,152,0.946428571428571,0.955974842767296
+"VLT-5","Target-favored, temporal",152,150,149,0.986842105263158,0.993333333333333
+"VLT-5","Distractor-favored, temporal",133,131,121,0.984962406015038,0.923664122137405
+"VLT-5","Distractor-favored, manner",152,149,133,0.980263157894737,0.89261744966443
+"VLT-4+3","Target-favored, temporal",160,157,157,0.98125,1
+"VLT-4+3","Distractor-favored, temporal",140,138,125,0.985714285714286,0.905797101449275
+"VLT-4+3","Distractor-favored, manner",160,156,129,0.975,0.826923076923077

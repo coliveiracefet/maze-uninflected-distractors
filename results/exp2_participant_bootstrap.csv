@@ -1,0 +1,10 @@
+"grupo","condition","mean","lower","upper"
+"NS","Target-favored, temporal",0.975340136054422,0.950680272108844,0.994047619047619
+"NS","Distractor-favored, temporal",0.945124716553288,0.873015873015873,0.993197278911565
+"NS","Distractor-favored, manner",0.958333333333333,0.880952380952381,1
+"VLT-5","Target-favored, temporal",0.992481203007519,0.977443609022556,1
+"VLT-5","Distractor-favored, temporal",0.921804511278196,0.83609022556391,0.981954887218045
+"VLT-5","Distractor-favored, manner",0.893796992481203,0.794172932330827,0.984962406015038
+"VLT-4+3","Target-favored, temporal",1,1,1
+"VLT-4+3","Distractor-favored, temporal",0.904761904761905,0.857113095238095,0.95
+"VLT-4+3","Distractor-favored, manner",0.83125,0.74375,0.9125

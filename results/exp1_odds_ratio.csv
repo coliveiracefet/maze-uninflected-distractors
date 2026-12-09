@@ -1,0 +1,2 @@
+"model","n_obs","singular","estimate","se","z","p","odds_ratio","or_lower","or_upper"
+"primary, random intercepts",3236,FALSE,-1.82076948552896,0.212502258019539,-8.56823594486955,1.05082322402672e-17,0.161901122419287,0.106749115646754,0.245547452846012

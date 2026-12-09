@@ -1,0 +1,7 @@
+"grupo","condition","participants","reached","correct","accuracy"
+"VLT-1","Distractor-favored, manner",3,17,8,0.470588235294118
+"VLT-1","Distractor-favored, temporal",3,21,12,0.571428571428571
+"VLT-1","Target-favored, temporal",3,21,21,1
+"VLT-2","Distractor-favored, manner",6,44,26,0.590909090909091
+"VLT-2","Distractor-favored, temporal",6,39,27,0.692307692307692
+"VLT-2","Target-favored, temporal",6,47,46,0.978723404255319

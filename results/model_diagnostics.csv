@@ -1,0 +1,6 @@
+"model","observations","singular","convergence_message"
+"exp1_target_type",3236,FALSE,"none"
+"exp1_chance",846,FALSE,"none"
+"exp1_uncorrelated_slope",3236,FALSE,"none"
+"exp2_primary",876,FALSE,"none"
+"exp2_by_item_slope",876,TRUE,"boundary (singular) fit: see help('isSingular')"
