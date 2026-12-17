@@ -1,0 +1,13 @@
+"grupo","set","correct","trials","accuracy"
+"NS","Target-favored, temporal",159,163,0.975460122699387
+"NS","Distractor-favored, temporal",136,143,0.951048951048951
+"NS","Distractor-favored, manner",152,159,0.955974842767296
+"VLT-5","Target-favored, temporal",149,150,0.993333333333333
+"VLT-5","Distractor-favored, temporal",121,131,0.923664122137405
+"VLT-5","Distractor-favored, manner",133,149,0.89261744966443
+"VLT-4+3","Target-favored, temporal",157,157,1
+"VLT-4+3","Distractor-favored, temporal",125,138,0.905797101449275
+"VLT-4+3","Distractor-favored, manner",129,156,0.826923076923077
+"NS","Fillers",324,327,0.990825688073395
+"VLT-5","Fillers",298,302,0.986754966887417
+"VLT-4+3","Fillers",304,315,0.965079365079365
