@@ -8,8 +8,8 @@ This repository contains the anonymized data and the R script that reproduce eve
    ```r
    install.packages(c("dplyr", "ggplot2", "lme4", "emmeans", "performance", "sjPlot"))
    ```
-2. In RStudio, open `scripts/analysis.R`, set the working directory to the root of this repository (Session > Set Working Directory > Choose Directory) and click Source. From a terminal, run `Rscript scripts/analysis.R` from the root.
-3. Open `results/key_numbers.txt`. It lists every number reported in the text, in the order of the paper.
+2. In RStudio, open `scripts/analysis.R` and set the working directory to the root of this repository (Session > Set Working Directory > Choose Directory).
+3. Run the script line by line (Cmd+Enter or Ctrl+Enter). Each step prints its result in the console, in the order of the paper, and the tables and Figure 2 are saved in `results/` and `figures/`. The script can also be run at once with Source, or from a terminal with `Rscript scripts/analysis.R`.
 
 The reported analyses were run in RStudio 2026.11.1+204 with R 4.6.0, lme4 2.0-1, emmeans 2.0.3 and performance 0.16.0 (see `results/session_info.txt`). The script takes a few minutes.
 
@@ -30,7 +30,6 @@ The reported analyses were run in RStudio 2026.11.1+204 with R 4.6.0, lme4 2.0-1
 
 | File | Paper |
 |---|---|
-| `key_numbers.txt` | All numbers reported in the text |
 | `table1_exp1_flow.csv` | Table 1 |
 | `table2_exp1_models.html` | Table 2 (sjPlot `tab_model` format) |
 | `table3_exp1_vocabulary.csv` | Table 3 |
@@ -38,7 +37,6 @@ The reported analyses were run in RStudio 2026.11.1+204 with R 4.6.0, lme4 2.0-1
 | `table5_exp2_model.html`, `table5_exp2_contrasts.csv` | Table 5 |
 | `table7_exp2_robustness.csv` | Table 7 (Appendix 2) |
 | `exp2_vlt2_vlt1_descriptive.csv` | Descriptive results of the nine participants at VLT-2 and VLT-1, not analyzed |
-| `models.txt` | Model summaries and likelihood-ratio tests |
 | `session_info.txt` | R and package versions |
 
 ## Participants included
