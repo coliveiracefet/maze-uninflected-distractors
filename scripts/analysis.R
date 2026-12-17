@@ -136,7 +136,7 @@ exp2 <- exp2 %>% filter(frase != "frase1")
 all_segments2 <- all_segments2 %>% filter(frase != "frase1")
 
 # Participants per group
-table(distinct(exp2, arquivo, grupo)$grupo)
+table(distinct(exp2, participante, grupo)$grupo)
 
 # Target sentences that reached the critical verb
 all_segments2 %>%
@@ -168,7 +168,7 @@ exp2_test %>%
   summarise(correct = sum(acerto), trials = n(), accuracy = mean(acerto))
 
 # Full model (random slope for group by item) -> singular
-model2_full <- glmer(acerto ~ grupo + (1 | arquivo) + (1 + grupo | frase),
+model2_full <- glmer(acerto ~ grupo + (1 | participante) + (1 + grupo | frase),
                      data = exp2_test, family = binomial,
                      control = glmerControl(optimizer = "bobyqa"))
 isSingular(model2_full)
@@ -177,13 +177,13 @@ isSingular(model2_full)
 # (vlt5 and vlt43 are 1 for that group and 0 for the others)
 exp2_test$vlt5 <- ifelse(exp2_test$grupo == "VLT-5", 1, 0)
 exp2_test$vlt43 <- ifelse(exp2_test$grupo == "VLT-4+3", 1, 0)
-model2_slopes <- glmer(acerto ~ grupo + (1 | arquivo) + (1 + vlt5 + vlt43 || frase),
+model2_slopes <- glmer(acerto ~ grupo + (1 | participante) + (1 + vlt5 + vlt43 || frase),
                        data = exp2_test, family = binomial,
                        control = glmerControl(optimizer = "bobyqa"))
 isSingular(model2_slopes)
 
 # Model with random intercepts only (final model)
-model2 <- glmer(acerto ~ grupo + (1 | arquivo) + (1 | frase),
+model2 <- glmer(acerto ~ grupo + (1 | participante) + (1 | frase),
                 data = exp2_test, family = binomial,
                 control = glmerControl(optimizer = "bobyqa"))
 
@@ -207,19 +207,19 @@ pairs(post.hoc2, adjust = "holm")                              # Holm-adjusted p
 ## Table 7 (Appendix 2): the same model with other decisions ##
 # 1. Keeping item frase1
 data_check1 <- exp2_with_frase1 %>% filter(condicao != "control")
-check1 <- glmer(acerto ~ grupo + (1 | arquivo) + (1 | frase), data = data_check1, family = binomial,
+check1 <- glmer(acerto ~ grupo + (1 | participante) + (1 | frase), data = data_check1, family = binomial,
                 control = glmerControl(optimizer = "bobyqa"))
 pairs(emmeans(check1, ~ grupo), adjust = "holm")
 
 # 2. Removing the native file that the original team had marked for exclusion
 data_check2 <- exp2_test %>% filter(pre_marked_exclusion != "True")
-check2 <- glmer(acerto ~ grupo + (1 | arquivo) + (1 | frase), data = data_check2, family = binomial,
+check2 <- glmer(acerto ~ grupo + (1 | participante) + (1 | frase), data = data_check2, family = binomial,
                 control = glmerControl(optimizer = "bobyqa"))
 pairs(emmeans(check2, ~ grupo), adjust = "holm")
 
 # 3. Removing the native reader with accuracy below 50% (NS-09)
-data_check3 <- exp2_test %>% filter(arquivo != "NS-09")
-check3 <- glmer(acerto ~ grupo + (1 | arquivo) + (1 | frase), data = data_check3, family = binomial,
+data_check3 <- exp2_test %>% filter(participante != "NS-09")
+check3 <- glmer(acerto ~ grupo + (1 | participante) + (1 | frase), data = data_check3, family = binomial,
                 control = glmerControl(optimizer = "bobyqa"))
 pairs(emmeans(check3, ~ grupo), adjust = "holm")
 
@@ -230,7 +230,7 @@ pairs(emmeans(model2_full, ~ grupo), adjust = "holm")
 ## Individual variation and Figure 2 ##
 # Accuracy of each participant
 participants2 <- exp2_test %>%
-  group_by(grupo, arquivo) %>%
+  group_by(grupo, participante) %>%
   summarise(accuracy = mean(acerto))
 participants2 %>%
   group_by(grupo) %>%
@@ -238,12 +238,12 @@ participants2 %>%
 
 # The two participants below 50% (NS-09 and L2-30): target-favored items and fillers
 exp2 %>%
-  filter(arquivo %in% c("NS-09", "L2-30"), condicao == "control") %>%
-  group_by(arquivo) %>%
+  filter(participante %in% c("NS-09", "L2-30"), condicao == "control") %>%
+  group_by(participante) %>%
   summarise(correct = sum(acerto), trials = n())
 fillers %>%
-  filter(arquivo %in% c("NS-09", "L2-30")) %>%
-  group_by(arquivo) %>%
+  filter(participante %in% c("NS-09", "L2-30")) %>%
+  group_by(participante) %>%
   summarise(correct = sum(acerto), trials = n())
 
 # Figure 2

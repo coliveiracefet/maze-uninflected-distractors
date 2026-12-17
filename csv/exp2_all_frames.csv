@@ -1,4 +1,4 @@
-bloco,frase,condicao,quadro,opcoes,tecla_correta,rt,status,linha_arquivo,arquivo,perfil,grupo,acerto,alvo,critico,faixa_frequencia,pre_marked_exclusion
+bloco,frase,condicao,quadro,opcoes,tecla_correta,rt,status,linha_arquivo,participante,perfil,grupo,acerto,alvo,critico,faixa_frequencia,pre_marked_exclusion
 16,frase1,firstCondition,1,Last class x-x- x-x,1,1217,1,260,L2-01,L2,VLT-1,1,True,0,True,False
 16,frase1,firstCondition,2,next autumn the student,2,2618,1,261,L2-01,L2,VLT-1,1,True,0,True,False
 16,frase1,firstCondition,3,⠀⠀ imitaded ⠀⠀ learn,1,1985,1,262,L2-01,L2,VLT-1,1,True,1,True,False

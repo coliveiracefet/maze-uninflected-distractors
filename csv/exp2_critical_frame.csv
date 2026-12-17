@@ -1,4 +1,4 @@
-bloco,frase,condicao,quadro,opcoes,tecla_correta,rt,status,linha_arquivo,arquivo,perfil,grupo,acerto,alvo,critico,faixa_frequencia,pre_marked_exclusion
+bloco,frase,condicao,quadro,opcoes,tecla_correta,rt,status,linha_arquivo,participante,perfil,grupo,acerto,alvo,critico,faixa_frequencia,pre_marked_exclusion
 16,frase1,firstCondition,3,⠀⠀ imitaded ⠀⠀ learn,1,1985,1,262,L2-01,L2,VLT-1,1,True,1,True,False
 16,frase10,secondCondition,3,⠀⠀ studied ⠀⠀ play,1,1140,2,215,L2-01,L2,VLT-1,0,True,1,True,False
 16,frase11,secondCondition,3,⠀⠀ pack ⠀⠀ baked,2,1729,1,15,L2-01,L2,VLT-1,1,True,1,True,False

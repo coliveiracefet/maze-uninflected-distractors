@@ -44,7 +44,7 @@ Accuracy at the critical segment is analyzed with logistic mixed-effects models 
 
 | Column | Meaning |
 |---|---|
-| `participante` (Exp. 1), `arquivo` (Exp. 2) | Participant code |
+| `participante` | Participant code (both experiments). In Experiment 2 it is the name of the participant's log in `raw_exp2/` (e.g., NS-01, L2-01) |
 | `frase` | Sentence identifier |
 | `estrutura` (Exp. 1) | Structure: third person, dative, question, noun phrase |
 | `condicao` (Exp. 2) | Item set. `control` = target-favored, temporal. `firstCondition` = distractor-favored, temporal. `secondCondition` = distractor-favored, manner. `distratorWrongTP` and `distratorWrongPast` = fillers with an inflected form as the incorrect option. Other labels belong to two unrelated studies |
